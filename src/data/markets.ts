@@ -1885,7 +1885,234 @@ A Yinrui Bio está nomeando parceiros de distribuição para o Vietnã, com poss
       { q: { en: "Is a Vietnamese-language interface available?", zh: "有越南语操作界面吗？", ja: "ベトナム語のインターフェースはありますか？", vi: "Có giao diện tiếng Việt không?", pt: "Está disponível uma interface em vietnamita?" }, a: { en: "The device ships with English and Chinese interfaces. Localized language packs, Vietnamese labeling, and Vietnamese training materials are prepared for distribution partners as part of the registration process. Operation requires only four steps, and most staff are trained in about 30 minutes.", zh: "设备标配英文和中文界面。越南语语言包、越南语标签和培训材料可在注册阶段为分销伙伴准备。操作只有四步，多数员工约 30 分钟即可上手。", ja: "装置は英語と中国語のインターフェースを標準搭載しています。ベトナム語の言語パック、ラベル、研修資料は登録手続きの一環として販売パートナー向けに用意します。操作は4ステップのみで、ほとんどのスタッフは約30分で習得できます。", vi: "Thiết bị xuất xưởng với giao diện tiếng Anh và tiếng Trung. Các gói ngôn ngữ bản địa hóa, nhãn tiếng Việt và tài liệu đào tạo tiếng Việt được chuẩn bị cho các nhà phân phối như một phần của quá trình đăng ký. Vận hành chỉ cần bốn bước và hầu hết nhân viên được đào tạo trong khoảng 30 phút.", pt: "O dispositivo é fornecido com interfaces em inglês e chinês. Pacotes de idioma localizados, rotulagem em vietnamita e materiais de treinamento em vietnamita são preparados para os distribuidores como parte do processo de registro. A operação exige apenas quatro etapas, e a maioria da equipe é treinada em cerca de 30 minutos." } },
     ],
   },
+  // 10. Belarus & EAEU (RUCIS)
+  {
+    slug: "belarus-eaeu",
+    countryCode: "BY",
+    name: {
+      en: "Belarus & EAEU (RUCIS)",
+      zh: "白俄罗斯与欧亚经济联盟（EAEU / 独联体）",
+      ja: "ベラルーシ・EAEU（ユーラシア経済連合）",
+      vi: "Belarus & EAEU (Khu vực CIS)",
+      pt: "Belarus e EAEU (RUCIS)",
+    },
+    heroTitle: {
+      en: "Portable Veterinary PCR & Assay Chips for Belarus and EAEU Distributors",
+      zh: "面向白俄罗斯及欧亚经济联盟（EAEU）分销商的便携兽医 PCR 与检测芯片",
+      ja: "ベラルーシ・EAEU代理店向けポータブル獣医PCR・検査チップ",
+      vi: "Máy PCR thú y cầm tay & chip xét nghiệm cho nhà phân phối Belarus và EAEU",
+      pt: "PCR Veterinário Portátil e Chips de Teste para Distribuidores em Belarus e EAEU",
+    },
+    heroSubtitle: {
+      en: "Room-temperature microfluidic PCR chips and a 2.0 kg portable real-time PCR analyzer for farms, veterinary clinics, and regional laboratory distributors across Belarus and the EAEU/RUCIS.",
+      zh: "2.0 公斤便携实时荧光 PCR 分析仪 + 常温微流控检测芯片，支持白俄罗斯与欧亚经济联盟（EAEU/独联体）的猪场、宠物诊所及区域实验室分销网络。",
+      ja: "室温保存マイクロ流体PCRチップと2.0kgポータブルリアルタイムPCR分析装置で、ベラルーシおよびEAEU/CIS地域の農場・動物病院・検査代理店を支援します。",
+      vi: "Chip PCR vi lưu bảo quản nhiệt độ phòng và máy real-time PCR cầm tay 2,0 kg cho trang trại, phòng khám thú y và nhà phân phối phòng lab tại Belarus & EAEU.",
+      pt: "Chips microfluídicos em temperatura ambiente e analisador PCR portátil de 2,0 kg para fazendas, clínicas e distribuidores laboratoriais em Belarus e na EAEU/RUCIS.",
+    },
+    port: "Minsk / Rail & Air Freight",
+    flagEmoji: "BY",
+    marketOverview: {
+      en: `Belarus and the wider Eurasian Economic Union (EAEU / RUCIS — Belarus, Russia, Kazakhstan, Armenia, and Kyrgyzstan) combine intensive commercial livestock production (swine, dairy/beef cattle, and poultry) with growing companion-animal diagnostic demand in urban clinics. Regional veterinary distributors and diagnostic laboratories increasingly need **point-of-care real-time PCR** that works outside centralized urban laboratories without cold-chain bottlenecks.
+
+Traditional benchtop qPCR systems require dedicated PCR rooms, separate nucleic acid extraction instruments, trained molecular technicians, and frozen reagents — creating high logistical friction across long Eurasian transport corridors and winter temperatures.
+
+The CarryOn microfluidic platform (2.0 kg CarryOn P1000Q portable analyzer and 4-module CarryOn P4000Q) integrates automated extraction, purification, and 5-color real-time fluorescence PCR inside a sealed, room-temperature chip (15–30 °C), delivering sample-to-result output in 40–60 minutes (~40 min PCR amplification).`,
+      zh: `白俄罗斯及更广泛的欧亚经济联盟（EAEU / RUCIS，涵盖白俄罗斯、俄罗斯、哈萨克斯坦、亚美尼亚、吉尔吉斯斯坦）既拥有高度集约化的生猪、牛羊与家禽养殖体系，也在主要城市拥有持续增长的伴侣动物临床诊断需求。当地实验室与兽医诊断分销商越来越需要能够在中心实验室之外运行、且不依赖冷链的**现场实时荧光 PCR 方案**。
+
+传统台式 qPCR 需要专用分区实验室、独立核酸提取仪、专业实验员和冷冻试剂，在跨国长距离运输与冬季严寒条件下物流成本与失效风险高。
+
+CarryOn 微流控平台（2.0 公斤便携式 CarryOn P1000Q 及四模块 CarryOn P4000Q）将自动核酸提取、纯化与 5 色实时荧光 PCR 集成在常温保存（15–30 °C）的封闭芯片内，40–60 分钟完成从样本到结果（扩增约 40 分钟）。`,
+      ja: `ベラルーシおよびユーラシア経済連合（EAEU／RUCIS）は、大規模な養豚・畜産産業と都市部動物病院での伴侶動物診断需要を併せ持つ市場です。地域の獣医・検査機器代理店では、中央ラボ外でコールドチェーンなしに稼働する**ポイントオブケアリアルタイムPCR**の需要が高まっています。
+
+CarryOn マイクロ流体プラットフォーム（2.0kg CarryOn P1000Q／4モジュール CarryOn P4000Q）は、自動核酸抽出・精製・5色リアルタイム蛍光PCRを室温保存（15〜30°C）の密閉チップに統合し、抽出込み40〜60分（増幅約40分）で結果を出力します。`,
+      vi: `Belarus và Liên minh Kinh tế Á-Âu (EAEU / RUCIS) kết hợp ngành chăn nuôi thương mại quy mô lớn (lợn, gia súc, gia cầm) với nhu cầu chẩn đoán thú cưng ngày càng tăng tại các phòng khám đô thị. Các nhà phân phối thiết bị phòng thí nghiệm và thú y trong khu vực đang tìm kiếm giải pháp **real-time PCR tại chỗ** không phụ thuộc chuỗi lạnh.
+
+Nền tảng vi lưu CarryOn (CarryOn P1000Q 2,0 kg và CarryOn P4000Q 4 mô-đun) tích hợp tách chiết tự động, tinh sạch và real-time PCR huỳnh quang 5 màu trong chip kín bảo quản ở nhiệt độ phòng (15–30 °C), trả kết quả trong 40–60 phút.`,
+      pt: `Belarus e a União Econômica Eurasiática (EAEU / RUCIS) combinam produção pecuária intensiva com demanda crescente por diagnóstico veterinário em clínicas urbanas. Distribuidores regionais buscam soluções de **PCR em tempo real no ponto de atendimento** que dispensem cadeia fria em longas rotas de transporte.
+
+A plataforma microfluídica CarryOn (CarryOn P1000Q de 2,0 kg e CarryOn P4000Q de 4 módulos) integra extração automatizada e qPCR em 5 cores em chips selados à temperatura ambiente (15–30 °C), entregando resultados em 40–60 minutos.`,
+    },
+    regulatoryPathway: {
+      en: `### Belarus & EAEU Veterinary Diagnostic Regulatory Framework
+
+Market access for veterinary diagnostic analyzers and pathogen assay kits in Belarus and the EAEU requires clear coordination between the manufacturer and the local licensed importer/distributor:
+
+**EAEU Harmonized Rules Transition (EEC Decision No. 140):**
+The Eurasian Economic Commission has established unified EAEU rules governing the registration and circulation of veterinary diagnostic products (EEC Decision No. 140), with harmonized provisions scheduled to take effect on **1 March 2027** under the current regulatory timeline. During the transition period, national registration pathways in Belarus and individual EAEU member states continue to apply — distributors should verify current local filing requirements at the time of import.
+
+**Notifiable Animal Diseases (ASF, FMD, CSF, Brucellosis):**
+Assays targeting statutory or notifiable animal diseases (such as African swine fever) are subject to stricter national veterinary oversight. Screening results generated on portable devices should be positioned for farm/clinic triage and surveillance, while official outbreak confirmation remains under designated state veterinary laboratories.
+
+**Documentation Supplied by Yinrui Bio:**
+- Manufacturing ISO 13485 quality management system certificate
+- Technical specifications, IFUs (English; Russian localization prepared with distribution partners)
+- Available analytical performance summaries (e.g., LoD, CV repeatability) and batch QC records
+- Evaluation hardware and starter chip sets to support local verification or registration dossiers
+
+*Note: Yinrui Bio does not claim existing EAEU or Belarus state registration for CarryOn; local registration is filed with or through an authorized regional partner.*`,
+      zh: `### 白俄罗斯及欧亚经济联盟（EAEU）兽医诊断监管路径
+
+便携兽医 PCR 分析仪与疫病检测芯片进入白俄罗斯及 EAEU 市场，需要源头工厂与当地持证进口/分销商清晰分工：
+
+**欧亚经济联盟统一规则过渡期（欧亚经济委员会第 140 号决定）：**
+欧亚经济委员会针对兽医诊断产品注册与流通制定了联盟统一规则（EEC 第 140 号决定），按现行法规时间表计划于 **2027 年 3 月 1 日**生效。在过渡期内，白俄罗斯及各成员国现行国家注册路径仍适用，具体准入要求需由当地合规进口商按进口时点核实。
+
+**重大/法定报告动物疫病（非瘟、口蹄疫、猪瘟、布病等）：**
+涉及法定报告动物疫病的检测产品在当地受更严格监管。便携设备定位为猪场/诊所现场筛查与监测工具，官方疫情确诊仍须由当地指定国家兽医实验室出具。
+
+**胤瑞生物可提供的注册配合文件：**
+- 生产工厂 ISO 13485 质量管理体系证书
+- 英文技术规格书与说明书（俄语版/标签可配合分销伙伴在注册阶段本地化准备）
+- 现有分析性能资料与批次质控文件
+- 用于本地验证或注册申报的评估样机与芯片样品
+
+*注：CarryOn 尚无现成白俄/EAEU 官方注册证，当地注册需由授权区域合作伙伴共同推进。*`,
+      ja: `### ベラルーシ・EAEUにおける獣医診断規制と登録連携
+
+EAEU（ユーラシア経済連合）では獣医診断製品の統一登録規則（EEC決定第140号）が**2027年3月1日**施行予定とされており、移行期間中はベラルーシ等の各国規則が適用されます。アフリカ豚熱などの届出対象疾病は現地公式ラボでの確定検査が前提となります。Yinrui Bio は ISO 13485 証明書、英文仕様書・IFU、評価機およびチップサンプルを提供し、現地パートナーによる登録手続きを支援します（現時点でEAEU登録済みとは主張しません）。`,
+      vi: `### Khung pháp lý chẩn đoán thú y tại Belarus & EAEU
+
+Ủy ban Kinh tế Á-Âu đã ban hành quy định thống nhất về đăng ký sản phẩm chẩn đoán thú y (Quyết định EEC số 140), dự kiến có hiệu lực từ **01/03/2027**. Trong giai đoạn chuyển tiếp, quy trình đăng ký quốc gia tại Belarus và từng nước thành viên vẫn được áp dụng. Yinrui Bio cung cấp chứng nhận ISO 13485, tài liệu kỹ thuật/IFU tiếng Anh và bộ mẫu đánh giá để phối hợp với nhà phân phối bản địa thực hiện thủ tục đăng ký.`,
+      pt: `### Estrutura Regulatória em Belarus e na EAEU
+
+A Comissão Econômica Eurasiática estabeleceu regras unificadas para produtos de diagnóstico veterinário (Decisão EEC nº 140), com entrada em vigor prevista para **1º de março de 2027**. Durante a transição, aplicam-se os registros nacionais em Belarus e nos Estados-membros. A Yinrui Bio fornece certificado ISO 13485, dossiê técnico em inglês e unidades de avaliação para apoiar o parceiro local no registro.`,
+    },
+    shippingLogistics: {
+      en: `### Logistics from China to Belarus & EAEU
+
+**No Cold Chain Required:**
+All CarryOn microfluidic chips store at **15–30 °C** — eliminating dry ice, insulated gel boxes, and freeze-thaw degradation risk during China–Belarus/EAEU rail or air transit.
+
+**Transit Channels:**
+- **Air Express / Air Cargo (Ningbo / Shanghai → Minsk MSQ or Moscow):** ~5–10 business days for demo units, evaluation chip kits, and urgent replenishment
+- **China–Europe / China–Belarus Rail Freight:** ~16–22 days door-to-terminal to Minsk / Kolyadichi for volume distributor restocking
+- **Trade Terms & Settlement:** FOB Ningbo, CIF, or air freight terms; payment channel and currency settlement (CNY / USD / EUR via compliant banking corridors) confirmed per order.`,
+      zh: `### 中国至白俄罗斯与 EAEU 物流方案
+
+**全程无需冷链：**
+所有 CarryOn 微流控芯片均支持 **15–30 °C 常温储运**，省去干冰、冷链箱及跨国转运中反复冻融导致的试剂失效风险。
+
+**主要运输通道：**
+- **空运快递 / 空运普货（宁波/上海 → 明斯克 MSQ 或莫斯科）：** 样机、评估芯片及紧急补货约 5–10 个工作日
+- **中欧 / 中白铁路班列：** 批量补货约 16–22 天直达明斯克枢纽
+- **贸易条款与结算：** 支持 FOB 宁波、CIF 等条款；结算币种与合规收汇通道（人民币/欧元/美元）按订单单独确认。`,
+      ja: `### 中国からベラルーシ・EAEUへの物流
+
+CarryOn チップは **15〜30°C 室温輸送**に対応しており、コールドチェーンやドライアイスは不要です。評価機・サンプルは航空便で約5〜10営業日、量産補充は中欧・中ベラルーシ鉄道貨物で約16〜22日が目安です。`,
+      vi: `### Hậu cần vận chuyển từ Trung Quốc đến Belarus & EAEU
+
+Chip vi lưu CarryOn bảo quản ở **15–30 °C**, không cần chuỗi lạnh hay đá khô. Vận chuyển hàng không đến Minsk mất khoảng 5–10 ngày làm việc cho máy mẫu; tuyến đường sắt Trung Quốc – Belarus mất khoảng 16–22 ngày cho đơn hàng bổ sung số lượng lớn.`,
+      pt: `### Logística da China para Belarus e EAEU
+
+Os chips CarryOn são armazenados e transportados a **15–30 °C**, dispensando cadeia fria. Frete aéreo até Minsk leva cerca de 5–10 dias úteis para unidades de avaliação; frete ferroviário China–Belarus leva cerca de 16–22 dias para reposição em volume.`,
+    },
+    keyApplications: {
+      en: `### Single-Platform Assay Coverage for Belarus & RUCIS Buyers
+
+One CarryOn P1000Q (portable, 1 chip/run) or CarryOn P4000Q (benchtop, 4 independent modules) runs our entire closed-chip menu across companion animals, swine farms, and food/meat laboratories:
+
+- **Canine Panels (Available Now):** Canine Parvovirus + Distemper + Coronavirus triple chip (CDV-CPV-CCoV), Canine Respiratory triple chip (CPIV-CAV-CIV), Canine Tick-Borne triple chip (Babesia-Ehrlichia-Leptospira)
+- **Feline Panels (Available Now):** Feline FeLV + FIV + FPV screening triple chip, Feline Respiratory triple chip (FHV-FCV-Mycoplasma)
+- **Swine & Livestock Panels (Available Now — 13 Chips):** African Swine Fever (ASFV), PRRSV, Classical Swine Fever (CSFV), PRV, PCV2, PEDV, TGEV, PoRV, PPV, APP, G. parasuis, FMDV, and JEV
+- **Meat Species Identification (Available Now — 3 Quad Chips):** Beef/Pork/Chicken/Duck, Lamb/Pork/Chicken/Duck, and Donkey/Horse/Pork/Duck adulteration & halal screening
+- **Additional Targets (e.g., Feline FIP / Bovine or Swine Brucella):** Not listed in our standard 25-chip catalog; custom panel development or OEM assay co-validation can be evaluated upon distributor volume commitment.`,
+      zh: `### 同一平台覆盖白俄与 RUCIS 买家核心检测菜单
+
+同一台 CarryOn P1000Q（便携单通道）或 CarryOn P4000Q（四模块并行）即可运行以下全系封闭芯片，覆盖宠物诊所、规模猪场与食品安全实验室：
+
+- **犬类多联芯片（现有标品）：** 犬瘟热-犬细小-犬冠状三联检（CDV-CPV-CCoV）、犬呼吸道三联检（CPIV-CAV-CIV）、犬蜱传三联检（巴贝斯-艾利希体-钩端螺旋体）
+- **猫类多联芯片（现有标品）：** 猫白血病-猫艾滋-猫瘟三联检（FeLV-FIV-FPV）、猫呼吸道三联检（FHV-FCV-支原体）
+- **猪病检测芯片（现有标品 13 款）：** 非洲猪瘟（ASFV）、蓝耳（PRRSV）、经典猪瘟（CSFV）、伪狂犬（PRV）、圆环（PCV2）、流行性腹泻（PEDV）、传染性胃肠炎（TGEV）、轮状（PoRV）、细小（PPV）、胸膜肺炎（APP）、副猪（HPS）、口蹄疫（FMDV）、乙脑（JEV）
+- **肉源物种鉴定（现有标品 3 款四联）：** 牛猪鸡鸭、羊猪鸡鸭、驴马猪鸭肉源鉴别
+- **其他需求靶标（如猫传腹 FIP、布鲁氏菌 Brucella）：** 目前不在标准 25 款芯片目录内，可结合区域分销商年采购计划评估定制开发或 OEM 联合验证。`,
+      ja: `### 単一プラットフォームで対応する検査メニュー
+
+CarryOn P1000Q／P4000Q は1台で犬（パルボ・ジステンパー・コロナ三連、呼吸器、ダニ媒介）、猫（FeLV/FIV/FPV三連、呼吸器）、豚13種（ASF、PRRS、CSF等）、食肉種鑑定3種（牛・豚・鶏・アヒル等）の標準チップを実行できます。FIPやブルセラなど標準外ターゲットは代理店の年間計画に応じたカスタム開発相談が可能です。`,
+      vi: `### Danh mục xét nghiệm trên một nền tảng cho thị trường Belarus & RUCIS
+
+Một máy CarryOn P1000Q hoặc P4000Q chạy toàn bộ danh mục chip tiêu chuẩn: bộ ba cho chó (CDV-CPV-CCoV, hô hấp, bệnh do ve), bộ ba cho mèo (FeLV-FIV-FPV, hô hấp), 13 chip bệnh lợn (ASF, PRRS, CSF, FMD...) và 3 chip định danh loài thịt. Các mục tiêu ngoài danh mục chuẩn (như FIP, Brucella) có thể trao đổi phát triển tùy chỉnh theo cam kết sản lượng.`,
+      pt: `### Cobertura de Ensaios em Plataforma Única para Belarus e RUCIS
+
+Um único CarryOn P1000Q ou P4000Q executa os chips padrão para cães (CDV-CPV-CCoV, respiratório, transmitidos por carrapatos), gatos (FeLV-FIV-FPV, respiratório), 13 alvos suínos (ASF, PRRS, CSF, etc.) e 3 chips de identificação de espécies de carne. Alvos adicionais (como PIF ou Brucella) podem ser avaliados sob demanda OEM.`,
+    },
+    distributionModel: {
+      en: `### Country-First to Regional EAEU Distribution Pathway
+
+Yinrui Bio works directly with established laboratory and veterinary equipment distributors seeking a phased regional rollout:
+
+**Phase 1 — Technical Evaluation (Belarus / Single Country):**
+- Start with an evaluation unit (1 CarryOn P1000Q or P4000Q + starter chips across your priority canine, feline, swine, or meat-ID targets)
+- Complete in-house lab verification and customer demo trials with veterinary clinics or farm groups
+
+**Phase 2 — Authorized Country Distribution:**
+- Sign a country distribution agreement for Belarus (or primary EAEU market) with transparent distributor pricing tiers, technical training, and co-prepared registration files
+- Room-temperature local chip inventory enables fast next-day delivery to clinics and farms
+
+**Phase 3 — Regional EAEU / RUCIS Expansion:**
+- Expand into neighboring EAEU markets (Russia, Kazakhstan, Armenia, Kyrgyzstan) based on agreed annual device & consumable milestones, with optional Russian UI/labeling localization and OEM/private-label support.`,
+      zh: `### 从单国起步到 EAEU 区域扩张的分销合作路径
+
+胤瑞生物面向具备成熟实验室与兽医渠道的分销商提供分阶段授权合作：
+
+**第一阶段 — 技术评估与样机验证（白俄罗斯 / 单国起步）：**
+- 1 台 CarryOn 评估样机 + 首批重点靶标芯片（犬猫/猪病/肉源按需组合）
+- 协助完成实验室内部性能对比与标杆诊所/养殖集团现场演示
+
+**第二阶段 — 国家授权经销：**
+- 签订白俄罗斯（或核心单国）经销协议，提供阶梯经销价、线上操作培训与注册配合技术文档
+- 常温芯片本地备货，可对下级诊所与猪场次日送达
+
+**第三阶段 — EAEU / RUCIS 区域扩展：**
+- 按双方约定的年度设备与芯片采购目标，逐步扩展至俄罗斯、哈萨克斯坦等欧亚经济联盟市场，可评估俄语界面/标签本地化与 OEM 贴牌合作。`,
+      ja: `### 単国評価からEAEU広域展開までの代理店モデル
+
+① 評価機（1台＋スターターチップ）による技術検証 → ② ベラルーシ等の単国正規代理店契約・登録文書支援 → ③ 年間目標に基づくEAEU／RUCIS周辺国への段階的拡大とロシア語ローカライズ対応。`,
+      vi: `### Lộ trình hợp tác phân phối từ Belarus mở rộng sang EAEU / RUCIS
+
+Giai đoạn 1: Đánh giá kỹ thuật (1 máy mẫu + chip mục tiêu ưu tiên) → Giai đoạn 2: Ký phân phối quốc gia kèm bộ hồ sơ kỹ thuật & bảng giá đại lý → Giai đoạn 3: Mở rộng sang các nước EAEU khác theo mốc sản lượng năm và hỗ trợ bản địa hóa tiếng Nga.`,
+      pt: `### Modelo de Distribuição: De Belarus à Expansão Regional na EAEU
+
+Fase 1: Avaliação técnica com 1 unidade demo e chips prioritários → Fase 2: Distribuição nacional autorizada com tabela de preços para distribuidores e apoio documental → Fase 3: Expansão para a região EAEU/RUCIS conforme metas anuais, com opção de localização em russo.`,
+    },
+    faqs: [
+      {
+        q: { en: "Can one CarryOn analyzer run canine, feline, swine, and meat-species ID chips?", zh: "同一台 CarryOn 分析仪能否同时运行犬猫、猪病和肉源鉴定芯片？", ja: "1台のCarryOnで犬猫・豚・食肉種鑑定チップをすべて実行できますか？", vi: "Một máy CarryOn có chạy được cả chip chó, mèo, lợn và định danh thịt không?", pt: "Um único CarryOn executa chips para cães, gatos, suínos e identificação de carnes?" },
+        a: { en: "Yes. CarryOn P1000Q and CarryOn P4000Q use the same microfluidic chip platform across all 25 standard chips: canine (CPV/CDV/CCoV, respiratory, tick-borne), feline (FeLV/FIV/FPV, respiratory), 13 swine pathogens (including ASF, PRRS, CSF, FMD), and 3 meat-species quad chips. Targets outside the standard list (such as FIP or Brucella) can be discussed as custom-panel projects.", zh: "可以。CarryOn P1000Q 与 P4000Q 共用同一套微流控芯片平台，直接覆盖标准 25 款芯片：犬三联（细小/犬瘟/冠状、呼吸道、蜱传）、猫三联（FeLV/FIV/FPV、呼吸道）、13 款猪病（含非瘟、蓝耳、猪瘟、口蹄疫）及 3 款肉源四联鉴别芯片。标准目录外靶标（如猫传腹 FIP、布鲁氏菌）可洽谈定制开发。", ja: "はい。CarryOn P1000Q／P4000Q は同一プラットフォームで犬・猫・豚13種・食肉種鑑定3種の全標準チップに対応します。FIPやブルセラ等の標準外項目はカスタム開発の相談が可能です。", vi: "Có. CarryOn P1000Q và P4000Q dùng chung nền tảng chip vi lưu cho cả 25 chip tiêu chuẩn (chó, mèo, 13 bệnh lợn gồm ASF/PRRS/CSF và 3 chip định danh loài thịt). Các mục tiêu ngoài danh mục (như FIP, Brucella) có thể trao đổi phát triển riêng.", pt: "Sim. O CarryOn P1000Q e o P4000Q compartilham a mesma plataforma para todos os 25 chips padrão (cães, gatos, 13 alvos suínos incluindo ASF/PRRS/CSF e 3 chips de espécies de carne). Alvos adicionais como PIF ou Brucella podem ser avaliados sob projeto personalizado." },
+      },
+      {
+        q: { en: "How do Belarus or EAEU distributors start with an evaluation order and territory exclusivity?", zh: "白俄罗斯或 EAEU 分销商如何申请评估样机与区域独家经销？", ja: "ベラルーシ・EAEU代理店は評価発注や独占契約をどう進められますか？", vi: "Nhà phân phối tại Belarus hoặc EAEU bắt đầu đặt mẫu đánh giá và đàm phán độc quyền thế nào?", pt: "Como distribuidores de Belarus ou da EAEU iniciam um pedido de avaliação e exclusividade territorial?" },
+        a: { en: "Most partners begin with 1 evaluation analyzer plus starter chips (50 chips per target) to complete lab verification and key-account demos. After technical sign-off, national exclusivity for Belarus — with a clear milestone path to expand into broader EAEU/RUCIS territories — is structured around mutually agreed annual volume commitments.", zh: "多数渠道商从 1 台评估样机加首批靶标芯片（每靶标 50 片起）起步，完成实验室比对与大客户演示后，即可按双方商定的年度采购目标签署白俄罗斯单国独家协议，并约定后续扩展至 EAEU/独联体区域的里程碑。", ja: "多くのパートナーは評価機1台＋スターターチップ（標的あたり50枚〜）で検証を開始し、年間販売目標に合意した上で単国独占契約とEAEU展開ロードマップを締結します。", vi: "Đa số đối tác bắt đầu với 1 máy đánh giá kèm bộ chip khởi đầu (50 chip/mục tiêu) để kiểm chứng tại lab, sau đó ký độc quyền quốc gia cho Belarus kèm lộ trình mở rộng sang EAEU theo cam kết sản lượng năm.", pt: "A maioria inicia com 1 analisador de avaliação e chips iniciais (50 unidades por alvo) para validação técnica; após aprovação, a exclusividade em Belarus com expansão gradual para a EAEU é definida mediante metas anuais acordadas." },
+      },
+      {
+        q: { en: "What regulatory documents can Yinrui Bio provide for Belarus and EAEU registration?", zh: "针对白俄罗斯与 EAEU 市场注册，胤瑞生物能提供哪些文件？", ja: "ベラルーシ・EAEU登録に向けてどのような書類を提供できますか？", vi: "Yinrui Bio cung cấp những tài liệu gì hỗ trợ đăng ký tại Belarus và EAEU?", pt: "Quais documentos a Yinrui Bio fornece para registro em Belarus e na EAEU?" },
+        a: { en: "Yinrui Bio supplies the manufacturing ISO 13485 certificate, technical datasheets, English IFUs, available analytical validation summaries, and batch QC documentation to support filings by the local license holder. Under EEC Decision No. 140 (unified EAEU veterinary diagnostic rules scheduled for 1 March 2027), exact filing steps should be verified locally at the time of import.", zh: "胤瑞生物可提供工厂 ISO 13485 体系证书、技术规格书、英文说明书、现有分析性能验证摘要与批次质控文件，协助当地持证代理商办理注册。按欧亚经济委员会第 140 号决定（计划 2027 年 3 月 1 日生效），具体申报要求请按进口时点由当地合规团队核实。", ja: "ISO 13485証明書、技術仕様書、英文IFU、分析性能サマリー、バッチQC書類を提供します。EEC決定第140号（2027年3月1日施行予定）に基づく具体的な申請手順は現地代理店にてご確認ください。", vi: "Yinrui Bio cung cấp chứng nhận ISO 13485, bảng thông số kỹ thuật, IFU tiếng Anh, tóm tắt dữ liệu thẩm định hiện có và hồ sơ QC theo lô để đối tác bản địa làm thủ tục đăng ký theo lộ trình Quyết định EEC số 140.", pt: "Fornecemos certificado ISO 13485, fichas técnicas, IFUs em inglês, resumos analíticos disponíveis e registros de controle de lote para apoiar o registro pelo importador local conforme a Decisão EEC nº 140." },
+      },
+      {
+        q: { en: "Do CarryOn chips need refrigerated shipping to Belarus during winter or summer?", zh: "芯片运往白俄罗斯在冬夏季是否需要冷链？", ja: "ベラルーシ輸送時に冷蔵チェーンは必要ですか？", vi: "Chip CarryOn vận chuyển sang Belarus có cần chuỗi lạnh không?", pt: "Os chips CarryOn precisam de transporte refrigerado para Belarus?" },
+        a: { en: "No cold chain is required. Pre-loaded microfluidic chips store at room temperature (15–30 °C), avoiding dry-ice surcharges and simplifying customs clearance. During severe winter transit, standard insulated air or heated-container freight is recommended to keep cargo above freezing.", zh: "无需冷链。预置试剂的微流控芯片支持 15–30 °C 常温储运，免除干冰运费并简化清关。严冬运输时建议使用常规保温空运或恒温集装箱，避免货物受冻。", ja: "コールドチェーンは不要です（15〜30°C室温保存）。厳冬期は凍結防止のため通常の保温航空便や定温コンテナの利用を推奨します。", vi: "Không cần chuỗi lạnh (bảo quản nhiệt độ phòng 15–30 °C), giảm chi phí đá khô và đơn giản hóa thông quan. Vào mùa đông lạnh sâu, nên chọn vận chuyển hàng không hoặc container tránh đóng băng.", pt: "Não exige cadeia fria (armazenamento a 15–30 °C). No inverno rigoroso, recomenda-se transporte aéreo ou contêiner com proteção contra congelamento." },
+      },
+      {
+        q: { en: "Is a Russian-language software interface or private-label packaging available?", zh: "是否支持俄语操作界面或 OEM 贴牌包装？", ja: "ロシア語UIやOEM／プライベートラベルに対応できますか？", vi: "Có hỗ trợ giao diện tiếng Nga hoặc bao bì nhãn riêng (OEM) không?", pt: "Há suporte para interface em russo ou embalagem private-label (OEM)?" },
+        a: { en: "Standard units ship with English and Chinese interfaces. Russian UI localization, Russian IFUs/labels, and private-label OEM packaging can be arranged for authorized regional distributors based on agreed order volumes — contact our export team for project lead times.", zh: "标配为中英文界面。面向签约区域分销商，可按约定订单规模安排俄语界面、俄语标签/说明书本地化及 OEM 贴牌包装，具体开发周期请联系外贸团队确认。", ja: "標準仕様は英語・中国語UIです。認定地域代理店向けには発注規模に応じてロシア語UI・ラベル・OEMパッケージの対応が可能です。", vi: "Máy tiêu chuẩn có giao diện tiếng Anh và tiếng Trung. Với nhà phân phối khu vực ký hợp đồng, chúng tôi có thể triển khai giao diện tiếng Nga, nhãn tiếng Nga và đóng gói OEM theo sản lượng thỏa thuận.", pt: "As unidades padrão incluem interface em inglês e chinês. Localização em russo e embalagem OEM/private label podem ser negociadas para distribuidores regionais conforme volume contratado." },
+      },
+    ],
+  },
 ];
+
+// Shared flag emoji lookup for all market country codes
+export const MARKET_FLAGS: Record<string, string> = {
+  US: "\u{1F1FA}\u{1F1F8}",
+  BR: "\u{1F1E7}\u{1F1F7}",
+  IN: "\u{1F1EE}\u{1F1F3}",
+  DE: "\u{1F1E9}\u{1F1EA}",
+  JP: "\u{1F1EF}\u{1F1F5}",
+  AU: "\u{1F1E6}\u{1F1FA}",
+  GB: "\u{1F1EC}\u{1F1E7}",
+  TH: "\u{1F1F9}\u{1F1ED}",
+  VN: "\u{1F1FB}\u{1F1F3}",
+  BY: "\u{1F1E7}\u{1F1FE}",
+};
 
 // Helper functions
 export function getMarketBySlug(slug: string): Market | undefined {

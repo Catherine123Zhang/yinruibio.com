@@ -4,7 +4,7 @@ import { getDictionary } from "@/dictionaries";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { markets, getMarketBySlug, getAllMarketSlugs } from "@/data/markets";
+import { markets, getMarketBySlug, getAllMarketSlugs, MARKET_FLAGS } from "@/data/markets";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
 import InquiryFormCompact from "@/components/InquiryFormCompact";
 import CatalogButton from "@/components/CatalogButton";
@@ -52,6 +52,43 @@ export async function generateMetadata({
   };
 }
 
+function renderInlineText(text: string): React.ReactNode {
+  const parts: React.ReactNode[] = [];
+  let remaining = text;
+  let key = 0;
+
+  while (remaining.length > 0) {
+    const boldMatch = remaining.match(/\*\*(.+?)\*\*/);
+    const italicMatch = remaining.match(/(?<!\*)\*([^*]+?)\*(?!\*)/);
+
+    const candidates: { index: number; length: number; element: React.ReactNode }[] = [];
+    if (boldMatch && boldMatch.index !== undefined) {
+      candidates.push({
+        index: boldMatch.index,
+        length: boldMatch[0].length,
+        element: <strong key={`b-${key++}`} className="font-semibold text-[var(--color-primary)]">{boldMatch[1]}</strong>,
+      });
+    }
+    if (italicMatch && italicMatch.index !== undefined) {
+      candidates.push({
+        index: italicMatch.index,
+        length: italicMatch[0].length,
+        element: <em key={`i-${key++}`} className="italic">{italicMatch[1]}</em>,
+      });
+    }
+    if (candidates.length === 0) {
+      parts.push(remaining);
+      break;
+    }
+    candidates.sort((a, b) => a.index - b.index);
+    const best = candidates[0];
+    if (best.index > 0) parts.push(remaining.slice(0, best.index));
+    parts.push(best.element);
+    remaining = remaining.slice(best.index + best.length);
+  }
+  return parts.length === 1 ? parts[0] : parts;
+}
+
 /* Render markdown-like section content with headings, lists, paragraphs */
 function renderSection(content: string) {
   const lines = content.split("\n");
@@ -68,9 +105,9 @@ function renderSection(content: string) {
       continue;
     }
 
-    // Bold section headers like **USDA-APHIS:**
-    if (line.startsWith("**") && line.includes(":**")) {
-      const match = line.match(/^\*\*(.+?):\*\*\s*(.*)/);
+    // Bold section headers like **USDA-APHIS:** or **欧亚经济联盟：**
+    if (line.startsWith("**") && (line.includes(":**") || line.includes("：**"))) {
+      const match = line.match(/^\*\*(.+?)[:：]\*\*\s*(.*)/);
       if (match) {
         elements.push(
           <div key={`bh-${i}`} className="mt-6 first:mt-0">
@@ -79,7 +116,7 @@ function renderSection(content: string) {
             </h4>
             {match[2] && (
               <p className="mt-1 text-[var(--color-text-light)] leading-relaxed">
-                {match[2]}
+                {renderInlineText(match[2])}
               </p>
             )}
           </div>
@@ -100,7 +137,7 @@ function renderSection(content: string) {
       elements.push(
         <ul key={`ul-${i}`} className="mt-2 space-y-1.5 list-disc list-inside text-[var(--color-text-light)]">
           {items.map((item, idx) => (
-            <li key={idx} className="text-sm leading-relaxed">{item}</li>
+            <li key={idx} className="text-sm leading-relaxed">{renderInlineText(item)}</li>
           ))}
         </ul>
       );
@@ -111,7 +148,7 @@ function renderSection(content: string) {
     // Regular paragraph
     elements.push(
       <p key={`p-${i}`} className="mt-3 text-[var(--color-text-light)] leading-relaxed">
-        {line}
+        {renderInlineText(line)}
       </p>
     );
   }
@@ -201,16 +238,7 @@ export default async function MarketDetailPage({
 
   const labels = sectionLabels[loc];
 
-  const flagMap: Record<string, string> = {
-    US: "\u{1F1FA}\u{1F1F8}",
-    BR: "\u{1F1E7}\u{1F1F7}",
-    IN: "\u{1F1EE}\u{1F1F3}",
-    DE: "\u{1F1E9}\u{1F1EA}",
-    JP: "\u{1F1EF}\u{1F1F5}",
-    AU: "\u{1F1E6}\u{1F1FA}",
-    GB: "\u{1F1EC}\u{1F1E7}",
-    TH: "\u{1F1F9}\u{1F1ED}",
-  };
+  const flagMap = MARKET_FLAGS;
 
   return (
     <main>

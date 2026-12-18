@@ -129,6 +129,7 @@ function renderMarkdown(content: string, locale: string) {
 
     while (remaining.length > 0) {
       const boldMatch = remaining.match(/\*\*(.+?)\*\*/);
+      const italicMatch = remaining.match(/(?<!\*)\*([^*]+?)\*(?!\*)/);
       const linkMatch = remaining.match(/\[([^\]]+)\]\(([^)]+)\)/);
 
       type InlineMatch = { index: number; length: number; element: React.ReactNode };
@@ -142,8 +143,18 @@ function renderMarkdown(content: string, locale: string) {
         });
       }
 
+      if (italicMatch && italicMatch.index !== undefined) {
+        candidates.push({
+          index: italicMatch.index,
+          length: italicMatch[0].length,
+          element: <em key={`i-${key++}`} className="italic">{italicMatch[1]}</em>,
+        });
+      }
+
       if (linkMatch && linkMatch.index !== undefined) {
-        const href = linkMatch[2].startsWith("/") ? `/${locale}${linkMatch[2].replace(/^\/en/, "")}` : linkMatch[2];
+        const href = linkMatch[2].startsWith("/")
+          ? `/${locale}${linkMatch[2].replace(/^\/(en|zh|ja|vi|pt)(?=\/|$)/, "")}`
+          : linkMatch[2];
         candidates.push({
           index: linkMatch.index,
           length: linkMatch[0].length,

@@ -30,7 +30,7 @@ export async function generateMetadata({
     en: "CarryOn P1000Q Portable PCR Analyzer — 2 kg Handheld qPCR Device",
     zh: "CarryOn P1000Q 便携式PCR分析仪 — 2公斤手持兽医诊断设备",
     ja: "CarryOn ポータブルPCRアナライザー — 2kgハンドヘルド獣医診断デバイス",
-    vi: "Máy PCR cầm tay CarryOn — Thiết bị chẩn đoán thú y cầm tay 2 kg",
+    vi: "Máy PCR cầm tay & Máy Real-Time PCR thú y CarryOn (2 kg)",
     pt: "Termociclador PCR portátil CarryOn — dispositivo de diagnóstico veterinário portátil de 2 kg",
   };
   const descMap: Record<string, string> = {
@@ -65,48 +65,84 @@ export default async function CarryOnDevicePage({
 
   const chipProducts = getChipProducts();
 
-  const deviceFaqs = [
-    {
-      q: "How does the CarryOn portable PCR analyzer work?",
-      a: "The CarryOn uses real-time fluorescence PCR with microfluidic chip technology. You simply load a sample (swab, blood, or saliva) into the pre-loaded microfluidic chip, insert it into the device, and the system automatically completes nucleic acid extraction, purification, and PCR amplification. Results appear on the built-in touchscreen in under 60 minutes.",
-    },
-    {
-      q: "What is the accuracy of the CarryOn PCR system?",
-      a: "The CarryOn delivers PCR-level accuracy with a sensitivity of 50 copies per test and a reproducibility of CV ≤ 3%. Real-time fluorescence PCR is the gold standard in molecular diagnostics, offering sensitivity above 99% and virtually zero false positives.",
-    },
-    {
-      q: "Does the CarryOn require regular maintenance?",
-      a: "The CarryOn requires minimal maintenance. The closed-system, single-use microfluidic chips eliminate contamination risk and the need for decontamination protocols. Simply charge the battery, keep the exterior clean, and store the device at room temperature. There are no consumable parts to replace on the device itself.",
-    },
-    {
-      q: "How long does the battery last on the CarryOn device?",
-      a: "The CarryOn's rechargeable lithium battery provides approximately 3.5 hours of continuous runtime, which is enough to run 3-4 complete tests on a single charge. The device can also operate while plugged in for unlimited testing sessions.",
-    },
-    {
-      q: "Do I need laboratory training to operate the CarryOn?",
-      a: "No laboratory training is required. The CarryOn is designed as a sample-in, result-out system. The entire PCR process — extraction, purification, amplification, and detection — happens automatically inside the sealed microfluidic chip. Any staff member can be trained to operate it in approximately 30 minutes.",
-    },
-    {
-      q: "What certifications does the CarryOn device hold?",
-      a: "The CarryOn device does not currently hold CE certification. The manufacturing facility is ISO 13485 certified. The company has also been recognized as a National High-Tech Enterprise and a Ningbo 'Specialized & Innovative' SME.",
-    },
-    {
-      q: "What is the warranty on the CarryOn PCR analyzer?",
-      a: "The CarryOn comes with a manufacturer warranty covering hardware defects. Contact our sales team for specific warranty terms for your region. Extended warranty and service agreements are also available for distribution partners.",
-    },
-    {
-      q: "Can the CarryOn be used on swine farms for African swine fever (ASF) and PRRS testing?",
-      a: "Yes. The CarryOn runs a 13-chip swine disease panel — African swine fever (ASFV), PRRSV, classical swine fever (CSFV), pseudorabies (PRV), PCV2, Glaesserella parasuis, Actinobacillus pleuropneumoniae, TGEV, rotavirus, PEDV, porcine parvovirus, foot-and-mouth disease and Japanese encephalitis — on whole blood, serum, swabs, feces or tissue, with results in under 60 minutes. Because the device weighs 2 kg, runs on battery, and the chips store at room temperature, a field technician can test directly at the farm gate or pen — no cold chain, no laboratory. Vet-pharma distributors typically pair one CarryOn per field team for surveillance, quarantine decisions, and pre-movement screening.",
-    },
-    {
-      q: "How does the CarryOn compare with a benchtop real-time PCR machine?",
-      a: "A benchtop qPCR system (typically 10–20 kg, 4–7 channels, mains power, 96-well plates) belongs in a laboratory and needs a separate extraction step, trained staff, and cold-chain reagents. The CarryOn trades plate capacity for portability: one sample-to-answer chip per run, 5-color detection, 2 kg, 3.5-hour battery, and no extraction equipment. For farm-level or clinic-level testing, the CarryOn delivers PCR-grade results where a benchtop system cannot physically go. Many distributors stock both: benchtop units for the central lab, CarryOn units for field teams.",
-    },
-    {
-      q: "Can the CarryOn device connect to my clinic's computer system?",
-      a: "Yes. The CarryOn supports WiFi connectivity for wireless result transfer. Test results can be exported from the built-in touchscreen system and integrated into your clinic's medical records. The proprietary software provides automatic result interpretation and report generation.",
-    },
-  ];
+  const deviceFaqs =
+    lang === "vi"
+      ? [
+          {
+            q: "Giá máy PCR cầm tay / giá máy real-time PCR CarryOn bao nhiêu?",
+            a: "Giá máy PCR cầm tay CarryOn P1000Q phụ thuộc vào cấu hình gói đánh giá hay số lượng đại lý phân phối, danh mục chip xét nghiệm đi kèm (bệnh lợn/heo, chó mèo, định danh thịt) và điều kiện giao hàng (FOB Ninh Ba hoặc giao nhanh). Vui lòng liên hệ bộ phận kinh doanh qua biểu mẫu báo giá hoặc WhatsApp để nhận báo giá máy real-time PCR và chính sách thiết bị demo cập nhật nhất.",
+          },
+          {
+            q: "Máy real-time PCR cầm tay CarryOn hoạt động như thế nào?",
+            a: "CarryOn là máy PCR huỳnh quang thời gian thực (real-time PCR) sử dụng chip vi lưu kín dùng một lần. Bạn chỉ cần nạp mẫu (máu toàn phần EDTA, huyết thanh, tăm bông hoặc dịch mô) vào chip đã nạp sẵn thuốc thử, lắp vào máy và thiết bị tự động tách chiết, tinh sạch axit nucleic và khuếch đại PCR 5 màu. Kết quả hiển thị trên màn hình cảm ứng trong 40–60 phút (bước khuếch đại ~40 phút).",
+          },
+          {
+            q: "Máy PCR CarryOn có xét nghiệm dịch tả lợn châu Phi (ASF), bệnh tai xanh (PRRS) và dịch tả lợn cổ điển (CSF) tại trại lợn/trại heo không?",
+            a: "Có. CarryOn chạy trọn bộ 13 chip bệnh lợn (heo): dịch tả lợn châu Phi (dịch tả heo châu Phi — ASFV), bệnh tai xanh (heo tai xanh — PRRSV), dịch tả lợn cổ điển (CSFV), giả dại (PRV), PCV2, PEDV, TGEV, rotavirus, APP, Glaesserella parasuis, PPV, lở mồm long móng (FMDV) và viêm não Nhật Bản (JEV). Máy nặng 2,0 kg, chạy pin khoảng 3,5 giờ, chip bảo quản nhiệt độ phòng (15–30 °C) nên kỹ thuật viên xét nghiệm trực tiếp tại cổng trại không cần phòng lab hay chuỗi lạnh.",
+          },
+          {
+            q: "Máy PCR cầm tay CarryOn khác gì máy real-time PCR để bàn?",
+            a: "Máy real-time PCR để bàn (10–20 kg, điện lưới, đĩa 96 giếng) cần phòng lab cố định, máy tách chiết riêng, nhân sự chuyên môn và hóa chất bảo quản lạnh. Máy PCR cầm tay CarryOn nặng 2,0 kg, tích hợp tách chiết tự động ngay trong chip kín và chạy pin 3,5 giờ, giúp xét nghiệm ngay tại trại lợn/trại heo hoặc phòng khám thú y. Nhiều đại lý thuốc thú y trang bị cả hai: máy để bàn cho lab trung tâm và CarryOn cho đội kỹ thuật hiện trường.",
+          },
+          {
+            q: "Độ nhạy và độ lặp lại của máy real-time PCR CarryOn như thế nào?",
+            a: "Theo thông số công bố của Yinrui Bio, hệ thống CarryOn có giới hạn phát hiện (LoD) 50 bản sao/xét nghiệm và độ tái lập CV ≤ 3%, sử dụng công nghệ PCR huỳnh quang thời gian thực 5 kênh (có đối chứng nội kiểm soát ức chế phản ứng). Với bệnh thuộc diện phải báo cáo, kết quả sàng lọc dương tính vẫn cần xác nhận theo quy định của phòng thí nghiệm thú y có thẩm quyền.",
+          },
+          {
+            q: "Vận hành máy PCR cầm tay có cần kỹ thuật viên phòng thí nghiệm không?",
+            a: "Không cần đào tạo phòng lab chuyên sâu. Toàn bộ bước tách chiết, tinh sạch và khuếch đại diễn ra tự động trong chip vi lưu kín theo quy trình nạp mẫu – ra kết quả (sample-to-result). Nhân viên thú y hoặc kỹ thuật trại có thể làm chủ thao tác sau khoảng 30 phút hướng dẫn.",
+          },
+          {
+            q: "Pin máy PCR CarryOn dùng được bao lâu và có cần bảo trì phức tạp không?",
+            a: "Pin lithium sạc lại cho thời gian hoạt động liên tục khoảng 3,5 giờ (đủ 3–4 lượt chạy tại trại) và có thể cắm nguồn trực tiếp khi chạy nhiều mẫu. Nhờ thiết kế chip kín dùng một lần giúp tránh nhiễm chéo aerosol, thiết bị không có linh kiện tiêu hao phải thay định kỳ.",
+          },
+          {
+            q: "Chứng nhận và hỗ trợ đăng ký lưu hành tại Việt Nam như thế nào?",
+            a: "Nhà máy sản xuất Yinrui Bio đạt hệ thống quản lý chất lượng ISO 13485 (lưu ý thiết bị CarryOn hiện chưa có chứng nhận CE). Đối với đối tác phân phối tại Việt Nam, chúng tôi cung cấp đầy đủ hồ sơ kỹ thuật (ISO 13485, bảng thông số, IFU, tài liệu xác nhận) và bộ mẫu đánh giá để phối hợp thủ tục đăng ký theo quy định địa phương.",
+          },
+        ]
+      : [
+          {
+            q: "How does the CarryOn portable PCR analyzer work?",
+            a: "The CarryOn uses real-time fluorescence PCR with microfluidic chip technology. You simply load a sample (swab, blood, or saliva) into the pre-loaded microfluidic chip, insert it into the device, and the system automatically completes nucleic acid extraction, purification, and PCR amplification. Results appear on the built-in touchscreen in 40–60 minutes (~40 min PCR amplification).",
+          },
+          {
+            q: "What is the accuracy of the CarryOn PCR system?",
+            a: "The CarryOn delivers real-time fluorescence PCR performance with a published limit of detection of 50 copies per test and reproducibility of CV ≤ 3%, with internal control channels built into each microfluidic chip.",
+          },
+          {
+            q: "Does the CarryOn require regular maintenance?",
+            a: "The CarryOn requires minimal maintenance. The closed-system, single-use microfluidic chips eliminate contamination risk and the need for decontamination protocols. Simply charge the battery, keep the exterior clean, and store the device at room temperature. There are no consumable parts to replace on the device itself.",
+          },
+          {
+            q: "How long does the battery last on the CarryOn device?",
+            a: "The CarryOn's rechargeable lithium battery provides approximately 3.5 hours of continuous runtime, which is enough to run 3-4 complete tests on a single charge. The device can also operate while plugged in for unlimited testing sessions.",
+          },
+          {
+            q: "Do I need laboratory training to operate the CarryOn?",
+            a: "No laboratory training is required. The CarryOn is designed as a sample-in, result-out system. The entire PCR process — extraction, purification, amplification, and detection — happens automatically inside the sealed microfluidic chip. Any staff member can be trained to operate it in approximately 30 minutes.",
+          },
+          {
+            q: "What certifications does the CarryOn device hold?",
+            a: "The CarryOn device does not currently hold CE certification. The manufacturing facility is ISO 13485 certified. The company has also been recognized as a National High-Tech Enterprise and a Ningbo 'Specialized & Innovative' SME.",
+          },
+          {
+            q: "What is the warranty on the CarryOn PCR analyzer?",
+            a: "The CarryOn comes with a manufacturer warranty covering hardware defects. Contact our sales team for specific warranty terms for your region. Extended warranty and service agreements are also available for distribution partners.",
+          },
+          {
+            q: "Can the CarryOn be used on swine farms for African swine fever (ASF) and PRRS testing?",
+            a: "Yes. The CarryOn runs a 13-chip swine disease panel — African swine fever (ASFV), PRRSV, classical swine fever (CSFV), pseudorabies (PRV), PCV2, Glaesserella parasuis, Actinobacillus pleuropneumoniae, TGEV, rotavirus, PEDV, porcine parvovirus, foot-and-mouth disease and Japanese encephalitis — on whole blood, serum, swabs, feces or tissue, with results in 40–60 minutes. Because the device weighs 2 kg, runs on battery, and the chips store at room temperature, a field technician can test directly at the farm gate or pen — no cold chain, no laboratory.",
+          },
+          {
+            q: "How does the CarryOn compare with a benchtop real-time PCR machine?",
+            a: "A benchtop qPCR system (typically 10–20 kg, 4–7 channels, mains power, 96-well plates) belongs in a laboratory and needs a separate extraction step, trained staff, and cold-chain reagents. The CarryOn trades plate capacity for portability: one sample-to-answer chip per run, 5-color detection, 2 kg, 3.5-hour battery, and no extraction equipment. Many distributors stock both: benchtop units for the central lab, CarryOn units for field teams.",
+          },
+          {
+            q: "Can the CarryOn device connect to my clinic's computer system?",
+            a: "Yes. The CarryOn supports WiFi connectivity for wireless result transfer. Test results can be exported from the built-in touchscreen system and integrated into your clinic's medical records. The proprietary software provides automatic result interpretation and report generation.",
+          },
+        ];
 
   const steps = [
     {
@@ -355,7 +391,7 @@ export default async function CarryOnDevicePage({
       <section className="py-20">
         <div className="mx-auto max-w-5xl px-6">
           <h2 className="text-3xl font-bold text-center text-[var(--color-primary)]">
-            {L({ en: "CarryOn vs. Benchtop Real-Time PCR", zh: "CarryOn 与台式荧光定量 PCR 对比", ja: "CarryOn とベンチトップ型リアルタイムPCRの比較", pt: "CarryOn vs. PCR em tempo real de bancada", vi: "CarryOn so với PCR huỳnh quang thời gian thực để bàn" })}
+            {L({ en: "CarryOn vs. Benchtop Real-Time PCR", zh: "CarryOn 与台式荧光定量 PCR 对比", ja: "CarryOn とベンチトップ型リアルタイムPCRの比較", pt: "CarryOn vs. PCR em tempo real de bancada", vi: "So sánh Máy Real-Time PCR Cầm Tay CarryOn và Máy PCR Để Bàn" })}
           </h2>
           <p className="mt-4 text-center text-[var(--color-text-light)] max-w-3xl mx-auto">
             {L({ en: "Both deliver real-time fluorescence PCR accuracy. The difference is where the test can happen: a benchtop system stays in the laboratory, the CarryOn goes to the farm, the clinic, or the checkpoint.", zh: "两者都是实时荧光定量 PCR 级别的准确度，区别在于检测能在哪里发生：台式机留在实验室，CarryOn 可以带到猪场、诊所和检疫点。", ja: "どちらもリアルタイム蛍光PCRの精度を提供します。違いは検査を行える場所です。ベンチトップ型はラボに据え置き、CarryOn は農場・クリニック・検疫所へ持ち運べます。", pt: "Ambos oferecem a precisão da PCR em tempo real por fluorescência. A diferença está em onde o teste pode ser realizado: um sistema de bancada permanece no laboratório, enquanto o CarryOn vai para a fazenda, a clínica veterinária ou o posto de fiscalização.", vi: "Cả hai đều mang lại độ chính xác của PCR huỳnh quang thời gian thực. Khác biệt nằm ở nơi có thể thực hiện xét nghiệm: hệ thống để bàn chỉ đặt tại phòng xét nghiệm, còn CarryOn có thể đến trang trại, phòng khám thú y hoặc trạm kiểm dịch." })}
@@ -390,7 +426,7 @@ export default async function CarryOnDevicePage({
       <section className="py-20 bg-[var(--color-bg)]">
         <div className="mx-auto max-w-7xl px-6">
           <h2 className="text-3xl font-bold text-center text-[var(--color-primary)]">
-            {L({ en: "Test Panels by Animal & Application", zh: "按动物与应用分类的检测芯片", ja: "動物・用途別の検査パネル", pt: "Painéis de teste por animal e aplicação", vi: "Bộ xét nghiệm theo loài vật & ứng dụng" })}
+            {L({ en: "Test Panels by Animal & Application", zh: "按动物与应用分类的检测芯片", ja: "動物・用途別の検査パネル", pt: "Painéis de teste por animal e aplicação", vi: "Danh mục chip máy PCR thú y cho trại lợn (trại heo) & phòng khám" })}
           </h2>
           <p className="mt-4 text-center text-[var(--color-text-light)] max-w-2xl mx-auto">
             {L({ en: "One CarryOn device runs every chip below — including a 13-target swine disease panel developed for farms, veterinary stations and quarantine checkpoints. Custom multiplex panels are available for distribution partners.", zh: "一台 CarryOn 可运行以下全部芯片——包括为猪场、兽医站和检疫点开发的 13 项猪病检测 panel。经销合作伙伴可定制多重检测 panel。", ja: "1台の CarryOn で以下すべてのチップを実行できます。農場・獣医ステーション・検疫所向けに開発した13項目の豚疾病パネルも含まれます。販売パートナー向けのカスタムマルチプレックスパネルも対応可能です。", pt: "Um único dispositivo CarryOn executa todos os chips abaixo — incluindo um painel de doenças suínas com 13 alvos, desenvolvido para fazendas, postos veterinários e postos de controle de quarentena. Painéis multiplex personalizados estão disponíveis para parceiros de distribuição.", vi: "Một thiết bị CarryOn có thể chạy mọi chip dưới đây — bao gồm bộ xét nghiệm bệnh ở lợn gồm 13 mục tiêu, được phát triển cho trại lợn, trạm thú y và chốt kiểm dịch. Các bộ xét nghiệm multiplex tùy chỉnh sẵn có cho đối tác phân phối." })}
@@ -539,6 +575,65 @@ export default async function CarryOnDevicePage({
               <p className="mt-2 text-sm text-[var(--color-text-light)]">
                 {lang === "zh" ? "了解微流控PCR技术和工作原理。" : lang === "ja" ? "マイクロ流体PCR技術と仕組みについて。" : lang === "vi" ? "Tìm hiểu về công nghệ PCR vi lưu và cách hoạt động." : lang === "pt" ? "Saiba mais sobre a tecnologia de PCR microfluídico e como ela funciona." : "Learn about microfluidic PCR technology and how it works."}
               </p>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Related Veterinary Guides (Swine PCR Cluster Backlinks) */}
+      <section className="py-16 bg-[var(--color-bg)]">
+        <div className="mx-auto max-w-7xl px-6">
+          <h2 className="text-2xl font-bold text-[var(--color-primary)] mb-8">
+            {L({
+              en: "On-Farm Swine PCR Field Guides",
+              zh: "猪场现场 PCR 检测指南",
+              ja: "農場向け豚疾病 PCR 検査ガイド",
+              vi: "Hướng dẫn xét nghiệm máy PCR tại trại lợn (trại heo)",
+              pt: "Guias de PCR em campo para suinocultura",
+            })}
+          </h2>
+          <div className="grid gap-6 sm:grid-cols-3">
+            <Link
+              href={`/${locale}/blog/african-swine-fever-symptoms-lesions-pcr-testing/`}
+              className="group block rounded-xl bg-white p-6 shadow-sm border border-[var(--color-border)] hover:shadow-md hover:border-[var(--color-accent)]/30 transition-all"
+            >
+              <h3 className="text-base font-semibold text-[var(--color-primary)] group-hover:text-[var(--color-accent)] transition-colors">
+                {L({
+                  en: "African Swine Fever (ASF): Symptoms, Lesions & On-Farm PCR",
+                  zh: "非洲猪瘟（ASF）：症状、病变与现场 PCR 检测",
+                  ja: "アフリカ豚熱（ASF）：症状・病変と現場PCR検査",
+                  vi: "Dịch tả lợn châu Phi (dịch tả heo châu Phi): Triệu chứng & xét nghiệm PCR tại trại",
+                  pt: "Peste Suína Africana (PSA): Sintomas e Teste PCR",
+                })}
+              </h3>
+            </Link>
+            <Link
+              href={`/${locale}/blog/prrs-blue-ear-disease-pigs-symptoms-differential-pcr-testing/`}
+              className="group block rounded-xl bg-white p-6 shadow-sm border border-[var(--color-border)] hover:shadow-md hover:border-[var(--color-accent)]/30 transition-all"
+            >
+              <h3 className="text-base font-semibold text-[var(--color-primary)] group-hover:text-[var(--color-accent)] transition-colors">
+                {L({
+                  en: "PRRS \"Blue Ear\" in Pigs: Differential Diagnosis & PCR Testing",
+                  zh: "猪蓝耳病（PRRS）：症状鉴别与 PCR 检测",
+                  ja: "PRRS（豚繁殖・呼吸障害症候群）：鑑別診断とPCR検査",
+                  vi: "Bệnh tai xanh ở lợn (heo tai xanh — PRRS): Phân biệt và xét nghiệm PCR",
+                  pt: "PRRS em Suínos: Diagnóstico Diferencial e PCR",
+                })}
+              </h3>
+            </Link>
+            <Link
+              href={`/${locale}/blog/classical-swine-fever-csf-pigs-symptoms-differential-pcr-testing/`}
+              className="group block rounded-xl bg-white p-6 shadow-sm border border-[var(--color-border)] hover:shadow-md hover:border-[var(--color-accent)]/30 transition-all"
+            >
+              <h3 className="text-base font-semibold text-[var(--color-primary)] group-hover:text-[var(--color-accent)] transition-colors">
+                {L({
+                  en: "Classical Swine Fever (CSF): How It Differs from ASF & PCR Testing",
+                  zh: "经典猪瘟（CSF）：与非瘟鉴别及现场 PCR 检测",
+                  ja: "豚熱（CSF）：ASFとの鑑別と現場PCR検査",
+                  vi: "Bệnh dịch tả lợn cổ điển (dịch tả heo cổ điển — CSF): Phân biệt ASF & xét nghiệm PCR",
+                  pt: "Peste Suína Clássica (CSF): Diferença da PSA e Teste PCR",
+                })}
+              </h3>
             </Link>
           </div>
         </div>

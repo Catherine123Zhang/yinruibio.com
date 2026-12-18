@@ -4,7 +4,7 @@ import { getDictionary } from "@/dictionaries";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import Link from "next/link";
-import { markets } from "@/data/markets";
+import { markets, MARKET_FLAGS } from "@/data/markets";
 import { breadcrumbSchema } from "@/lib/schema";
 import InquiryFormCompact from "@/components/InquiryFormCompact";
 
@@ -28,11 +28,11 @@ export async function generateMetadata({
     pt: "Mercados Globais — Plataforma de PCR Portátil CarryOn",
   };
   const descriptions: Record<Locale, string> = {
-    en: "Explore CarryOn portable PCR diagnostics availability across 8 key global markets. Regulatory pathways, shipping logistics, and distribution partnerships for veterinary molecular diagnostics.",
-    zh: "探索CarryOn便携式PCR诊断在全球8个重点市场的可用性。兽医分子诊断的监管途径、物流和分销合作。",
-    ja: "8つの主要グローバル市場でのCarryOnポータブルPCR診断の展開をご覧ください。獣医分子診断の規制経路、物流、販売パートナーシップ。",
-    vi: "Khám phá tính sẵn có của xét nghiệm PCR cầm tay CarryOn tại 8 thị trường toàn cầu trọng điểm. Lộ trình pháp lý, hậu cần vận chuyển và quan hệ đối tác phân phối cho chẩn đoán phân tử thú y.",
-    pt: "Explore a disponibilidade de diagnósticos de PCR portáteis CarryOn em 8 principais mercados globais. Vias regulatórias, logística de envio e parcerias de distribuição para diagnóstico molecular veterinário.",
+    en: "Explore CarryOn portable PCR diagnostics availability across 10 key global markets including Vietnam, Germany, Belarus/EAEU, Brazil, and the US. Regulatory pathways, shipping logistics, and distribution partnerships.",
+    zh: "探索CarryOn便携式PCR诊断在全球10个重点市场（含越南、德国、白俄罗斯/EAEU、巴西、美国）的监管路径、物流与分销合作。",
+    ja: "ベトナム・ドイツ・ベラルーシ/EAEU・ブラジル・米国など10の主要グローバル市場でのCarryOnポータブルPCR診断の展開、規制経路、販売パートナーシップ。",
+    vi: "Khám phá nền tảng xét nghiệm PCR cầm tay CarryOn tại 10 thị trường trọng điểm (Việt Nam, Đức, Belarus/EAEU, Brazil, Hoa Kỳ): lộ trình pháp lý, vận chuyển và hợp tác phân phối.",
+    pt: "Explore a disponibilidade da plataforma de PCR portátil CarryOn em 10 mercados globais estratégicos, com vias regulatórias, logística e parcerias de distribuição.",
   };
 
   return {
@@ -71,16 +71,7 @@ export default async function MarketsPage({
     pt: "O diagnóstico PCR portátil CarryOn está disponível em todo o mundo. Conheça as vias regulatórias, a logística de envio e as oportunidades de distribuição no seu mercado.",
   };
 
-  const flagMap: Record<string, string> = {
-    US: "\u{1F1FA}\u{1F1F8}",
-    BR: "\u{1F1E7}\u{1F1F7}",
-    IN: "\u{1F1EE}\u{1F1F3}",
-    DE: "\u{1F1E9}\u{1F1EA}",
-    JP: "\u{1F1EF}\u{1F1F5}",
-    AU: "\u{1F1E6}\u{1F1FA}",
-    GB: "\u{1F1EC}\u{1F1E7}",
-    TH: "\u{1F1F9}\u{1F1ED}",
-  };
+  const flagMap = MARKET_FLAGS;
 
   return (
     <main>
@@ -156,7 +147,7 @@ export default async function MarketsPage({
         <div className="mx-auto max-w-7xl px-6">
           <div className="grid grid-cols-2 gap-8 md:grid-cols-4 text-center text-white">
             <div>
-              <div className="text-2xl sm:text-3xl font-bold">8+</div>
+              <div className="text-2xl sm:text-3xl font-bold">{markets.length}</div>
               <div className="mt-1 text-sm text-white/70">
                 {locale === "zh" ? "目标市场" : locale === "ja" ? "ターゲット市場" : locale === "vi" ? "Thị trường mục tiêu" : locale === "pt" ? "Mercados-alvo" : "Target Markets"}
               </div>

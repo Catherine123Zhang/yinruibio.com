@@ -30,6 +30,268 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "classical-swine-fever-csf-pigs-symptoms-differential-pcr-testing",
+    title: "Classical Swine Fever (CSF) in Pigs: Symptoms, How It Differs from ASF, and On-Farm PCR Testing",
+    seoTitle: "Classical Swine Fever (CSF): Symptoms, vs ASF & PCR",
+    excerpt: "How to recognise classical swine fever (CSF / hog cholera) in pigs, why it cannot be separated from African swine fever (ASF) or PRRS by clinical signs alone, and how to choose samples and RT-PCR testing on the farm. Based on WOAH Terrestrial Manual Chapter 3.9.2 and Yinrui Bio published specifications.",
+    date: "2026-12-18",
+    readTime: "8 min read",
+    category: "Disease Guide",
+    coverImage: "/images/products/carryon-device.png",
+    relatedProducts: ["classical-swine-fever-csfv", "african-swine-fever", "prrsv-test"],
+    content: `Last updated: 18 December 2026 · Clinical and diagnostic facts in this guide come from the WOAH (World Organisation for Animal Health) Classical Swine Fever disease page and Chapter 3.9.2 of the WOAH Terrestrial Manual. Product parameters come from Yinrui Bio's published specifications. This guide is for diagnostic reference only — always notify veterinary authorities and work with a licensed veterinarian when swine fever is suspected.
+
+## Quick Answer
+
+**Classical swine fever (CSF, also called hog cholera) is caused by an RNA pestivirus (CSFV) and is clinically indistinguishable from African swine fever (ASF).** Both cause high fever, huddling, purple skin discoloration on the ears and abdomen, hemorrhages, and sudden mortality in pigs. Because CSF is vaccine-preventable while ASF requires strict stamping-out and movement standstills, **confirmation requires a laboratory or point-of-care RT-PCR test** on EDTA whole blood, tonsil, or lymph node samples. Classical swine fever does not infect humans.
+
+### Key takeaways
+
+- **Virus:** Classical swine fever virus (CSFV), an RNA virus in the genus *Pestivirus* (distinct from ASFV, a large DNA virus) (WOAH).
+- **Avoid heparin tubes:** WOAH Terrestrial Manual Chapter 3.9.2 specifically notes that heparin can inhibit PCR reactions; use **EDTA whole blood** or serum/tissue samples for RT-PCR.
+- **Test CSF and ASF together:** Running CSFV and ASFV chips side by side on the same sample rules out or confirms the two most look-alike hemorrhagic swine diseases within one hour.
+- **Official confirmation:** For primary outbreaks or trade-sensitive decisions, WOAH recommends confirming positive screening results through the national reference laboratory.
+
+---
+
+## Symptoms of Classical Swine Fever by Clinical Form
+
+WOAH classifies CSF into acute, chronic, and congenital forms depending on strain virulence, pig age, and herd immunity:
+
+| Clinical Form | Typical Signs (WOAH) | Field Impact |
+|---|---|---|
+| **Acute CSF** (high-virulence strains) | High fever (40–42 °C), huddling, loss of appetite, conjunctivitis, constipation followed by diarrhea, unsteady gait/weaving, purple ears/belly/legs after several days | High mortality in naïve herds; looks identical to acute ASF |
+| **Subacute / Chronic CSF** | Intermittent fever, stunted growth, chronic diarrhea, skin lesions, temporary apparent recovery followed by relapse | Pigs shed virus for weeks before dying; difficult to spot without PCR |
+| **Congenital / Low-virulence CSF** | Sow reproductive failure (abortions, stillbirths, mummified piglets), congenital tremor ("shaker pigs"), persistently infected piglets | Persistently infected piglets look normal at birth but shed CSFV continuously |
+
+Post-mortem lesions in acute CSF frequently include petechial hemorrhages on the kidneys ("turkey egg kidney"), swollen hemorrhagic lymph nodes, splenic infarcts, and button ulcers in the large intestine (especially in subacute/chronic cases). However, **none of these lesions is unique to CSF** — ASF and severe bacterial septicemia produce overlapping lesions.
+
+---
+
+## Classical Swine Fever (CSF) vs African Swine Fever (ASF) vs PRRS
+
+Because farm biosecurity and veterinary control actions diverge sharply between CSF, ASF, and PRRS, visual inspection alone is risky:
+
+| Feature | Classical Swine Fever (CSF) | African Swine Fever (ASF) | PRRS (Blue Ear) |
+|---|---|---|---|
+| **Pathogen** | CSFV (RNA *Pestivirus*) | ASFV (DNA *Asfarviridae*) | PRRSV (RNA *Arteriviridae*) |
+| **Core clinical signs** | Fever, huddling, conjunctivitis, constipation → diarrhea, ataxia, purple ears/belly | High fever, cyanotic skin, bloody diarrhea, sudden deaths across all ages | Sow late abortions + piglet respiratory distress ("thumping"), transient blue ears |
+| **Typical lesions** | Kidney petechiae, splenic infarcts, button ulcers (chronic) | Severely enlarged dark spleen, widespread organ hemorrhage | Interstitial pneumonia, enlarged lymph nodes |
+| **Vaccination** | Effective modified live & marker vaccines widely used | Restricted; check national veterinary rules | Modified live & killed vaccines available |
+| **Infects humans?** | No (WOAH) | No (WOAH) | No evidence (WOAH) |
+| **Diagnostic confirmation** | **RT-PCR** (RNA), virus isolation, antigen/antibody ELISA | **Real-time PCR** (DNA), virus isolation | **RT-PCR** (RNA), herd ELISA |
+
+See our dedicated guides on [African swine fever symptoms and PCR testing](/en/blog/african-swine-fever-symptoms-lesions-pcr-testing/) and [PRRS blue ear differential diagnosis](/en/blog/prrs-blue-ear-disease-pigs-symptoms-differential-pcr-testing/) for side-by-side comparison.
+
+---
+
+## Diagnostic Methods and Sample Selection (WOAH Ch. 3.9.2)
+
+According to Chapter 3.9.2 of the WOAH Terrestrial Manual:
+
+| Method | Detects | Best Use & Practical Limitations |
+|---|---|---|
+| **Real-time RT-PCR** | CSFV viral RNA | Highest sensitivity for early/acute infection before antibodies appear; detects viral RNA in EDTA blood, serum, tonsil, spleen, or lymph node |
+| **Antigen ELISA / FAT** | Viral antigen | Useful for herd screening, lower analytical sensitivity than RT-PCR in low-viral-load or early samples |
+| **Antibody ELISA / VNT** | Anti-CSFV antibodies | Antibodies appear 2–3 weeks post-infection — too late for outbreak triage; maternal and vaccine antibodies confound single samples |
+| **Virus isolation** | Live CSFV | Reference lab method only; requires cell culture facilities and takes days |
+
+### Practical sampling checklist for swine farms
+
+1. **Choose febrile pigs early in the course of disease:** Collect **EDTA-anticoagulated whole blood** (avoid heparin, which inhibits PCR enzymes) or serum from 3–5 pigs currently running a fever.
+2. **Post-mortem samples:** Tonsil is the primary target tissue for CSFV, followed by mandibular/retropharyngeal lymph nodes, spleen, and kidney.
+3. **Avoid cross-contamination:** Use sterile single-use collection tubes and separate gloves per pen. See our [veterinary sample collection & handling guide](/en/blog/veterinary-sample-collection-handling-guide/).
+
+---
+
+## On-Farm Real-Time PCR Testing for CSF
+
+When a farm or veterinary station faces febrile pigs with purple ears, waiting 24–72 hours for a regional laboratory delays quarantine decisions.
+
+| Specification | Yinrui Bio CSFV Test Chip on CarryOn |
+|---|---|
+| **Target pathogen** | Classical Swine Fever Virus (CSFV) |
+| **Technology** | Closed-system microfluidic real-time fluorescence RT-PCR (automated extraction + amplification) |
+| **Supported samples** | Whole blood (EDTA), serum, tissue |
+| **Sample-to-result time** | **40–60 minutes** (incl. automated extraction; ~40 min PCR amplification) |
+| **Chip storage** | Room temperature (15–30 °C) — no cold chain required |
+| **Portable analyzer** | [CarryOn P1000Q](/en/products/carryon-device/): 2.0 kg, ~3.5 h battery, 5-color fluorescence |
+| **Parallel multi-disease run** | [CarryOn P4000Q](/en/products/carryon-p4000q/): 4 independent modules to run CSFV, ASFV, PRRSV, and PCV2 simultaneously |
+
+**Differential screening workflow:** Load the same EDTA blood sample onto the [CSFV test chip](/en/products/test-chips/classical-swine-fever-csfv/), the [ASFV test chip](/en/products/test-chips/african-swine-fever/), and the [PRRSV test chip](/en/products/test-chips/prrsv-test/). All 13 swine disease panels run on the same portable analyzer — view the full menu on our [swine PCR test kits page](/en/swine-pcr-test-kits/).
+
+**Important boundary on vaccination & confirmation:** Standard CSFV RT-PCR assays detect viral RNA and do not automatically differentiate field virus from live-attenuated vaccine strains unless a validated DIVA/marker assay protocol is specified. In recently vaccinated herds or suspected primary outbreaks, always confirm positive results with the designated veterinary authority laboratory.
+
+Veterinary distributors, swine integrators, and clinics can [request a technical dossier or evaluation set](/en/contact/?product=CSFV+Test+Chip) (1 analyzer + starter chips).
+
+---
+
+## Biosecurity & Control Principles (WOAH)
+
+- **Strict movement control:** Stop pig, vehicle, and equipment movement immediately upon suspicion of hemorrhagic swine fever until PCR clarifies the pathogen.
+- **Swill feeding prohibition:** Heat-inactivate or eliminate untreated pork scraps — CSFV survives months in chilled or frozen pork products.
+- **Vaccination discipline:** In endemic regions where CSF vaccination is practiced, follow veterinarian-guided maternal-antibody timing so piglets are not vaccinated too early or left unprotected.
+
+---
+
+## Sources
+
+- WOAH, Classical Swine Fever disease information page (clinical forms, transmission, human health, prevention).
+- WOAH Terrestrial Manual, Chapter 3.9.2 Classical Swine Fever (sampling, EDTA vs heparin PCR inhibition, RT-PCR and confirmatory testing).
+- Yinrui Bio published technical specifications for CarryOn P1000Q, CarryOn P4000Q, and the CSFV / ASFV / PRRSV microfluidic test chips.`,
+    faqs: [
+      {
+        q: "Can you tell classical swine fever (CSF) apart from African swine fever (ASF) without a lab test?",
+        a: "No. According to WOAH, acute CSF and ASF produce virtually identical clinical signs and post-mortem lesions (high fever, purple ears and abdomen, hemorrhages, high mortality). Confirmation requires PCR testing — RT-PCR for CSFV RNA and real-time PCR for ASFV DNA.",
+      },
+      {
+        q: "Which sample is best for classical swine fever PCR testing?",
+        a: "For live febrile pigs, EDTA whole blood or serum is preferred; avoid heparinized tubes because heparin can inhibit PCR amplification (WOAH Terrestrial Manual Ch. 3.9.2). For necropsied pigs, tonsil, lymph nodes, and spleen are priority tissues.",
+      },
+      {
+        q: "Does classical swine fever infect humans?",
+        a: "No. Classical swine fever virus only infects domestic and wild pigs and poses no zoonotic threat to humans.",
+      },
+      {
+        q: "Can CarryOn test for CSF, ASF, and PRRS from the same blood sample on the farm?",
+        a: "Yes. The CarryOn P1000Q runs single-use microfluidic chips for CSFV, ASFV, and PRRSV in 40–60 minutes (extraction included), and the four-module CarryOn P4000Q can run up to four different swine chips simultaneously. Positive screening results for notifiable diseases must still be confirmed by the official reference laboratory.",
+      },
+      {
+        q: "Can a standard CSFV PCR chip distinguish vaccine virus from field virus (DIVA)?",
+        a: "Standard CSFV PCR detects CSFV RNA and Yinrui Bio does not claim DIVA differentiation on the standard CSFV chip without specific written validation documentation. Interpret positive results in recently vaccinated pigs together with your veterinarian and reference laboratory.",
+      },
+    ],
+    translations: {
+      vi: {
+        title: "Bệnh dịch tả lợn cổ điển (CSF): Triệu chứng, phân biệt với dịch tả lợn châu Phi và xét nghiệm PCR tại trại",
+        seoTitle: "Bệnh dịch tả lợn cổ điển (CSF): Triệu chứng & PCR",
+        excerpt: "Cách nhận biết bệnh dịch tả lợn cổ điển (dịch tả heo cổ điển, CSF), bảng phân biệt với dịch tả lợn châu Phi (ASF) và bệnh tai xanh (PRRS), cách lấy mẫu máu EDTA chuẩn WOAH và quy trình xét nghiệm real-time PCR tại trại trong 40–60 phút.",
+        category: "Hướng dẫn bệnh thú y",
+        readTime: "8 phút đọc",
+        content: `Cập nhật lần cuối: 18/12/2026 · Thông tin lâm sàng và chẩn đoán trong bài lấy từ trang thông tin bệnh Dịch tả lợn cổ điển (CSF) và Chương 3.9.2 Sổ tay chẩn đoán động vật trên cạn của WOAH (Tổ chức Thú y Thế giới). Thông số thiết bị lấy từ tài liệu kỹ thuật đã công bố của Yinrui Bio. Bài viết nhằm hỗ trợ nhận biết và xét nghiệm — khi nghi ngờ dịch tả ở lợn/heo, hãy báo ngay cơ quan thú y và làm việc với bác sĩ thú y.
+
+## Trả lời nhanh
+
+**Bệnh dịch tả lợn cổ điển (dịch tả heo cổ điển, tên tiếng Anh: Classical Swine Fever — CSF) do virus ARN thuộc chi Pestivirus gây ra và không thể phân biệt bằng mắt thường với dịch tả lợn châu Phi (ASF).** Cả hai bệnh đều khiến lợn (heo) sốt cao 40–42 °C, nằm chồng đống, bỏ ăn, xuất huyết và tím tai, tím bụng, tỷ lệ chết cao. Điểm khác biệt sống còn là **dịch tả lợn cổ điển có vắc-xin phòng bệnh hiệu quả**, còn dịch tả lợn châu Phi đòi hỏi khoanh vùng và xử lý ổ dịch nghiêm ngặt. Muốn khẳng định đúng bệnh phải **xét nghiệm RT-PCR** trên mẫu máu toàn phần chống đông EDTA, hạch hạnh nhân (amidan) hoặc hạch lâm ba. Bệnh dịch tả lợn cổ điển **không lây sang người**.
+
+### Điểm chính cần nhớ cho chủ trại & bác sĩ thú y
+
+- **Tác nhân:** Virus dịch tả lợn cổ điển (CSFV — virus ARN), khác hoàn toàn virus dịch tả lợn châu Phi (ASFV — virus ADN) (WOAH).
+- **Không dùng ống chống đông Heparin:** Chương 3.9.2 Sổ tay WOAH lưu ý Heparin có thể ức chế phản ứng PCR; hãy lấy **máu toàn phần ống EDTA** hoặc huyết thanh/mô để xét nghiệm RT-PCR.
+- **Chạy song song CSF và ASF:** Trên cùng một mẫu máu lợn/heo sốt, chạy đồng thời chip CSFV và ASFV giúp loại trừ nhanh hai bệnh xuất huyết giống nhau nhất trong vòng dưới 60 phút.
+- **Khẳng định chính thức:** Với ổ dịch mới hoặc quyết định kiểm dịch, kết quả sàng lọc dương tính cần được phòng thí nghiệm tham chiếu của cơ quan thú y xác nhận theo quy định.
+
+---
+
+## Triệu chứng bệnh dịch tả lợn cổ điển (dịch tả heo cổ điển) theo từng thể
+
+Theo WOAH, biểu hiện bệnh phụ thuộc vào độc lực chủng virus, lứa tuổi lợn (heo) và tình trạng miễn dịch của đàn:
+
+| Thể bệnh | Triệu chứng điển hình (WOAH) | Ý nghĩa tại trại |
+|---|---|---|
+| **Thể cấp tính** (chủng độc lực cao) | Sốt cao 40–42 °C, nằm tụm đống, bỏ ăn, viêm kết mạc mắt có ghèn, lúc đầu táo bón sau tiêu chảy, đi loạng choạng yếu chân sau; sau vài ngày da tai, bụng và mặt trong đùi tím bầm | Tỷ lệ chết rất cao ở đàn chưa tiêm phòng; lâm sàng giống hệt dịch tả lợn châu Phi cấp tính |
+| **Thể bán cấp / Mạn tính** | Sốt lên xuống từng đợt, còi cọc chậm lớn, tiêu chảy kéo dài, có lúc tưởng hồi phục rồi tái phát và chết | Lợn/heo bài thải virus kéo dài nhiều tuần, dễ lây âm thầm nếu không xét nghiệm PCR |
+| **Thể bẩm sinh / Độc lực thấp** | Lợn nái sảy thai, thai chết lưu, thai khô; lợn con sinh ra run rẩy bẩm sinh (hội chứng heo run) hoặc yếu chết sớm | Lợn con nhiễm bẩm sinh nhìn bề ngoài bình thường nhưng bài thải CSFV liên tục |
+
+Về bệnh tích mổ khám, thể cấp tính thường gặp xuất huyết điểm lấm tấm ở thận ("thận đốm trứng gà tây"), hạch lâm ba sưng xuất huyết viền đỏ, nhồi máu rìa lách; thể mạn tính có thể thấy **nốt loét hình cúc áo** ở manh tràng và kết tràng. Tuy nhiên WOAH nhấn mạnh **không thể chỉ dựa vào bệnh tích để kết luận**, vì ASF và một số bệnh kế phát vi khuẩn có biểu hiện trùng lặp.
+
+---
+
+## Phân biệt dịch tả lợn cổ điển (CSF) với dịch tả lợn châu Phi (ASF) và bệnh tai xanh (PRRS)
+
+Cả ba bệnh đều gây sốt cao, đỏ hoặc tím tai và thiệt hại nặng cho trại lợn (trại heo):
+
+| Tiêu chí | Dịch tả lợn cổ điển (CSF) | Dịch tả lợn châu Phi (ASF) | Bệnh tai xanh (PRRS / heo tai xanh) |
+|---|---|---|---|
+| **Tác nhân** | Virus CSFV (ARN) | Virus ASFV (ADN) | Virus PRRSV (ARN) |
+| **Triệu chứng nổi bật** | Sốt, nằm chồng đống, ghèn mắt, táo bón → tiêu chảy, đi loạng choạng, tím tai/bụng | Sốt rất cao, xuất huyết dưới da, tiêu chảy lẫn máu, chết đột ngột mọi lứa tuổi | Nái sảy thai cuối kỳ + lợn con thở giật bụng, tím tai thoáng qua |
+| **Bệnh tích gợi ý** | Xuất huyết điểm thận, nhồi máu lách, loét hình cúc áo (mạn tính) | Lách sưng to đen bở, xuất huyết lan rộng nội tạng | Viêm phổi kẽ, hạch sưng |
+| **Vắc-xin phòng bệnh** | Có vắc-xin hiệu quả, dùng phổ biến | Hạn chế, tuân theo hướng dẫn Cục Thú y | Có vắc-xin nhược độc & vô hoạt |
+| **Lây sang người?** | Không (WOAH) | Không (WOAH) | Không có bằng chứng (WOAH) |
+| **Xét nghiệm khẳng định** | **RT-PCR** tìm ARN virus CSFV | **Real-time PCR** tìm ADN virus ASFV | **RT-PCR** tìm ARN virus PRRSV |
+
+Xem chi tiết hai bệnh dễ nhầm nhất tại: [hướng dẫn triệu chứng & xét nghiệm PCR dịch tả lợn châu Phi (ASF)](/vi/blog/african-swine-fever-symptoms-lesions-pcr-testing/) và [hướng dẫn nhận biết bệnh tai xanh ở lợn / heo tai xanh (PRRS)](/vi/blog/prrs-blue-ear-disease-pigs-symptoms-differential-pcr-testing/).
+
+---
+
+## Phương pháp chẩn đoán & cách lấy mẫu chuẩn WOAH (Chương 3.9.2)
+
+| Phương pháp | Phát hiện gì | Ưu điểm và giới hạn thực tế |
+|---|---|---|
+| **Real-time RT-PCR** | ARN virus CSFV | Độ nhạy cao nhất, phát hiện sớm ngay từ những ngày đầu lợn sốt trước khi có kháng thể; chạy trên máu EDTA, huyết thanh, amidan, lách, hạch |
+| **ELISA kháng nguyên / FAT** | Kháng nguyên virus | Hỗ trợ sàng lọc đàn, nhưng độ nhạy thấp hơn RT-PCR ở mẫu tải lượng virus thấp |
+| **ELISA kháng thể** | Kháng thể kháng CSFV | Kháng thể chỉ xuất hiện sau 2–3 tuần, quá muộn khi cần xử lý ổ dịch; dễ nhiễu bởi kháng thể mẹ truyền và vắc-xin |
+| **Phân lập virus** | Virus sống | Chỉ làm ở phòng thí nghiệm tham chiếu, tốn nhiều ngày |
+
+### Lưu ý lấy mẫu tại trại lợn / trại heo
+
+1. **Chọn đúng con:** Lấy **máu toàn phần ống chống đông EDTA** (tránh ống Heparin vì Heparin ức chế phản ứng PCR) từ 3–5 con lợn/heo đang sốt cao, bỏ ăn.
+2. **Mẫu mổ khám:** Ưu tiên **hạch hạnh nhân (amidan)**, hạch dưới hàm, lách và thận từ lợn vừa chết.
+3. **Tránh nhiễm chéo:** Thay găng tay và dùng ống lấy mẫu vô trùng riêng cho từng ô chuồng.
+
+---
+
+## Xét nghiệm Real-Time PCR dịch tả lợn cổ điển ngay tại trại
+
+Thay vì chờ 24–72 giờ gửi mẫu lên phòng lab trung tâm, các trại lợn quy mô lớn và đại lý thuốc thú y có thể sàng lọc tại chỗ bằng [máy PCR cầm tay CarryOn P1000Q](/vi/products/carryon-device/):
+
+| Hạng mục | Chip xét nghiệm CSFV Yinrui Bio trên máy CarryOn |
+|---|---|
+| **Mục tiêu phát hiện** | Virus dịch tả lợn cổ điển (CSFV) |
+| **Công nghệ** | Chip vi lưu kín real-time RT-PCR (tự động tách chiết + khuếch đại) |
+| **Loại mẫu** | Máu toàn phần (EDTA), huyết thanh, mô |
+| **Thời gian từ mẫu đến kết quả** | **40–60 phút** (đã gồm tách chiết tự động; bước khuếch đại ~40 phút) |
+| **Bảo quản chip** | Nhiệt độ phòng (15–30 °C) — không cần chuỗi lạnh |
+| **Thiết bị chạy tại trại** | [Máy PCR cầm tay CarryOn P1000Q](/vi/products/carryon-device/): nặng 2,0 kg, pin ~3,5 giờ, 5 kênh huỳnh quang |
+| **Chạy song song nhiều bệnh** | [CarryOn P4000Q](/vi/products/carryon-p4000q/): 4 mô-đun độc lập, chạy cùng lúc CSFV, ASFV, PRRSV và PCV2 |
+
+**Lợi ích chẩn đoán phân biệt:** Từ cùng một ống máu EDTA, kỹ thuật viên có thể chạy [chip xét nghiệm CSFV](/vi/products/test-chips/classical-swine-fever-csfv/), [chip xét nghiệm ASF](/vi/products/test-chips/african-swine-fever/) và [chip xét nghiệm PRRSV](/vi/products/test-chips/prrsv-test/) để biết ngay ổ dịch là dịch tả cổ điển, dịch tả châu Phi hay tai xanh. Xem trọn bộ 13 chip bệnh lợn tại trang [bộ kit xét nghiệm PCR cho lợn](/vi/swine-pcr-test-kits/).
+
+**Lưu ý khi đàn vừa tiêm vắc-xin:** Chip CSFV tiêu chuẩn phát hiện ARN virus CSFV và không tuyên bố phân biệt chủng vắc-xin với chủng thực địa (DIVA) nếu chưa có hồ sơ xác nhận riêng. Với đàn mới tiêm phòng hoặc ca nghi ổ dịch mới, luôn phối hợp bác sĩ thú y và phòng thí nghiệm của cơ quan thú y để khẳng định chính thức.
+
+Đại lý thuốc thú y, công ty thức ăn chăn nuôi và trại lợn có thể [liên hệ nhận báo giá và bộ đánh giá thử nghiệm](/vi/contact/?product=CSFV+Test+Chip) (1 máy + chip khởi đầu).
+
+---
+
+## Phòng bệnh và an toàn sinh học theo khuyến nghị WOAH
+
+- **Kiểm soát xuất nhập:** Dừng ngay việc di chuyển lợn/heo, xe cộ và dụng cụ khi có dấu hiệu sốt xuất huyết cho đến khi có kết quả PCR.
+- **Không dùng thức ăn thừa chưa nấu chín kỹ:** Virus CSFV tồn tại rất lâu trong thịt lợn ướp lạnh hoặc đông lạnh.
+- **Lịch tiêm phòng đúng thời điểm:** Tiêm vắc-xin dịch tả lợn cổ điển theo lịch của bác sĩ thú y để tránh kháng thể mẹ truyền trung hòa vắc-xin ở lợn con.
+
+---
+
+## Nguồn tham khảo
+
+- WOAH — Trang thông tin bệnh Classical Swine Fever (triệu chứng các thể bệnh, đường lây, kiểm soát).
+- WOAH Terrestrial Manual, Chương 3.9.2 Classical Swine Fever (chọn mẫu, chống đông EDTA so với Heparin, RT-PCR và xác nhận phòng thí nghiệm).
+- Tài liệu thông số kỹ thuật đã công bố của Yinrui Bio cho CarryOn P1000Q, CarryOn P4000Q và các chip CSFV, ASFV, PRRSV.`,
+        faqs: [
+          {
+            q: "Có phân biệt được bệnh dịch tả lợn cổ điển (CSF) và dịch tả lợn châu Phi (ASF) bằng mắt thường không?",
+            a: "Không. Theo WOAH, thể cấp tính của dịch tả lợn cổ điển và dịch tả lợn châu Phi có triệu chứng và bệnh tích gần như giống hệt nhau (sốt cao, tím tai tím bụng, xuất huyết nội tạng, chết nhiều). Phải xét nghiệm RT-PCR (CSFV) và real-time PCR (ASFV) mới phân biệt chính xác.",
+          },
+          {
+            q: "Xét nghiệm PCR dịch tả lợn cổ điển nên lấy mẫu gì?",
+            a: "Với lợn/heo còn sống đang sốt, lấy máu toàn phần ống chống đông EDTA hoặc huyết thanh — tránh ống Heparin vì Heparin có thể ức chế phản ứng PCR (WOAH Chương 3.9.2). Với lợn mới chết, ưu tiên mẫu amidan, hạch lâm ba và lách.",
+          },
+          {
+            q: "Bệnh dịch tả lợn cổ điển có lây sang người không?",
+            a: "Không. Virus dịch tả lợn cổ điển chỉ gây bệnh trên lợn (heo) nhà và lợn rừng, không lây sang người.",
+          },
+          {
+            q: "Máy PCR cầm tay CarryOn có xét nghiệm được cùng lúc dịch tả cổ điển, dịch tả châu Phi và tai xanh không?",
+            a: "Có. Cùng một mẫu máu EDTA có thể chạy lần lượt chip CSFV, ASFV và PRRSV trên CarryOn P1000Q (40–60 phút/chip, gồm tách chiết tự động), hoặc chạy song song 4 chip cùng lúc trên CarryOn P4000Q. Kết quả dương tính với bệnh phải báo cáo vẫn cần phòng xét nghiệm thú y có thẩm quyền xác nhận.",
+          },
+          {
+            q: "Chip PCR dịch tả lợn cổ điển có phân biệt được virus vắc-xin với virus thực địa (DIVA) không?",
+            a: "Chip CSFV tiêu chuẩn phát hiện ARN virus CSFV và Yinrui Bio không tuyên bố khả năng phân biệt DIVA trên chip tiêu chuẩn khi chưa có hồ sơ xác nhận riêng. Nếu đàn lợn/heo vừa tiêm vắc-xin nhược độc, cần đối chiếu cùng bác sĩ thú y và phòng thí nghiệm tham chiếu.",
+          },
+        ],
+      },
+    },
+  },
+  {
     slug: "prrs-blue-ear-disease-pigs-symptoms-differential-pcr-testing",
     title: "PRRS \"Blue Ear\" Disease in Pigs: Symptoms, Differential Diagnosis and PCR Testing",
     seoTitle: "PRRS Blue Ear in Pigs: Symptoms, Diagnosis & PCR",
@@ -80,7 +342,7 @@ All three can cause fever, red or purple skin, abortion and deaths. The table sh
 | Vaccine | Modified live and killed vaccines available | Restricted, check national rules | Vaccines available |
 | Infects people? | No evidence (WOAH) | No | No |
 
-WOAH states that severe CSF looks very similar to ASF, and PRRS is on WOAH's differential list for ASF. Because the control measures are completely different, from vaccination and secondary-infection control for PRRS to movement standstill and culling for ASF, the cause has to be confirmed by testing. If ASF is possible, stop pig movements and inform the veterinary authority immediately, without waiting for any test result. Our [ASF symptoms and PCR guide](/en/blog/african-swine-fever-symptoms-lesions-pcr-testing/) covers ASF in detail.
+WOAH states that severe CSF looks very similar to ASF, and PRRS is on WOAH's differential list for ASF. Because the control measures are completely different, from vaccination and secondary-infection control for PRRS to movement standstill and culling for ASF, the cause has to be confirmed by testing. If ASF is possible, stop pig movements and inform the veterinary authority immediately, without waiting for any test result. Our [ASF symptoms and PCR guide](/en/blog/african-swine-fever-symptoms-lesions-pcr-testing/) and [classical swine fever (CSF) differential guide](/en/blog/classical-swine-fever-csf-pigs-symptoms-differential-pcr-testing/) cover both swine fevers in detail.
 
 ---
 
@@ -210,7 +472,7 @@ Cả ba bệnh đều có thể gây sốt, da đỏ hoặc tím, sảy thai và
 | Vắc xin | Có vắc xin nhược độc và vắc xin vô hoạt | Theo quy định của Nhà nước | Có vắc xin |
 | Lây sang người? | Không có bằng chứng (WOAH) | Không | Không |
 
-WOAH cho biết dịch tả lợn cổ điển thể nặng rất giống dịch tả lợn châu Phi, và bệnh tai xanh nằm trong danh sách chẩn đoán phân biệt của dịch tả lợn châu Phi. Cách xử lý ba bệnh hoàn toàn khác nhau, từ tiêm phòng và kiểm soát bội nhiễm với tai xanh, đến dừng xuất nhập và tiêu hủy với dịch tả lợn châu Phi, nên phải xét nghiệm để biết đúng bệnh. Nếu có khả năng là dịch tả lợn châu Phi, hãy dừng xuất nhập lợn và báo ngay cho cơ quan thú y, không chờ kết quả xét nghiệm. Xem thêm bài [dịch tả lợn châu Phi: triệu chứng, bệnh tích và xét nghiệm PCR](/en/blog/african-swine-fever-symptoms-lesions-pcr-testing/).
+WOAH cho biết dịch tả lợn cổ điển thể nặng rất giống dịch tả lợn châu Phi, và bệnh tai xanh nằm trong danh sách chẩn đoán phân biệt của dịch tả lợn châu Phi. Cách xử lý ba bệnh hoàn toàn khác nhau, từ tiêm phòng và kiểm soát bội nhiễm với tai xanh, đến dừng xuất nhập và tiêu hủy với dịch tả lợn châu Phi, nên phải xét nghiệm để biết đúng bệnh. Nếu có khả năng là dịch tả lợn châu Phi, hãy dừng xuất nhập lợn và báo ngay cho cơ quan thú y, không chờ kết quả xét nghiệm. Xem thêm bài [dịch tả lợn châu Phi: triệu chứng, bệnh tích và xét nghiệm PCR](/en/blog/african-swine-fever-symptoms-lesions-pcr-testing/) và [bệnh dịch tả lợn cổ điển (CSF): triệu chứng & phân biệt ASF](/en/blog/classical-swine-fever-csf-pigs-symptoms-differential-pcr-testing/).
 
 ---
 
