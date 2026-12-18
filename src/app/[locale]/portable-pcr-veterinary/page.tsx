@@ -1,4 +1,4 @@
-import { activeLocales, isValidLocale  } from "@/lib/i18n";
+import { activeLocales, isValidLocale, buildAlternates } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n";
 import { getDictionary } from "@/dictionaries";
 import { notFound } from "next/navigation";
@@ -23,17 +23,31 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   if (!isValidLocale(locale)) return {};
+  const titles: Record<Locale, string> = {
+    en: TITLE,
+    zh: "兽医便携式 PCR 诊断选购指南（2026）",
+    ja: "獣医用ポータブルPCR診断 完全導入ガイド（2026）",
+    vi: "Hướng dẫn chọn máy PCR cầm tay thú y (2026)",
+    pt: "Guia de termociclador PCR portátil veterinário (2026)",
+  };
+  const descriptions: Record<Locale, string> = {
+    en: DESCRIPTION,
+    zh: "面向兽医诊所与养殖场的便携式 PCR 分子诊断指南：工作原理、猪病与犬猫临床应用、平台对比及投入产出分析。",
+    ja: "動物病院・農場向けポータブルPCR分子診断ガイド。原理、臨床応用、プラットフォーム比較、導入ROIを解説。",
+    vi: "Hướng dẫn toàn diện về máy PCR cầm tay thú y: nguyên lý chẩn đoán phân tử tại chỗ, ứng dụng trại lợn & phòng khám, so sánh nền tảng và hiệu quả đầu tư.",
+    pt: "Guia completo de PCR portátil para clínicas veterinárias: como funciona o diagnóstico molecular no ponto de atendimento, aplicações e comparação de plataformas.",
+  };
   return {
-    title: TITLE,
-    description: DESCRIPTION,
-    alternates: { canonical: `/${locale}/portable-pcr-veterinary/` },
+    title: titles[locale],
+    description: descriptions[locale],
+    alternates: buildAlternates(locale, `/portable-pcr-veterinary/`),
   };
 }
 
 const FAQS = [
   {
     q: "What is portable PCR and how does it differ from laboratory PCR?",
-    a: "Portable PCR (Polymerase Chain Reaction) is a miniaturized, point-of-care version of the gold-standard molecular diagnostic technique used in reference laboratories. While lab-based PCR instruments weigh 20-50 kg, require trained technicians, and take 2-6 hours to deliver results, portable PCR devices like the CarryOn analyzer weigh under 1 kg, require no specialized training, and provide results in 40-60 minutes. The core technology — thermocycling to amplify target DNA/RNA sequences — is identical, so portable PCR achieves the same 95-99% sensitivity and specificity as laboratory systems. The key innovation enabling portability is microfluidic chip technology that miniaturizes the entire sample-to-result workflow onto a disposable chip.",
+    a: "Portable PCR (Polymerase Chain Reaction) is a miniaturized, point-of-care version of the gold-standard molecular diagnostic technique used in reference laboratories. While lab-based PCR instruments weigh 20-50 kg, require trained technicians, and take 2-6 hours to deliver results, portable PCR devices like the CarryOn analyzer weigh 2.0 kg, require no specialized training, and provide results in 40-60 minutes. The core technology — thermocycling to amplify target DNA/RNA sequences — is identical, so portable PCR achieves the same 95-99% sensitivity and specificity as laboratory systems. The key innovation enabling portability is microfluidic chip technology that miniaturizes the entire sample-to-result workflow onto a disposable chip.",
   },
   {
     q: "Which animal diseases can portable PCR detect?",

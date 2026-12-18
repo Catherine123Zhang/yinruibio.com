@@ -1,4 +1,4 @@
-import { activeLocales, isValidLocale  } from "@/lib/i18n";
+import { activeLocales, isValidLocale, buildAlternates } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n";
 import { getDictionary } from "@/dictionaries";
 import { notFound } from "next/navigation";
@@ -21,7 +21,7 @@ export async function generateMetadata({
   return {
     title: dict.technology.title,
     description: dict.technology.subtitle,
-    alternates: { canonical: `/${locale}/technology/` },
+    alternates: buildAlternates(locale, `/technology/`),
   };
 }
 

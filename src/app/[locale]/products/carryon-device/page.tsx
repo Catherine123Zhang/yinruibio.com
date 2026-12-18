@@ -1,4 +1,4 @@
-import { activeLocales, isValidLocale  } from "@/lib/i18n";
+import { activeLocales, isValidLocale, buildAlternates } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n";
 import { getDictionary } from "@/dictionaries";
 import { notFound } from "next/navigation";
@@ -9,6 +9,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FadeIn from "@/components/FadeIn";
 import InquiryFormCompact from "@/components/InquiryFormCompact";
+import CatalogButton from "@/components/CatalogButton";
 import ProductViewTracker from "@/components/ProductViewTracker";
 
 const device = products.find((p) => p.id === "carryon-device")!;
@@ -33,16 +34,16 @@ export async function generateMetadata({
     pt: "Termociclador PCR portátil CarryOn — dispositivo de diagnóstico veterinário portátil de 2 kg",
   };
   const descMap: Record<string, string> = {
-    en: "Handheld real-time fluorescence PCR analyzer. 2.0 kg, 5-color detection, results in 40 minutes. Battery-powered, no lab required. Detect African swine fever (ASF), PRRSV, canine, feline diseases & meat species. Manufactured under an ISO 13485 quality management system.",
-    zh: "手持式实时荧光PCR分析仪。2.0公斤，5色检测通道，40分钟出结果。电池供电，无需实验室。检测非洲猪瘟、蓝耳病、犬猫疾病及肉类鉴定。生产遵循 ISO 13485 质量管理体系。",
-    ja: "ハンドヘルド型リアルタイム蛍光PCRアナライザー。2.0kg、5色検出、40分で結果。バッテリー駆動、ラボ不要。アフリカ豚熱・PRRS・犬猫疾患・食肉種鑑定に対応。ISO 13485品質管理システムの下で製造。",
-    vi: "Máy PCR huỳnh quang thời gian thực (real-time PCR) cầm tay. Nặng 2,0 kg, phát hiện 5 màu, cho kết quả trong 40 phút. Dùng pin, không cần phòng xét nghiệm. Phát hiện dịch tả lợn châu Phi (ASF), PRRSV, bệnh ở chó, mèo và định danh loài thịt. Sản xuất theo hệ thống quản lý chất lượng ISO 13485.",
-    pt: "Termociclador PCR em tempo real por fluorescência portátil. 2,0 kg, detecção em 5 cores, resultados em 40 minutos. Alimentado por bateria, sem necessidade de laboratório. Detecta peste suína africana (PSA), PRRSV, doenças caninas e felinas e espécies de carne. Fabricado sob um sistema de gestão da qualidade ISO 13485.",
+    en: "Handheld real-time fluorescence PCR analyzer. 2.0 kg, 5-color detection, sample-to-result in 40–60 minutes (~40 min amplification). Battery-powered, no lab required. Detect African swine fever (ASF), PRRSV, canine, feline diseases & meat species. Manufactured under an ISO 13485 quality management system.",
+    zh: "手持式实时荧光PCR分析仪。2.0公斤，5色检测通道，40–60分钟完成样本到结果检测（扩增约40分钟）。电池供电，无需实验室。检测非洲猪瘟、蓝耳病、犬猫疾病及肉类鉴定。生产遵循 ISO 13485 质量管理体系。",
+    ja: "ハンドヘルド型リアルタイム蛍光PCRアナライザー。2.0kg、5色検出、抽出から増幅まで40〜60分（増幅約40分）で結果。バッテリー駆動、ラボ不要。アフリカ豚熱・PRRS・犬猫疾患・食肉種鑑定に対応。ISO 13485品質管理システムの下で製造。",
+    vi: "Máy PCR huỳnh quang thời gian thực (real-time PCR) cầm tay. Nặng 2,0 kg, phát hiện 5 màu, từ mẫu đến kết quả trong 40–60 phút (khuếch đại ~40 phút). Dùng pin, không cần phòng xét nghiệm. Phát hiện dịch tả lợn châu Phi (ASF), PRRSV, bệnh ở chó, mèo và định danh loài thịt. Sản xuất theo hệ thống quản lý chất lượng ISO 13485.",
+    pt: "Termociclador PCR em tempo real por fluorescência portátil. 2,0 kg, detecção em 5 cores, resultados da amostra ao laudo em 40–60 minutos (~40 min de amplificação). Alimentado por bateria, sem necessidade de laboratório. Detecta peste suína africana (PSA), PRRSV, doenças caninas e felinas e espécies de carne. Fabricado sob um sistema de gestão da qualidade ISO 13485.",
   };
   return {
     title: titleMap[lang] || titleMap.en,
     description: descMap[lang] || descMap.en,
-    alternates: { canonical: `/${locale}/products/carryon-device/` },
+    alternates: buildAlternates(locale, `/products/carryon-device/`),
   };
 }
 
@@ -260,20 +261,19 @@ export default async function CarryOnDevicePage({
                 </div>
               </div>
 
-              {/* CTAs */}
+              {/* CTAs — above 35% scroll fold (Clarity avg scroll depth 39.25%) */}
               <div className="mt-6 flex flex-col sm:flex-row gap-3">
                 <Link
                   href={`/${locale}/contact/?product=${encodeURIComponent("CarryOn Portable PCR Analyzer")}`}
-                  className="inline-flex items-center justify-center rounded-lg bg-[var(--color-accent)] px-8 py-3.5 text-base font-semibold text-white hover:bg-[var(--color-accent-light)] transition-colors"
+                  className="inline-flex items-center justify-center rounded-lg bg-[var(--color-accent)] px-7 py-3.5 text-base font-semibold text-white hover:bg-[var(--color-accent-light)] transition-colors"
                 >
-                  {dict.nav.requestDemo}
+                  {lang === "zh" ? "获取经销报价 / 样机" : lang === "ja" ? "代理店価格・デモを依頼" : lang === "vi" ? "Nhận báo giá phân phối / Demo" : lang === "pt" ? "Solicitar preço de distribuidor" : "Request Distributor Quote"}
                 </Link>
-                <Link
-                  href={`/${locale}/contact/?product=${encodeURIComponent("CarryOn Portable PCR Analyzer")}`}
-                  className="inline-flex items-center justify-center rounded-lg border border-[var(--color-border)] px-8 py-3.5 text-base font-semibold text-[var(--color-primary)] hover:bg-[var(--color-bg)] transition-colors"
-                >
-                  {lang === "zh" ? "获取报价" : lang === "ja" ? "見積もりを取得" : lang === "vi" ? "Nhận báo giá" : lang === "pt" ? "Solicitar orçamento" : "Get a Quote"}
-                </Link>
+                <CatalogButton
+                  locale={lang}
+                  label={lang === "zh" ? "下载产品目录 (PDF)" : lang === "ja" ? "製品カタログ (PDF)" : lang === "vi" ? "Tải Catalogue (PDF)" : lang === "pt" ? "Baixar Catálogo (PDF)" : "Download Catalog (PDF)"}
+                  className="inline-flex items-center justify-center rounded-lg border border-[var(--color-border)] px-7 py-3.5 text-base font-semibold text-[var(--color-primary)] hover:bg-[var(--color-bg)] transition-colors cursor-pointer"
+                />
               </div>
             </div>
           </div>

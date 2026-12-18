@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { notFound } from "next/navigation";
-import { activeLocales, isValidLocale  } from "@/lib/i18n";
+import { activeLocales, buildAlternates, getOgLocale, isValidLocale } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n";
 import { getDictionary } from "@/dictionaries";
 import Header from "@/components/Header";
@@ -28,11 +28,6 @@ export async function generateMetadata({
 
   const dict = await getDictionary(locale);
 
-  const languages: Record<string, string> = {};
-  for (const l of activeLocales) {
-    languages[l] = `https://yinruibio.com/${l}/`;
-  }
-
   return {
     title: {
       default: dict.meta.siteName,
@@ -40,16 +35,13 @@ export async function generateMetadata({
     },
     description: dict.meta.siteDescription,
     metadataBase: new URL("https://yinruibio.com"),
-    alternates: {
-      canonical: `/${locale}/`,
-      languages,
-    },
+    alternates: buildAlternates(locale, ""),
     openGraph: {
       title: dict.meta.siteName,
       description: dict.meta.siteDescription,
       url: `https://yinruibio.com/${locale}/`,
       siteName: dict.meta.siteName,
-      locale: locale === "zh" ? "zh_CN" : locale === "ja" ? "ja_JP" : locale === "vi" ? "en_US" : locale === "pt" ? "en_US" : "en_US",
+      locale: getOgLocale(locale),
       type: "website",
       images: [
         {

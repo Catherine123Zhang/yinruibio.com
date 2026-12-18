@@ -1,4 +1,4 @@
-import { activeLocales, isValidLocale  } from "@/lib/i18n";
+import { activeLocales, isValidLocale, buildAlternates, getOgLocale } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n";
 import { getDictionary } from "@/dictionaries";
 import { notFound } from "next/navigation";
@@ -33,12 +33,21 @@ export async function generateMetadata({
   return {
     title: market.heroTitle[locale as Locale],
     description: market.heroSubtitle[locale as Locale],
-    alternates: { canonical: `/${locale}/markets/${slug}/` },
+    alternates: buildAlternates(locale, `/markets/${slug}/`),
     openGraph: {
       title: market.heroTitle[locale as Locale],
       description: market.heroSubtitle[locale as Locale],
       type: "article",
+      locale: getOgLocale(locale),
       url: `https://yinruibio.com/${locale}/markets/${slug}/`,
+      images: [
+        {
+          url: "https://yinruibio.com/images/og-image.png",
+          width: 1200,
+          height: 630,
+          alt: market.heroTitle[locale as Locale],
+        },
+      ],
     },
   };
 }

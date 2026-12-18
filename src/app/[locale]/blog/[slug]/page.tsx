@@ -1,4 +1,4 @@
-import { activeLocales, isValidLocale  } from "@/lib/i18n";
+import { activeLocales, isValidLocale, buildAlternates, getOgLocale } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n";
 import { getDictionary } from "@/dictionaries";
 import { notFound } from "next/navigation";
@@ -34,11 +34,12 @@ export async function generateMetadata({
   return {
     title: t.seoTitle,
     description: t.excerpt,
-    alternates: { canonical: `/${locale}/blog/${slug}/` },
+    alternates: buildAlternates(locale, `/blog/${slug}/`),
     openGraph: {
       title: t.title,
       description: t.excerpt,
       type: "article",
+      locale: getOgLocale(locale),
       publishedTime: post.date,
       url: `https://yinruibio.com/${locale}/blog/${slug}/`,
       images: [

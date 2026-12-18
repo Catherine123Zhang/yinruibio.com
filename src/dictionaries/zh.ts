@@ -5,7 +5,7 @@ const zh: Dictionary = {
     brand: "胤瑞生物 Yinrui Bio",
     siteName: "胤瑞生物 — 便携式PCR检测平台",
     siteDescription:
-      "掌心实验室，PCR级精准检测。40分钟出结果，随时随地，无需培训。宠物诊断、病原体检测、肉源溯源鉴定。",
+      "掌心实验室，PCR级精准检测。40–60分钟完成样本到结果全流程（扩增约40分钟），随时随地，无需培训。猪病、犬猫诊断与肉源溯源鉴定。",
   },
   nav: {
     home: "首页",
@@ -20,7 +20,7 @@ const zh: Dictionary = {
   },
   hero: {
     title: "掌心实验室，PCR级精准诊断",
-    subtitle: "40分钟出结果 · 无需实验室 · 无需培训 · 随时随地",
+    subtitle: "40–60分钟出结果（含提取）· 无需实验室 · 无需培训 · 随时随地",
     cta: "申请演示",
     ctaSecondary: "了解工作原理",
     badge: "掌心实验室",
@@ -58,7 +58,7 @@ const zh: Dictionary = {
       {
         title: "零门槛操作",
         description: "样本进、结果出。无需培训，无需实验室环境。",
-        stat: "40分钟",
+        stat: "40–60分钟",
       },
     ],
   },
@@ -68,7 +68,7 @@ const zh: Dictionary = {
       {
         title: "伴侣动物诊断",
         description:
-          "快速PCR检测犬瘟热、细小病毒、猫传腹(FIP)等。40分钟即时出结果。",
+          "快速PCR检测犬瘟热、细小病毒、猫传腹(FIP)等。60分钟内完成样本到结果现场检测。",
         icon: "pet",
       },
       {
@@ -80,7 +80,7 @@ const zh: Dictionary = {
       {
         title: "肉源溯源鉴定",
         description:
-          "现场DNA检测鉴定牛、猪、羊、马等肉源。40分钟检测掺假，取代传统实验室3-5天。",
+          "现场DNA检测鉴定牛、猪、羊、马等肉源。60分钟内检测掺假，取代传统实验室3-5天。",
         icon: "meat",
       },
     ],
@@ -88,7 +88,7 @@ const zh: Dictionary = {
   stats: {
     patents: "25项发明专利",
     certifications: "ISO13485",
-    resultTime: "40分钟出结果",
+    resultTime: "< 60分钟出结果",
     labSpace: "3,000平方米实验室",
   },
   cta: {
@@ -179,14 +179,14 @@ const zh: Dictionary = {
         { title: "加载样本", description: "将样本添加到微流控芯片中。" },
         { title: "插入芯片", description: "将芯片放入CarryOn设备。" },
         { title: "自动处理", description: "自动完成提取、纯化和PCR扩增。" },
-        { title: "读取结果", description: "40分钟获得PCR级精准结果。" },
+        { title: "读取结果", description: "40–60分钟完成提取与扩增，获得PCR级精准结果。" },
       ],
     },
     comparison: {
       title: "CarryOn vs 传统检测方法",
       headers: ["特性", "CarryOn", "实验室PCR", "快速抗原检测"],
       rows: [
-        ["出结果时间", "40分钟", "24-72小时", "10-15分钟"],
+        ["出结果时间", "40–60分钟", "24-72小时", "10-15分钟"],
         ["准确度", "PCR级", "PCR级", "较低"],
         ["设备成本", "$$", "$$$$", "$"],
         ["培训要求", "无需培训", "需要专业培训", "少量培训"],
@@ -223,7 +223,7 @@ const zh: Dictionary = {
       },
       {
         q: "需要专业培训才能使用吗？",
-        a: "不需要。CarryOn设计为人人可用——只需将样本装入芯片，插入设备，等待40分钟即可获得结果。无需任何实验室培训。",
+        a: "不需要。CarryOn设计为人人可用——只需将样本装入芯片，插入设备，40–60分钟（含自动核酸提取，扩增约40分钟）即可获得结果。无需任何实验室培训。",
       },
       {
         q: "检测芯片如何存储？",

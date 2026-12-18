@@ -1,4 +1,4 @@
-import { activeLocales, isValidLocale  } from "@/lib/i18n";
+import { activeLocales, isValidLocale, buildAlternates } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n";
 import { getDictionary } from "@/dictionaries";
 import { notFound } from "next/navigation";
@@ -21,7 +21,7 @@ export async function generateMetadata({
   return {
     title: dict.faq.title,
     description: `${dict.faq.title} — ${dict.meta.siteName}`,
-    alternates: { canonical: `/${locale}/faq/` },
+    alternates: buildAlternates(locale, `/faq/`),
   };
 }
 

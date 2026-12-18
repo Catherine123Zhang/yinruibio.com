@@ -1,4 +1,4 @@
-import { activeLocales, isValidLocale } from "@/lib/i18n";
+import { activeLocales, isValidLocale, buildAlternates } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
@@ -19,7 +19,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: p.name[lang],
     description: p.tagline[lang] + " " + p.description[lang].slice(0, 120),
-    alternates: { canonical: `/${locale}/products/carryon-p4000q/` },
+    alternates: buildAlternates(locale, `/products/carryon-p4000q/`),
   };
 }
 

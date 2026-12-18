@@ -1,9 +1,9 @@
 const en = {
   meta: {
     brand: "Yinrui Bio",
-    siteName: "Portable Veterinary PCR Analyzer | Yinrui Bio — 40-Min Point-of-Care Diagnostics",
+    siteName: "Portable Veterinary PCR Analyzer | Yinrui Bio — Point-of-Care qPCR",
     siteDescription:
-      "Handheld PCR analyzer for veterinary clinics — detect Parvo, Distemper, FIV/FeLV, tick-borne diseases in 40 minutes. 2 kg, battery-powered, no lab needed. 25 invention patents. OEM/ODM & distributor partnerships.",
+      "Handheld real-time PCR analyzer for veterinary clinics & swine farms — sample-to-result in 40–60 minutes (~40 min PCR amplification). 2.0 kg, battery-powered, no lab needed. OEM/ODM & distributor partnerships.",
   },
   nav: {
     home: "Home",
@@ -19,7 +19,7 @@ const en = {
   hero: {
     title: "PCR-Accurate Diagnostics in Your Hand",
     subtitle:
-      "40-minute results. No lab. No training. Just answers.",
+      "Sample-to-result in 40–60 min (~40 min amplification). No lab. No training.",
     cta: "Request a Demo \u2014 Free for Qualified Buyers",
     ctaSecondary: "Watch How It Works",
     badge: "Palm-sized Lab",
@@ -57,7 +57,7 @@ const en = {
       {
         title: "Zero Learning Curve",
         description: "Sample in, result out. No training, no lab environment required.",
-        stat: "40 min",
+        stat: "40–60 min",
       },
     ],
   },
@@ -67,7 +67,7 @@ const en = {
       {
         title: "Companion Animal Diagnostics",
         description:
-          "Rapid PCR testing for Parvo, FIP, Distemper, CDV, and more. Results in 40 minutes at the point of care.",
+          "Rapid PCR testing for Parvo, FIP, Distemper, CDV, and more. Sample-to-result in under 60 minutes at the point of care.",
         icon: "pet",
       },
       {
@@ -79,7 +79,7 @@ const en = {
       {
         title: "Meat Species Identification",
         description:
-          "On-site DNA testing to identify beef, pork, lamb, horse, and other meat species. Detect adulteration in 40 minutes.",
+          "On-site DNA testing to identify beef, pork, lamb, horse, and other meat species. Detect adulteration in under 60 minutes.",
         icon: "meat",
       },
     ],
@@ -87,7 +87,7 @@ const en = {
   stats: {
     patents: "62 Patents",
     certifications: "ISO13485",
-    resultTime: "40 min Results",
+    resultTime: "< 60 min Sample-to-Result",
     labSpace: "3,000m² Lab & GMP",
   },
   cta: {
@@ -179,14 +179,14 @@ const en = {
         { title: "Load Sample", description: "Add the sample to the microfluidic chip." },
         { title: "Insert Chip", description: "Place the chip into the CarryOn device." },
         { title: "Auto Process", description: "Automated extraction, purification, and PCR amplification." },
-        { title: "Read Result", description: "Get PCR-accurate results in 40 minutes." },
+        { title: "Read Result", description: "Get PCR-accurate results in 40–60 minutes (extraction + amplification included)." },
       ],
     },
     comparison: {
       title: "CarryOn vs Traditional Methods",
       headers: ["Feature", "CarryOn", "Lab PCR", "Rapid Antigen"],
       rows: [
-        ["Time to Result", "40 min", "24-72 hrs", "10-15 min"],
+        ["Time to Result", "40–60 min", "24-72 hrs", "10-15 min"],
         ["Accuracy", "PCR-level", "PCR-level", "Lower"],
         ["Equipment Cost", "$$", "$$$$", "$"],
         ["Training Required", "None", "Extensive", "Minimal"],
@@ -223,7 +223,7 @@ const en = {
       },
       {
         q: "Do I need special training to use it?",
-        a: "No. CarryOn is designed for anyone — just load the sample into the chip, insert it into the device, and wait 40 minutes for results. No laboratory training required.",
+        a: "No. CarryOn is designed for anyone — just load the sample into the chip, insert it into the device, and get automated sample-to-result PCR output in 40–60 minutes (~40 min amplification). No laboratory training required.",
       },
       {
         q: "How should the test chips be stored?",

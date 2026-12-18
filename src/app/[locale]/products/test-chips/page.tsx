@@ -1,4 +1,4 @@
-import { activeLocales, isValidLocale  } from "@/lib/i18n";
+import { activeLocales, isValidLocale, buildAlternates } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n";
 import { getDictionary } from "@/dictionaries";
 import { notFound } from "next/navigation";
@@ -28,7 +28,7 @@ export async function generateMetadata({
           : locale === "vi" ? "Chip xét nghiệm vi lưu CarryOn dùng để phát hiện bệnh ở chó và mèo. Bảo quản ở nhiệt độ phòng, hệ thống kín dùng một lần."
           : locale === "pt" ? "Chips de teste microfluídicos CarryOn para detecção de doenças em cães e gatos. Armazenamento em temperatura ambiente, sistema fechado de uso único."
           : "CarryOn microfluidic test chips for canine and feline disease detection. Room temperature storage, single-use closed system.",
-    alternates: { canonical: `/${locale}/products/test-chips/` },
+    alternates: buildAlternates(locale, `/products/test-chips/`),
   };
 }
 

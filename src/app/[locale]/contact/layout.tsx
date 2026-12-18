@@ -1,5 +1,5 @@
 import { breadcrumbSchema } from "@/lib/schema";
-import { isValidLocale } from "@/lib/i18n";
+import { isValidLocale, buildAlternates } from "@/lib/i18n";
 import { getDictionary } from "@/dictionaries";
 import type { Metadata } from "next";
 
@@ -14,7 +14,7 @@ export async function generateMetadata({
   return {
     title: dict.contact.title,
     description: dict.contact.subtitle,
-    alternates: { canonical: `/${locale}/contact/` },
+    alternates: buildAlternates(locale, `/contact/`),
   };
 }
 

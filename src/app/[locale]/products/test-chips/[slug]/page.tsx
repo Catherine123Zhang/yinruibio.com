@@ -1,4 +1,4 @@
-import { activeLocales, isValidLocale  } from "@/lib/i18n";
+import { activeLocales, isValidLocale, buildAlternates } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n";
 import { getDictionary } from "@/dictionaries";
 import { notFound } from "next/navigation";
@@ -9,6 +9,7 @@ import Image from "next/image";
 import Link from "next/link";
 import FadeIn from "@/components/FadeIn";
 import InquiryFormCompact from "@/components/InquiryFormCompact";
+import CatalogButton from "@/components/CatalogButton";
 import ProductViewTracker from "@/components/ProductViewTracker";
 import { getPostsForProduct, localizePost } from "@/data/blog";
 
@@ -37,7 +38,7 @@ export async function generateMetadata({
   return {
     title: product.name[lang],
     description: product.tagline[lang],
-    alternates: { canonical: `/${locale}/products/test-chips/${slug}/` },
+    alternates: buildAlternates(locale, `/products/test-chips/${slug}/`),
   };
 }
 
@@ -235,20 +236,19 @@ export default async function ChipDetailPage({
                 </div>
               )}
 
-              {/* CTAs */}
-              <div className="mt-8 flex flex-col sm:flex-row gap-3">
+              {/* CTAs — above 35% scroll fold */}
+              <div className="mt-6 flex flex-col sm:flex-row gap-3">
                 <Link
                   href={`/${locale}/contact/?product=${encodeURIComponent(product.name.en)}`}
-                  className="inline-flex items-center justify-center rounded-lg bg-[var(--color-accent)] px-8 py-3.5 text-base font-semibold text-white hover:bg-[var(--color-accent-light)] transition-colors"
+                  className="inline-flex items-center justify-center rounded-lg bg-[var(--color-accent)] px-7 py-3.5 text-base font-semibold text-white hover:bg-[var(--color-accent-light)] transition-colors"
                 >
-                  {lang === "zh" ? "获取报价" : lang === "ja" ? "見積もりを取得" : lang === "vi" ? "Nhận báo giá" : lang === "pt" ? "Solicitar orçamento" : "Get a Quote"}
+                  {lang === "zh" ? "获取经销报价 / 样片" : lang === "ja" ? "見積もり・サンプル依頼" : lang === "vi" ? "Nhận báo giá / Mẫu thử" : lang === "pt" ? "Solicitar cotação / Amostra" : "Request Quote & Sample"}
                 </Link>
-                <Link
-                  href={`/${locale}/contact/?product=${encodeURIComponent(product.name.en)}`}
-                  className="inline-flex items-center justify-center rounded-lg border border-[var(--color-border)] px-8 py-3.5 text-base font-semibold text-[var(--color-primary)] hover:bg-[var(--color-bg)] transition-colors"
-                >
-                  {dict.nav.requestDemo}
-                </Link>
+                <CatalogButton
+                  locale={lang}
+                  label={lang === "zh" ? "下载芯片目录 (PDF)" : lang === "ja" ? "チップカタログ (PDF)" : lang === "vi" ? "Tải Catalogue (PDF)" : lang === "pt" ? "Baixar Catálogo (PDF)" : "Download Catalog (PDF)"}
+                  className="inline-flex items-center justify-center rounded-lg border border-[var(--color-border)] px-7 py-3.5 text-base font-semibold text-[var(--color-primary)] hover:bg-[var(--color-bg)] transition-colors cursor-pointer"
+                />
               </div>
             </div>
           </div>

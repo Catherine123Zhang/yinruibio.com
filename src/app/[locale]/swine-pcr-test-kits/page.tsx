@@ -1,4 +1,4 @@
-import { activeLocales, isValidLocale } from "@/lib/i18n";
+import { activeLocales, isValidLocale, buildAlternates } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n";
 import { getDictionary } from "@/dictionaries";
 import { notFound } from "next/navigation";
@@ -6,6 +6,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { products, getSwineProducts } from "@/data/products";
 import { breadcrumbSchema, faqSchema } from "@/lib/schema";
+import CatalogButton from "@/components/CatalogButton";
 
 export async function generateStaticParams() {
   return activeLocales.map((locale) => ({ locale }));
@@ -36,7 +37,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: pick(META.title),
     description: pick(META.description),
-    alternates: { canonical: `/${locale}/swine-pcr-test-kits/` },
+    alternates: buildAlternates(locale, `/swine-pcr-test-kits/`),
   };
 }
 
@@ -107,6 +108,11 @@ export default async function SwinePcrTestKitsPage({ params }: { params: Promise
             <Link href={`/${locale}/contact/?product=carryon-swine`} className="inline-flex items-center rounded-lg bg-white px-6 py-3 text-sm font-semibold text-[var(--color-primary)] hover:bg-white/90">
               {L({ en: "Request a Swine Panel Quote", zh: "获取猪病检测方案报价", ja: "豚用パネルの見積もりを依頼", pt: "Solicite uma cotação do painel suíno", vi: "Yêu cầu báo giá bộ xét nghiệm bệnh lợn" })}
             </Link>
+            <CatalogButton
+              locale={lang}
+              label={L({ en: "Download Catalog (PDF)", zh: "下载产品目录 (PDF)", ja: "製品カタログ (PDF)", pt: "Baixar Catálogo (PDF)", vi: "Tải Catalogue (PDF)" })}
+              className="inline-flex items-center rounded-lg bg-[var(--color-accent)] px-6 py-3 text-sm font-semibold text-white hover:bg-[var(--color-accent-light)] transition-colors cursor-pointer"
+            />
             <Link href={`/${locale}/products/carryon-device/`} className="inline-flex items-center rounded-lg border border-white/40 px-6 py-3 text-sm font-semibold text-white hover:bg-white/10">
               {L({ en: "See the CarryOn analyzer", zh: "查看 CarryOn 分析仪", ja: "CarryOn 分析装置を見る", pt: "Conheça o analisador CarryOn", vi: "Xem máy PCR cầm tay CarryOn" })}
             </Link>
@@ -154,7 +160,7 @@ export default async function SwinePcrTestKitsPage({ params }: { params: Promise
                       </td>
                       <td className="px-4 py-3 align-top text-[var(--color-text)]">{p.detectedTargets?.[0]?.[lang] ?? spec(p, "Target")}</td>
                       <td className="px-4 py-3 align-top text-[var(--color-text-light)]">{spec(p, "Sample Type")}</td>
-                      <td className="px-4 py-3 align-top text-[var(--color-text-light)] whitespace-nowrap">{spec(p, "Time to Result")}</td>
+                      <td className="px-4 py-3 align-top text-[var(--color-text-light)] whitespace-nowrap">{p.keySpecs.find((s) => s.label.en === "Time")?.value ?? spec(p, "Time to Result")}</td>
                     </tr>
                   ))}
                 </tbody>

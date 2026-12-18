@@ -2,9 +2,9 @@ import type { Dictionary } from "./en";
 const vi: Dictionary = {
   meta: {
     brand: "Yinrui Bio",
-    siteName: "Máy PCR cầm tay thú y & trại lợn — 40 phút | Yinrui Bio",
+    siteName: "Máy PCR cầm tay thú y & trại lợn — Kết quả < 60 phút | Yinrui Bio",
     siteDescription:
-      "Máy PCR cầm tay 2 kg cho phòng khám thú y và trại lợn — xét nghiệm dịch tả lợn châu Phi (ASF), bệnh tai xanh (PRRS), Parvo, FIV/FeLV trong 40 phút. Không cần phòng xét nghiệm, chip bảo quản ở nhiệt độ phòng. Đạt ISO 13485. Tìm nhà phân phối tại Việt Nam.",
+      "Máy PCR cầm tay 2 kg cho phòng khám thú y và trại lợn — xét nghiệm dịch tả lợn châu Phi (ASF), bệnh tai xanh (PRRS), Parvo, FIV/FeLV từ mẫu đến kết quả trong 40–60 phút (khuếch đại ~40 phút). Không cần phòng xét nghiệm, chip bảo quản ở nhiệt độ phòng. Tìm nhà phân phối tại Việt Nam.",
   },
   nav: {
     home: "Trang chủ",
@@ -20,7 +20,7 @@ const vi: Dictionary = {
   hero: {
     title: "Chẩn đoán chính xác chuẩn PCR trong tầm tay bạn",
     subtitle:
-      "Kết quả trong 40 phút. Không cần phòng xét nghiệm. Không cần đào tạo. Chỉ có câu trả lời.",
+      "Từ mẫu đến kết quả trong 40–60 phút (khuếch đại ~40 phút). Không cần phòng xét nghiệm.",
     cta: "Yêu cầu Demo — Miễn phí cho người mua đủ điều kiện",
     ctaSecondary: "Xem cách hoạt động",
     badge: "Phòng xét nghiệm trong lòng bàn tay",
@@ -58,7 +58,7 @@ const vi: Dictionary = {
       {
         title: "Không cần đào tạo",
         description: "Đưa mẫu vào, nhận kết quả. Không cần đào tạo, không cần môi trường phòng xét nghiệm.",
-        stat: "40 min",
+        stat: "40–60 phút",
       },
     ],
   },
@@ -68,7 +68,7 @@ const vi: Dictionary = {
       {
         title: "Chẩn đoán thú cưng",
         description:
-          "Xét nghiệm PCR nhanh cho Parvo, FIP, Distemper, CDV và nhiều bệnh khác. Kết quả trong 40 phút tại chỗ.",
+          "Xét nghiệm PCR nhanh cho Parvo, FIP, Distemper, CDV và nhiều bệnh khác. Kết quả tại chỗ trong vòng dưới 60 phút.",
         icon: "thú cưng",
       },
       {
@@ -80,7 +80,7 @@ const vi: Dictionary = {
       {
         title: "Định danh loài thịt",
         description:
-          "Xét nghiệm DNA tại chỗ để nhận diện thịt bò, thịt lợn, thịt cừu, thịt ngựa và các loài thịt khác. Phát hiện pha trộn trong 40 phút.",
+          "Xét nghiệm DNA tại chỗ để nhận diện thịt bò, thịt lợn, thịt cừu, thịt ngựa và các loài thịt khác. Phát hiện pha trộn trong dưới 60 phút.",
         icon: "thịt",
       },
     ],
@@ -88,7 +88,7 @@ const vi: Dictionary = {
   stats: {
     patents: "62 bằng sáng chế",
     certifications: "ISO13485",
-    resultTime: "Kết quả trong 40 min",
+    resultTime: "Kết quả < 60 phút",
     labSpace: "Phòng xét nghiệm & GMP 3,000m²",
   },
   cta: {
@@ -180,14 +180,14 @@ const vi: Dictionary = {
         { title: "Nạp mẫu", description: "Cho mẫu vào chip vi lưu." },
         { title: "Lắp chip", description: "Đặt chip vào thiết bị CarryOn." },
         { title: "Tự động xử lý", description: "Tự động tách chiết, tinh sạch và khuếch đại PCR." },
-        { title: "Đọc kết quả", description: "Nhận kết quả chính xác như PCR trong 40 phút." },
+        { title: "Đọc kết quả", description: "Nhận kết quả chuẩn PCR trong 40–60 phút (đã bao gồm tách chiết và khuếch đại)." },
       ],
     },
     comparison: {
       title: "CarryOn so với các phương pháp truyền thống",
       headers: ["Tính năng", "CarryOn", "PCR phòng xét nghiệm", "Xét nghiệm nhanh kháng nguyên"],
       rows: [
-        ["Thời gian có kết quả", "40 min", "24-72 hrs", "10-15 min"],
+        ["Thời gian có kết quả", "40–60 phút", "24–72 giờ", "10–15 phút"],
         ["Độ chính xác", "Mức PCR", "Mức PCR", "Thấp hơn"],
         ["Chi phí thiết bị", "$$", "$$$$", "$"],
         ["Yêu cầu đào tạo", "Không", "Nhiều", "Tối thiểu"],
@@ -224,7 +224,7 @@ const vi: Dictionary = {
       },
       {
         q: "Tôi có cần đào tạo đặc biệt để sử dụng thiết bị không?",
-        a: "Không. CarryOn được thiết kế cho mọi người — chỉ cần nạp mẫu vào chip xét nghiệm, đưa chip vào thiết bị và chờ 40 phút để có kết quả. Không cần đào tạo phòng thí nghiệm.",
+        a: "Không. CarryOn được thiết kế cho mọi người — chỉ cần nạp mẫu vào chip xét nghiệm, đưa chip vào thiết bị và nhận kết quả tự động trong 40–60 phút (gồm tách chiết tự động và khuếch đại ~40 phút). Không cần đào tạo phòng thí nghiệm.",
       },
       {
         q: "Chip xét nghiệm nên được bảo quản như thế nào?",

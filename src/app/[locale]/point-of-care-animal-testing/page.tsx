@@ -1,4 +1,4 @@
-import { activeLocales, isValidLocale  } from "@/lib/i18n";
+import { activeLocales, isValidLocale, buildAlternates } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n";
 import { getDictionary } from "@/dictionaries";
 import { notFound } from "next/navigation";
@@ -23,10 +23,24 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   if (!isValidLocale(locale)) return {};
+  const titles: Record<Locale, string> = {
+    en: TITLE,
+    zh: "兽医现场即时检测（POC PCR）完全指南（2026）",
+    ja: "動物向けポイントオブケア（POC）PCR検査ガイド（2026）",
+    vi: "Xét nghiệm PCR tại chỗ (POC) cho thú y: Hướng dẫn 2026",
+    pt: "Testes PCR Point-of-Care Veterinários: Guia 2026",
+  };
+  const descriptions: Record<Locale, string> = {
+    en: DESCRIPTION,
+    zh: "面向兽医诊所与养殖场的现场即时（POC）分子诊断指南：POC 与中心实验室对比、可检疫病、投入产出与实施步骤。",
+    ja: "動物病院向けポイントオブケア（POC）検査の総合ガイド。ラボ検査との比較、対象疾患、ROI、導入手順を解説。",
+    vi: "Hướng dẫn chẩn đoán PCR tại chỗ (POC) cho phòng khám thú y và trang trại: so sánh POC với phòng lab, danh mục bệnh, ROI và quy trình triển khai.",
+    pt: "Guia completo de diagnóstico point-of-care (POC) para clínicas veterinárias: comparação com laboratório central, doenças detectadas e implementação.",
+  };
   return {
-    title: TITLE,
-    description: DESCRIPTION,
-    alternates: { canonical: `/${locale}/point-of-care-animal-testing/` },
+    title: titles[locale],
+    description: descriptions[locale],
+    alternates: buildAlternates(locale, `/point-of-care-animal-testing/`),
   };
 }
 

@@ -1,4 +1,4 @@
-import { activeLocales, isValidLocale  } from "@/lib/i18n";
+import { activeLocales, isValidLocale, buildAlternates } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n";
 import { getDictionary } from "@/dictionaries";
 import { notFound } from "next/navigation";
@@ -19,11 +19,24 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { locale } = await params;
   if (!isValidLocale(locale)) return {};
+  const titles: Record<Locale, string> = {
+    en: "Blog — Veterinary PCR Diagnostics Insights",
+    zh: "行业洞察 — 兽医便携 PCR 诊断技术博客",
+    ja: "ブログ — 獣医ポータブルPCR診断インサイト",
+    vi: "Blog — Kiến thức xét nghiệm PCR thú y & trại lợn",
+    pt: "Blog — Diagnóstico PCR Veterinário na Prática",
+  };
+  const descriptions: Record<Locale, string> = {
+    en: "Expert articles on portable PCR technology, veterinary diagnostics comparisons, clinical guides, and point-of-care testing best practices for veterinary clinics.",
+    zh: "便携式实时荧光 PCR 技术、兽医诊断方法对比、非洲猪瘟与蓝耳病现场检测指南及诊所应用实践。",
+    ja: "ポータブルPCR技術、獣医診断法の比較、臨床ガイド、動物病院でのポイントオブケア検査に関する専門記事。",
+    vi: "Bài viết chuyên sâu về máy PCR cầm tay thú y, hướng dẫn xét nghiệm dịch tả lợn châu Phi (ASF), bệnh tai xanh (PRRS) và chẩn đoán phân tử tại chỗ.",
+    pt: "Artigos técnicos sobre termociclador portátil, comparação de métodos de diagnóstico veterinário e PCR em tempo real no ponto de atendimento.",
+  };
   return {
-    title: "Blog — Veterinary PCR Diagnostics Insights",
-    description:
-      "Expert articles on portable PCR technology, veterinary diagnostics comparisons, clinical guides, and point-of-care testing best practices for veterinary clinics.",
-    alternates: { canonical: `/${locale}/blog/` },
+    title: titles[locale],
+    description: descriptions[locale],
+    alternates: buildAlternates(locale, `/blog/`),
   };
 }
 

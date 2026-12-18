@@ -1,4 +1,4 @@
-import { activeLocales, isValidLocale  } from "@/lib/i18n";
+import { activeLocales, isValidLocale, buildAlternates } from "@/lib/i18n";
 import type { Locale } from "@/lib/i18n";
 import { getDictionary } from "@/dictionaries";
 import { notFound } from "next/navigation";
@@ -26,7 +26,7 @@ export async function generateMetadata({
           : locale === "vi" ? "Vật tư tiêu hao cho nền tảng CarryOn: tăm bông lấy mẫu, ống vận chuyển và hơn thế nữa."
           : locale === "pt" ? "Consumíveis para a plataforma CarryOn: swabs de coleta, tubos de transporte e mais."
           : "Consumables for the CarryOn platform: sampling swabs, transport tubes, and more.",
-    alternates: { canonical: `/${locale}/products/accessories/` },
+    alternates: buildAlternates(locale, `/products/accessories/`),
   };
 }
 

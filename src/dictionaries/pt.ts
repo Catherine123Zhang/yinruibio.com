@@ -2,9 +2,9 @@ import type { Dictionary } from "./en";
 const pt: Dictionary = {
   meta: {
     brand: "Yinrui Bio",
-    siteName: "Termociclador PCR Veterinário Portátil | Yinrui Bio — Diagnóstico no Ponto de Atendimento em 40 Min",
+    siteName: "Termociclador PCR Veterinário Portátil | Yinrui Bio — Diagnóstico < 60 Min",
     siteDescription:
-      "Termociclador PCR de mão para clínicas veterinárias — detecta parvovirose, cinomose, FIV/FeLV e doenças transmitidas por carrapatos em 40 minutos. 2 kg, alimentado por bateria, sem necessidade de laboratório. 62 patentes. Parcerias OEM/ODM e com distribuidores.",
+      "Termociclador PCR de mão para clínicas veterinárias — detecta parvovirose, cinomose, FIV/FeLV e doenças transmitidas por carrapatos em 40–60 minutos (~40 min de amplificação). 2,0 kg, alimentado por bateria, sem necessidade de laboratório. Parcerias OEM/ODM e com distribuidores.",
   },
   nav: {
     home: "Início",
@@ -20,7 +20,7 @@ const pt: Dictionary = {
   hero: {
     title: "Diagnósticos com Precisão de PCR em Suas Mãos",
     subtitle:
-      "Resultados em 40 minutos. Sem laboratório. Sem treinamento. Apenas respostas.",
+      "Resultados da amostra ao laudo em 40–60 minutos (~40 min de amplificação). Sem laboratório. Sem treinamento.",
     cta: "Solicite uma Demonstração — Gratuita para Compradores Qualificados",
     ctaSecondary: "Veja Como Funciona",
     badge: "Laboratório do Tamanho da Palma da Mão",
@@ -58,7 +58,7 @@ const pt: Dictionary = {
       {
         title: "Sem curva de aprendizado",
         description: "Amostra entra, resultado sai. Não é necessário treinamento nem ambiente de laboratório.",
-        stat: "40 min",
+        stat: "40–60 min",
       },
     ],
   },
@@ -68,7 +68,7 @@ const pt: Dictionary = {
       {
         title: "Diagnóstico de animais de companhia",
         description:
-          "Teste rápido de PCR para parvovirose, PIF, cinomose, CDV e outros. Resultados em 40 minutos no ponto de atendimento.",
+          "Teste rápido de PCR para parvovirose, PIF, cinomose, CDV e outros. Resultados em menos de 60 minutos no ponto de atendimento.",
         icon: "animal de estimação",
       },
       {
@@ -80,7 +80,7 @@ const pt: Dictionary = {
       {
         title: "Identificação de espécies de carne",
         description:
-          "Teste de DNA no local para identificar carne bovina, suína, de cordeiro, de cavalo e outras espécies de carne. Detecte adulteração em 40 minutos.",
+          "Teste de DNA no local para identificar carne bovina, suína, de cordeiro, de cavalo e outras espécies de carne. Detecte adulteração em menos de 60 minutos.",
         icon: "carne",
       },
     ],
@@ -88,7 +88,7 @@ const pt: Dictionary = {
   stats: {
     patents: "62 patentes",
     certifications: "ISO13485",
-    resultTime: "Resultados em 40 min",
+    resultTime: "Resultados < 60 min",
     labSpace: "Laboratório de 3.000 m² e GMP",
   },
   cta: {
@@ -180,14 +180,14 @@ const pt: Dictionary = {
         { title: "Carregar amostra", description: "Adicione a amostra ao chip microfluídico." },
         { title: "Inserir chip", description: "Coloque o chip no dispositivo CarryOn." },
         { title: "Processamento automático", description: "Extração, purificação e amplificação por PCR automatizadas." },
-        { title: "Ler resultado", description: "Obtenha resultados com precisão de PCR em 40 minutos." },
+        { title: "Ler resultado", description: "Obtenha resultados com precisão de PCR em 40–60 minutos (extração e amplificação incluídas)." },
       ],
     },
     comparison: {
       title: "CarryOn vs Métodos Tradicionais",
       headers: ["Característica", "CarryOn", "PCR laboratorial", "Antígeno rápido"],
       rows: [
-        ["Tempo até o Resultado", "40 min", "24-72 hrs", "10-15 min"],
+        ["Tempo até o Resultado", "40–60 min", "24-72 hrs", "10-15 min"],
         ["Precisão", "Nível de PCR", "Nível de PCR", "Inferior"],
         ["Custo do equipamento", "$$", "$$$$", "$"],
         ["Treinamento necessário", "Nenhum", "Amplo", "Mínimo"],
@@ -224,7 +224,7 @@ const pt: Dictionary = {
       },
       {
         q: "É necessário treinamento especial para utilizá-lo?",
-        a: "Não. O CarryOn foi projetado para qualquer pessoa — basta carregar a amostra no chip de teste, inserir o chip no dispositivo e aguardar 40 minutos pelos resultados. Não é necessário treinamento laboratorial.",
+        a: "Não. O CarryOn foi projetado para qualquer pessoa — basta carregar a amostra no chip de teste, inserir o chip no dispositivo e obter resultados automatizados em 40–60 minutos (~40 min de amplificação). Não é necessário treinamento laboratorial.",
       },
       {
         q: "Como os chips de teste devem ser armazenados?",

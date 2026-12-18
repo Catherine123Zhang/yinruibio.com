@@ -161,6 +161,7 @@ export default function InquiryFormCompact({
       </p>
 
       <form onSubmit={handleSubmit} className="space-y-4">
+        <input type="hidden" name="tenant" value="yinrui" />
         <input type="hidden" name="productName" value={productName} />
         <input type="hidden" name="sourcePage" value={sourcePage} />
 

@@ -141,6 +141,7 @@ export default function ContactPage() {
             </div>
           ) : (
             <form id="rfq-form" onSubmit={handleSubmit} className="scroll-mt-24 space-y-6">
+              <input type="hidden" name="tenant" value="yinrui" />
               {/* Product Context Banner */}
               {productContext && (
                 <div className="rounded-xl border border-[var(--color-accent)]/30 bg-[var(--color-accent)]/5 p-4 flex items-center gap-3">
