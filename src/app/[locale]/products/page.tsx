@@ -60,6 +60,29 @@ export default async function ProductsPage({
         <div className="relative mx-auto max-w-7xl px-6 text-center">
           <h1 className="text-4xl font-bold sm:text-5xl">{dict.products.title}</h1>
           <p className="mt-4 text-lg text-white/80 max-w-2xl mx-auto">{dict.products.subtitle}</p>
+          <p className="mt-3 text-sm text-white/90 max-w-2xl mx-auto">
+            {lang === "zh"
+              ? "厂家直供 · 支持样机评估套装（1 台设备 + 配套芯片）与区域经销合作"
+              : lang === "ja"
+                ? "メーカー直販 · 評価セット（機器1台＋スターターチップ）および販売代理店提携に対応"
+                : lang === "vi"
+                  ? "Trực tiếp từ nhà sản xuất · Hỗ trợ bộ đánh giá (1 máy + chip khởi đầu) & hợp tác phân phối"
+                  : lang === "pt"
+                    ? "Direto do fabricante · Kits de avaliação (1 analisador + chips iniciais) e parcerias de distribuição"
+                    : "Direct from manufacturer · Evaluation sets (1 analyzer + starter chips) & distributor partnerships"}
+          </p>
+          <div className="mt-6 flex flex-col sm:flex-row gap-3 justify-center">
+            <Link
+              href={`/${locale}/contact/`}
+              className="inline-flex items-center justify-center rounded-lg bg-white px-6 py-3 text-base font-semibold text-[var(--color-primary)] hover:bg-white/90 transition-colors"
+            >
+              {dict.cta.button}
+            </Link>
+            <CatalogButton
+              label={dict.cta.downloadCatalog}
+              className="inline-flex items-center justify-center rounded-lg border border-white/40 px-6 py-3 text-base font-semibold text-white hover:bg-white/10 transition-colors"
+            />
+          </div>
         </div>
       </section>
 
