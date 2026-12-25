@@ -44,7 +44,7 @@ export const productCategories: ProductCategoryInfo[] = [
       vi: "Máy PCR huỳnh quang thời gian thực (real-time PCR) cầm tay, dùng pin, với công nghệ chip vi lưu.",
       pt: "Termociclador portátil de PCR em tempo real por fluorescência, alimentado por bateria e com tecnologia de chip microfluídico.",
     },
-    image: "/images/products/carryon-device.png",
+    image: "/images/products/carryon-device.webp",
     icon: "device",
   },
   {
@@ -129,7 +129,7 @@ export const products: Product[] = [
       vi: "CarryOn là máy khuếch đại axit nucleic tự động hoàn toàn, hệ thống kín. Máy tự động thực hiện tách chiết, tinh sạch axit nucleic từ mẫu và khuếch đại PCR huỳnh quang thời gian thực (real-time PCR). Kết hợp với chip vi lưu chuyên dụng, máy phát hiện mục tiêu axit nucleic trong mẫu bệnh phẩm và cung cấp báo cáo xét nghiệm tức thì qua hệ thống màn hình cảm ứng tích hợp.",
       pt: "O CarryOn é um analisador de amplificação de ácido nucleico totalmente automatizado e de sistema fechado. Ele realiza automaticamente a extração e a purificação do ácido nucleico da amostra e a amplificação por PCR em tempo real por fluorescência. Em conjunto com chips microfluídicos dedicados, detecta alvos de ácido nucleico em amostras e fornece relatórios de teste instantâneos por meio de seu sistema integrado com tela sensível ao toque.",
     },
-    images: ["/images/products/carryon-device.png", "/images/products/carryon-p1000q.png"],
+    images: ["/images/products/carryon-device.webp", "/images/products/carryon-p1000q.webp"],
     keySpecs: [
       { label: { en: "Time to Result", zh: "出结果时间", ja: "結果時間", vi: "Thời gian có kết quả", pt: "Tempo até o Resultado" }, value: "< 60 min" },
       { label: { en: "Weight", zh: "重量", ja: "重量", vi: "Trọng lượng", pt: "Peso" }, value: "2.0 kg" },

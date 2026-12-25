@@ -37,7 +37,7 @@ export default function Header({
           {/* Logo */}
           <Link href={`/${locale}/`} className="flex items-center gap-2">
             <Image
-              src="/images/products/logo-inarray.png"
+              src="/images/products/logo-inarray.webp"
               alt="Inarray — Yinrui Bio"
               width={360}
               height={120}

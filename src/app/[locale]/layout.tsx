@@ -87,9 +87,9 @@ export default async function LocaleLayout({
         <meta name="google-site-verification" content="googleeeba790177c1d921" />
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
-        <Script id="ga4" strategy="afterInteractive">
+        <Script id="ga4" strategy="lazyOnload">
           {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('js',new Date());gtag('config','${GA_ID}');`}
         </Script>
         <script
@@ -110,8 +110,8 @@ export default async function LocaleLayout({
         <UtmCapture />
         <StickyQuoteBar />
       </body>
-      <Script src="https://form-handler.autopartsalive-images.workers.dev/tracker.js" strategy="afterInteractive" />
-      <Script src="https://form-handler.autopartsalive-images.workers.dev/lead-tracker.js" strategy="afterInteractive" />
+      <Script src="https://form-handler.autopartsalive-images.workers.dev/tracker.js" strategy="lazyOnload" />
+      <Script src="https://form-handler.autopartsalive-images.workers.dev/lead-tracker.js" strategy="lazyOnload" />
     </html>
   );
 }

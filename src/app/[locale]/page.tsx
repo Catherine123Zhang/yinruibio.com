@@ -60,7 +60,7 @@ export default async function HomePage({
                 {/* Glow effect behind device */}
                 <div className="absolute inset-0 bg-white/10 blur-3xl rounded-full scale-75" />
                 <Image
-                  src="/images/products/carryon-device.png"
+                  src="/images/products/carryon-device.webp"
                   alt="CarryOn Portable PCR Analyzer"
                   width={500}
                   height={500}
