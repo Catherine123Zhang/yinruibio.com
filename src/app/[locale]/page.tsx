@@ -40,16 +40,16 @@ export default async function HomePage({
               </p>
               <div className="mt-10 flex flex-col sm:flex-row gap-4">
                 <a
-                  href={`/${locale}/contact/`}
-                  className="inline-flex items-center justify-center rounded-lg bg-[var(--color-accent)] px-8 py-3.5 text-base font-semibold text-white shadow-lg hover:bg-[var(--color-accent-light)] transition-colors"
+                  href={`/${locale}/contact/?type=distributor`}
+                  className="inline-flex items-center justify-center rounded-lg bg-[var(--color-accent)] px-6 py-3.5 text-sm sm:text-base font-semibold text-white shadow-lg hover:bg-[var(--color-accent-light)] transition-colors"
                 >
                   {dict.hero.cta}
                 </a>
                 <a
-                  href={`/${locale}/technology/`}
-                  className="inline-flex items-center justify-center rounded-lg bg-white/10 px-8 py-3.5 text-base font-semibold text-white backdrop-blur-sm border border-white/20 hover:bg-white/20 transition-colors"
+                  href={`/${locale}/contact/?type=clinic`}
+                  className="inline-flex items-center justify-center rounded-lg bg-white/10 px-6 py-3.5 text-sm sm:text-base font-semibold text-white backdrop-blur-sm border border-white/25 hover:bg-white/20 transition-colors"
                 >
-                  {dict.hero.ctaSecondary}
+                  {dict.hero.ctaClinic}
                 </a>
               </div>
             </div>
@@ -265,16 +265,22 @@ export default async function HomePage({
           <p className="mt-4 text-lg text-[var(--color-text-light)]">
             {dict.cta.subtitle}
           </p>
-          <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="mt-8 flex flex-col sm:flex-row flex-wrap gap-4 justify-center">
             <a
-              href={`/${locale}/contact/`}
-              className="inline-flex items-center justify-center rounded-lg bg-[var(--color-accent)] px-8 py-3.5 text-base font-semibold text-white shadow-lg hover:bg-[var(--color-accent-light)] transition-colors"
+              href={`/${locale}/contact/?type=distributor`}
+              className="inline-flex items-center justify-center rounded-lg bg-[var(--color-accent)] px-6 py-3.5 text-sm sm:text-base font-semibold text-white shadow-lg hover:bg-[var(--color-accent-light)] transition-colors"
             >
               {dict.cta.button}
             </a>
+            <a
+              href={`/${locale}/contact/?type=clinic`}
+              className="inline-flex items-center justify-center rounded-lg bg-[var(--color-primary)] px-6 py-3.5 text-sm sm:text-base font-semibold text-white shadow-lg hover:bg-[var(--color-primary-light)] transition-colors"
+            >
+              {dict.cta.clinicButton}
+            </a>
             <CatalogButton
               label={dict.cta.downloadCatalog}
-              className="inline-flex items-center justify-center rounded-lg border-2 border-[var(--color-primary)] px-8 py-3.5 text-base font-semibold text-[var(--color-primary)] hover:bg-[var(--color-primary)] hover:text-white transition-colors"
+              className="inline-flex items-center justify-center rounded-lg border-2 border-[var(--color-primary)] px-6 py-3.5 text-sm sm:text-base font-semibold text-[var(--color-primary)] hover:bg-[var(--color-primary)] hover:text-white transition-colors"
             />
           </div>
         </div>

@@ -67,7 +67,7 @@ const FAQS = [
   },
   {
     q: "What are the regulatory requirements for point-of-care veterinary testing?",
-    a: "Regulatory requirements for veterinary POC testing vary significantly by country. In the United States, veterinary diagnostic devices do not require FDA approval (FDA only regulates human diagnostics), but USDA approval is needed for tests used in disease eradication programs. In the EU, veterinary diagnostic devices fall under the In Vitro Diagnostic Regulation (IVDR) with specific requirements for CE marking. In most markets, there is no requirement for laboratory certification (like CLIA in human diagnostics) to perform POC tests in veterinary clinics. However, maintaining quality control records and following manufacturer protocols is essential for reliable results and professional liability protection.",
+    a: "Regulatory requirements for veterinary POC testing vary significantly by country. In the United States, veterinary diagnostic devices are generally overseen differently from human IVDs (USDA-APHIS regulates biologics and certain official disease-control assays). In the EU, Regulation (EU) 2017/746 (IVDR) applies specifically to human in vitro diagnostic medical devices, NOT veterinary IVDs; animal-disease diagnostics are governed primarily under national veterinary legislation (such as Germany's TierGesG §11 and Friedrich-Loeffler-Institut approval for notifiable diseases), alongside applicable electrical/EMC compliance rules. Always verify product regulatory status and local requirements before import.",
   },
 ];
 
@@ -183,7 +183,7 @@ export default async function PointOfCareAnimalTestingGuide({
 
             <h3>2. Portable PCR (Molecular Diagnostics)</h3>
             <p>
-              The highest-accuracy POC technology, using DNA/RNA amplification to detect pathogens at molecular level. The <Link href={`/${locale}/products/carryon-device/`}>CarryOn Portable PCR Analyzer</Link> by Yinrui Bio represents the latest generation: a sub-1kg, battery-powered device using <Link href={`/${locale}/technology/`}>microfluidic chip technology</Link> with room-temperature-stable reagents. Results in 40-60 minutes with 95-99% accuracy. This technology is the focus of our companion guide: <Link href={`/${locale}/portable-pcr-veterinary/`}>Portable PCR for Veterinary Diagnostics</Link>.
+              Molecular point-of-care testing uses DNA/RNA amplification to detect pathogen nucleic acids directly. The <Link href={`/${locale}/products/carryon-device/`}>CarryOn Portable PCR Analyzer</Link> by Yinrui Bio is a ~2.0 kg, battery-powered handheld analyzer using <Link href={`/${locale}/technology/`}>closed microfluidic chip technology</Link> with room-temperature-stable reagents, delivering sample-to-result real-time PCR in 40–60 minutes (~40 min PCR amplification; panel technical documentation available upon inquiry). Learn more in our companion guide: <Link href={`/${locale}/portable-pcr-veterinary/`}>Portable PCR for Veterinary Diagnostics</Link>.
             </p>
 
             <h3>3. Handheld Blood Analyzers</h3>
@@ -198,15 +198,18 @@ export default async function PointOfCareAnimalTestingGuide({
 
             {/* Mid-article CTA */}
             <div className="my-10 bg-gradient-to-r from-[var(--color-primary)] to-[var(--color-accent)] rounded-2xl p-8 text-center not-prose">
-              <h3 className="text-xl font-semibold text-white mb-3">Bring PCR-Level Diagnostics to Your Clinic</h3>
-              <p className="text-white/80 mb-6 text-sm max-w-lg mx-auto">
-                The CarryOn Portable PCR Platform delivers lab-grade molecular diagnostics in 40 minutes. Request a demo or trial unit.
+              <h3 className="text-xl font-semibold text-white mb-3">Evaluate CarryOn Portable PCR for Your Practice or Territory</h3>
+              <p className="text-white/80 mb-6 text-sm max-w-xl mx-auto">
+                The CarryOn Portable PCR Platform delivers automated sample-to-result PCR in 40–60 minutes (~40 min amplification) on a ~2.0 kg battery-powered analyzer.
               </p>
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
-                <Link href={`/${locale}/contact/`} className="inline-flex items-center px-6 py-3 text-sm font-semibold text-[var(--color-primary)] bg-white rounded-lg hover:bg-gray-100 transition-colors">
-                  Request a Demo
+              <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3">
+                <Link href={`/${locale}/contact/?type=distributor`} className="inline-flex items-center px-5 py-3 text-sm font-semibold text-[var(--color-primary)] bg-white rounded-lg hover:bg-gray-100 transition-colors">
+                  Request a Distributor Evaluation Pack
                 </Link>
-                <CatalogButton label="Download Product Catalog" className="inline-flex items-center px-6 py-3 text-sm font-semibold text-white border border-white/30 rounded-lg hover:bg-white/10 transition-colors" />
+                <Link href={`/${locale}/contact/?type=clinic`} className="inline-flex items-center px-5 py-3 text-sm font-semibold text-white border border-white/40 rounded-lg hover:bg-white/10 transition-colors">
+                  Request a Clinic Evaluation &amp; Itemized Quote
+                </Link>
+                <CatalogButton label="Download Product Catalog" className="inline-flex items-center px-5 py-3 text-sm font-semibold text-white/90 border border-white/25 rounded-lg hover:bg-white/10 transition-colors" />
               </div>
             </div>
 
@@ -228,7 +231,7 @@ export default async function PointOfCareAnimalTestingGuide({
 
             <h3>Livestock Diseases</h3>
             <ul>
-              <li><strong>African Swine Fever:</strong> <Link href={`/${locale}/products/test-chips/african-swine-fever/`}>On-farm ASF PCR testing</Link> enables 40-minute detection vs 2-3 day lab turnaround — critical for outbreak containment</li>
+              <li><strong>African Swine Fever:</strong> <Link href={`/${locale}/products/test-chips/african-swine-fever/`}>On-farm ASF PCR testing</Link> enables sample-to-result detection in 40–60 minutes (~40 min amplification) vs. 2–3 day lab turnaround</li>
               <li><strong>PRRSV:</strong> <Link href={`/${locale}/products/test-chips/prrsv-test/`}>Routine PRRSV surveillance</Link> of breeding herds detects viral introduction before clinical signs and production losses</li>
             </ul>
 
@@ -322,7 +325,7 @@ export default async function PointOfCareAnimalTestingGuide({
           <div className="mt-12 rounded-xl border border-[var(--color-border)] bg-[var(--color-bg)] p-8">
             <h3 className="text-xl font-semibold text-[var(--color-primary)] mb-2">Start Your POC Testing Journey</h3>
             <p className="text-sm text-[var(--color-text-light)] mb-6">
-              Request information about the CarryOn Platform, pricing, and trial programs for your veterinary clinic or distribution network.
+              Request technical documentation, itemized pricing, and evaluation terms for your veterinary clinic or distribution network.
             </p>
             <InquiryFormCompact productName="CarryOn POC Testing Platform" sourcePage="point-of-care-animal-testing-guide" locale={locale} />
           </div>

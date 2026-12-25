@@ -47,7 +47,7 @@ export async function generateMetadata({
 const FAQS = [
   {
     q: "What is portable PCR and how does it differ from laboratory PCR?",
-    a: "Portable PCR (Polymerase Chain Reaction) is a miniaturized, point-of-care version of the gold-standard molecular diagnostic technique used in reference laboratories. While lab-based PCR instruments weigh 20-50 kg, require trained technicians, and take 2-6 hours to deliver results, portable PCR devices like the CarryOn analyzer weigh 2.0 kg, require no specialized training, and provide results in 40-60 minutes. The core technology — thermocycling to amplify target DNA/RNA sequences — is identical, so portable PCR achieves the same 95-99% sensitivity and specificity as laboratory systems. The key innovation enabling portability is microfluidic chip technology that miniaturizes the entire sample-to-result workflow onto a disposable chip.",
+    a: "Portable PCR (Polymerase Chain Reaction) is a miniaturized, point-of-care version of the molecular diagnostic technique used in reference laboratories. While lab-based PCR instruments typically weigh 20-50 kg, require molecular lab technicians, and take 2-6 hours (or 1-3 days including transport), portable PCR devices such as the CarryOn P1000Q weigh ~2.0 kg, require roughly 30 minutes of operator onboarding, and deliver sample-to-result output in 40-60 minutes (~40 min PCR amplification). Because the core chemistry still amplifies target nucleic acids inside a sealed disposable microfluidic chip, actual analytical and clinical performance depends on the validated panel, target pathogen, and sample quality; supporting technical documentation is available on request.",
   },
   {
     q: "Which animal diseases can portable PCR detect?",
@@ -55,7 +55,7 @@ const FAQS = [
   },
   {
     q: "How accurate is portable PCR compared to sending samples to a reference lab?",
-    a: "Peer-reviewed studies consistently show portable PCR achieves 95-99% concordance with reference laboratory results. The CarryOn platform, for example, uses real-time fluorescence detection with the same Taq polymerase amplification chemistry as benchtop PCR instruments. Sensitivity (ability to detect true positives) is typically 96-99%, and specificity (ability to correctly identify negatives) is 97-99.5%. The primary limitation is the sample collection step — poor sample quality affects all PCR methods equally. With proper sample collection technique, portable PCR results are clinically equivalent to lab PCR.",
+    a: "Real-time fluorescence PCR detects pathogen DNA/RNA directly rather than relying on antigen or antibody binding. CarryOn uses sealed microfluidic chips with published analytical specifications of 50 copies/test limit of detection and CV ≤ 3% reproducibility (panel-specific performance documentation is available upon inquiry). Actual clinical concordance depends on sample collection quality, target pathogen, and validated assay design, and notifiable animal disease findings should still be confirmed through accredited reference laboratories per local regulations.",
   },
   {
     q: "What is the cost per test for portable PCR in veterinary practice?",
@@ -67,7 +67,7 @@ const FAQS = [
   },
   {
     q: "How should I choose a portable PCR platform for my veterinary clinic?",
-    a: "Evaluate platforms across five criteria: (1) Test menu — ensure the platform covers diseases common in your patient population, including canine, feline, and any specialty species you treat. (2) Cost per test — calculate total cost including device, test chips, and any maintenance fees. (3) Turnaround time — most platforms deliver results in 30-60 minutes. (4) Ease of use — look for walk-away automation with minimal sample handling. (5) Reagent storage — platforms using room-temperature-stable reagents (like Yinrui Bio's CarryOn) eliminate the need for refrigeration and reduce waste from expired reagents. Request a demo unit for a 2-week trial before committing.",
+    a: "Evaluate platforms across five criteria: (1) Test menu — ensure the platform covers diseases common in your patient population and confirm whether chips are closed-system or open-reagent. (2) Total cost per valid report — calculate device amortization, chips, QC, re-testing, shipping, and expiry waste. (3) Turnaround time — distinguish amplification time (~40 min) from total sample-to-result time (<60 min). (4) Ease of use — look for automated extraction with clear operator onboarding. (5) Reagent storage and local compliance — compare lyophilized room-temperature stability and confirm regulatory status for your country before ordering. Request an evaluation pack or itemized quote to confirm commercial terms.",
   },
 ];
 
@@ -155,7 +155,7 @@ export default async function PortablePCRVeterinaryGuide({
               Traditional PCR requires a laboratory environment: benchtop thermocyclers, centrifuges, pipettes, reagent refrigerators, and trained molecular biologists. The sample-to-result workflow takes 2-6 hours of hands-on work plus 1-3 days for sample shipping if the lab is off-site.
             </p>
             <p>
-              Portable PCR eliminates these barriers by integrating the entire PCR workflow — sample lysis, nucleic acid extraction, amplification, and fluorescent detection — into a handheld device weighing less than 1 kg. The <Link href={`/${locale}/products/carryon-device/`}>CarryOn Portable PCR Analyzer</Link> developed by Yinrui Bio exemplifies this approach: a battery-powered device that delivers real-time fluorescence PCR results in 40-60 minutes with no laboratory infrastructure required.
+              Portable PCR lowers these barriers by integrating the entire PCR workflow — sample lysis, nucleic acid extraction, amplification, and fluorescent detection — into a portable handheld analyzer weighing approximately 2.0 kg. The <Link href={`/${locale}/products/carryon-device/`}>CarryOn Portable PCR Analyzer</Link> developed by Yinrui Bio exemplifies this approach: a ~2.0 kg battery-powered device that delivers real-time fluorescence PCR sample-to-result output in 40–60 minutes (~40 min PCR amplification) without requiring a dedicated PCR laboratory.
             </p>
 
             <h2 id="how-it-works">How Portable PCR Works</h2>
@@ -189,7 +189,7 @@ export default async function PortablePCRVeterinaryGuide({
               <li><strong>Sample input:</strong> Raw samples (swab, blood, tissue) with integrated sample preparation</li>
             </ul>
             <p>
-              The room-temperature stability of Yinrui Bio&apos;s test chips is a major differentiator. Most competing platforms require cold-chain storage (2-8 degrees C) for their reagents, adding complexity and cost, especially in field settings and developing markets. Browse the full <Link href={`/${locale}/products/test-chips/`}>test chip catalog</Link> for available panels.
+              Room-temperature stability reduces cold-chain logistics complexity compared with frozen liquid PCR reagents — particularly in field settings and warm climates. While several portable molecular platforms also offer lyophilized formats, comparing validated menus, sample-prep automation, and replenishment terms helps buyers pick the right fit. Browse the full <Link href={`/${locale}/products/test-chips/`}>test chip catalog</Link> for available CarryOn panels.
             </p>
 
             <h2 id="clinical">Clinical Applications in Veterinary Medicine</h2>
@@ -210,7 +210,7 @@ export default async function PortablePCRVeterinaryGuide({
               In production animal settings, speed of diagnosis directly impacts economic outcomes. A single day of delay in diagnosing African swine fever (ASF) can mean the difference between containing an outbreak to one barn versus losing an entire herd. Portable PCR enables:
             </p>
             <ul>
-              <li><strong>ASF surveillance:</strong> <Link href={`/${locale}/products/test-chips/african-swine-fever/`}>On-farm ASF testing</Link> with results in 40 minutes vs. 2-3 days for laboratory confirmation</li>
+              <li><strong>ASF surveillance:</strong> <Link href={`/${locale}/products/test-chips/african-swine-fever/`}>On-farm ASF testing</Link> with sample-to-result output in 40–60 minutes (~40 min amplification) vs. 2–3 days for laboratory turnaround</li>
               <li><strong>PRRSV monitoring:</strong> <Link href={`/${locale}/products/test-chips/prrsv-test/`}>Regular PRRSV screening</Link> of breeding herds to detect viral introduction before clinical signs appear</li>
               <li><strong>Biosecurity checkpoints:</strong> Testing incoming animals at farm gates before they enter the main herd</li>
               <li><strong>Regulatory compliance:</strong> Providing documentary evidence of disease-free status for export certification and movement permits</li>
@@ -224,21 +224,27 @@ export default async function PortablePCRVeterinaryGuide({
             {/* Mid-article CTA */}
             <div className="my-10 bg-gradient-to-r from-[var(--color-primary)] to-[var(--color-accent)] rounded-2xl p-8 text-center not-prose">
               <h3 className="text-xl font-semibold text-white mb-3">
-                See Portable PCR in Action
+                Evaluate CarryOn Portable PCR for Your Organization
               </h3>
-              <p className="text-white/80 mb-6 text-sm max-w-lg mx-auto">
-                Request a demo of the CarryOn Portable PCR Platform. We offer 2-week trial programs for qualified veterinary clinics and distributors.
+              <p className="text-white/80 mb-6 text-sm max-w-xl mx-auto">
+                Request technical documentation, verified panel lists, and market-specific commercial terms tailored to distributors or veterinary clinics.
               </p>
-              <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
+              <div className="flex flex-col sm:flex-row flex-wrap items-center justify-center gap-3">
                 <Link
-                  href={`/${locale}/contact/`}
-                  className="inline-flex items-center px-6 py-3 text-sm font-semibold text-[var(--color-primary)] bg-white rounded-lg hover:bg-gray-100 transition-colors"
+                  href={`/${locale}/contact/?type=distributor`}
+                  className="inline-flex items-center px-5 py-3 text-sm font-semibold text-[var(--color-primary)] bg-white rounded-lg hover:bg-gray-100 transition-colors"
                 >
-                  Request a Demo
+                  Request a Distributor Evaluation Pack
+                </Link>
+                <Link
+                  href={`/${locale}/contact/?type=clinic`}
+                  className="inline-flex items-center px-5 py-3 text-sm font-semibold text-white border border-white/40 rounded-lg hover:bg-white/10 transition-colors"
+                >
+                  Request a Clinic Evaluation &amp; Itemized Quote
                 </Link>
                 <CatalogButton
                   label="Download Product Catalog"
-                  className="inline-flex items-center px-6 py-3 text-sm font-semibold text-white border border-white/30 rounded-lg hover:bg-white/10 transition-colors"
+                  className="inline-flex items-center px-5 py-3 text-sm font-semibold text-white/90 border border-white/25 rounded-lg hover:bg-white/10 transition-colors"
                 />
               </div>
             </div>
@@ -270,7 +276,7 @@ export default async function PortablePCRVeterinaryGuide({
 
             <h3>Regulatory Status</h3>
             <p>
-              Verify that the platform carries appropriate regulatory approvals for your market. In the EU, look for CE-IVD marking. In the US, check FDA registration status. For veterinary-specific devices, regulatory requirements vary by country — our <Link href={`/${locale}/markets/`}>Markets page</Link> provides region-specific regulatory guidance.
+              Verify that any platform holds the regulatory approvals required for your target species and market. Note that EU Regulation (EU) 2017/746 (IVDR) applies to human in vitro diagnostics rather than veterinary IVDs; veterinary diagnostics in Europe are regulated at the national level (such as FLI / TierGesG §11 in Germany for notifiable animal diseases) alongside applicable electrical/EMC directives. CarryOn and its test chips do not currently hold CE marking — our <Link href={`/${locale}/markets/`}>Markets page</Link> summarizes regional considerations to confirm with your local compliance team.
             </p>
 
             <h2 id="roi">ROI Analysis for Veterinary Clinics</h2>
@@ -316,8 +322,8 @@ export default async function PortablePCRVeterinaryGuide({
 
             <h3>Phase 1: Evaluation (Weeks 1-2)</h3>
             <ul>
-              <li>Request demo units from 2-3 platform manufacturers</li>
-              <li>Run the demo on 10-15 clinical cases to assess ease of use and clinical utility</li>
+              <li>Request technical specifications, regulatory documentation, and evaluation terms from 2–3 shortlisted manufacturers</li>
+              <li>Verify panel compatibility and sample-handling workflow against your actual clinic or field case mix</li>
               <li>Compare results with reference lab submissions for concordance validation</li>
               <li>Survey staff on usability and willingness to incorporate into workflow</li>
             </ul>
@@ -368,7 +374,7 @@ export default async function PortablePCRVeterinaryGuide({
               Request Platform Information
             </h3>
             <p className="text-sm text-[var(--color-text-light)] mb-6">
-              Get pricing, technical specifications, and arrange a demo of the CarryOn Portable PCR Platform for your veterinary clinic.
+              Request itemized pricing, available technical specifications, and evaluation terms for your veterinary clinic or distribution network.
             </p>
             <InquiryFormCompact
               productName="CarryOn Portable PCR (Veterinary)"

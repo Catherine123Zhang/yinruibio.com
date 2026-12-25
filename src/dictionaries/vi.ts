@@ -15,13 +15,14 @@ const vi: Dictionary = {
     blog: "Blog",
     faq: "Câu hỏi thường gặp",
     contact: "Liên hệ",
-    requestDemo: "Yêu cầu Demo — Miễn phí cho người mua đủ điều kiện",
+    requestDemo: "Yêu cầu đánh giá",
   },
   hero: {
     title: "Chẩn đoán chính xác chuẩn PCR trong tầm tay bạn",
     subtitle:
-      "Từ mẫu đến kết quả trong 40–60 phút (khuếch đại ~40 phút). Không cần phòng xét nghiệm.",
-    cta: "Yêu cầu Demo — Miễn phí cho người mua đủ điều kiện",
+      "Từ mẫu đến kết quả trong 40–60 phút (khuếch đại ~40 phút). Máy ~2,0 kg dùng chip vi lưu kín tự động tách chiết.",
+    cta: "Yêu cầu bộ hồ sơ đánh giá đại lý",
+    ctaClinic: "Yêu cầu đánh giá & báo giá cho phòng khám",
     ctaSecondary: "Xem cách hoạt động",
     badge: "Phòng xét nghiệm trong lòng bàn tay",
   },
@@ -47,17 +48,17 @@ const vi: Dictionary = {
     items: [
       {
         title: "Thực sự cầm tay",
-        description: "Cầm tay, dùng pin. Sử dụng tại phòng khám, trại cứu hộ hoặc thực địa.",
-        stat: "Cỡ lòng bàn tay",
+        description: "Nặng ~2,0 kg, dùng pin ~3,5 giờ. Sử dụng tại phòng khám, trang trại, trại cứu hộ hoặc thực địa.",
+        stat: "~2,0 kg",
       },
       {
-        title: "Độ chính xác chuẩn PCR",
-        description: "PCR huỳnh quang thời gian thực (real-time PCR) — tiêu chuẩn vàng trong chẩn đoán phân tử.",
-        stat: "99.2%",
+        title: "PCR huỳnh quang thời gian thực",
+        description: "Phát hiện 5 màu trong chip vi lưu kín. Giới hạn phát hiện công bố 50 bản sao/xét nghiệm (cung cấp tài liệu theo yêu cầu).",
+        stat: "50 bản sao",
       },
       {
-        title: "Không cần đào tạo",
-        description: "Đưa mẫu vào, nhận kết quả. Không cần đào tạo, không cần môi trường phòng xét nghiệm.",
+        title: "Quy trình tinh gọn",
+        description: "Tự động tách chiết và khuếch đại trong chip kín (~30 phút hướng dẫn thao tác, không cần phòng lab PCR riêng).",
         stat: "40–60 phút",
       },
     ],
@@ -92,10 +93,11 @@ const vi: Dictionary = {
     labSpace: "Phòng xét nghiệm & GMP 3,000m²",
   },
   cta: {
-    title: "Sẵn sàng đưa xét nghiệm PCR đến phòng khám thú y của bạn?",
+    title: "Đánh giá nền tảng CarryOn PCR cho phòng khám hoặc kênh phân phối",
     subtitle:
-      "Tham gia cùng các phòng khám thú y tại hơn 30 quốc gia đang sử dụng CarryOn để chẩn đoán nhanh chóng, chính xác.",
-    button: "Yêu cầu demo miễn phí — Phản hồi trong 24 giờ",
+      "Nhận tài liệu kỹ thuật, danh mục chip hiện có và báo giá thương mại trực tiếp từ nhà sản xuất.",
+    button: "Yêu cầu bộ hồ sơ đánh giá đại lý",
+    clinicButton: "Yêu cầu đánh giá & báo giá cho phòng khám",
     downloadCatalog: "Tải catalog",
   },
   footer: {
@@ -165,9 +167,9 @@ const vi: Dictionary = {
         automation: "Tự động hoàn toàn (Đưa mẫu vào → Nhận kết quả)",
         storage: "Nhiệt độ phòng (Không cần chuỗi lạnh)",
         chip: "Chip vi lưu dùng một lần",
-        contamination: "Hệ thống kín — Không nhiễm chéo",
-        power: "Chạy bằng pin",
-        portability: "Cầm tay, < 1 kg",
+        contamination: "Chip kín dùng một lần — Giảm thiểu nguy cơ nhiễm chéo",
+        power: "Chạy bằng pin (~3,5 giờ)",
+        portability: "Cầm tay, ~2,0 kg",
       },
     },
   },
@@ -190,7 +192,7 @@ const vi: Dictionary = {
         ["Thời gian có kết quả", "40–60 phút", "24–72 giờ", "10–15 phút"],
         ["Độ chính xác", "Mức PCR", "Mức PCR", "Thấp hơn"],
         ["Chi phí thiết bị", "$$", "$$$$", "$"],
-        ["Yêu cầu đào tạo", "Không", "Nhiều", "Tối thiểu"],
+        ["Yêu cầu đào tạo", "~30 phút hướng dẫn", "Nhiều", "Tối thiểu"],
         ["Môi trường phòng xét nghiệm", "Không cần", "Cần thiết", "Không cần"],
         ["Bảo quản thuốc thử", "Nhiệt độ phòng", "Chuỗi lạnh", "Nhiệt độ phòng"],
       ],
@@ -219,12 +221,12 @@ const vi: Dictionary = {
     title: "Câu hỏi thường gặp",
     items: [
       {
-        q: "Hệ thống PCR CarryOn có độ chính xác như thế nào?",
-        a: "CarryOn sử dụng PCR huỳnh quang thời gian thực (real-time PCR), tiêu chuẩn vàng trong chẩn đoán phân tử. Kiểm chứng lâm sàng cho thấy độ nhạy và độ đặc hiệu tương đương với các hệ thống PCR cấp phòng thí nghiệm (>99%).",
+        q: "Hiệu năng của hệ thống PCR CarryOn như thế nào?",
+        a: "CarryOn sử dụng PCR huỳnh quang thời gian thực (real-time PCR) trong chip vi lưu kín với giới hạn phát hiện phân tích công bố 50 bản sao/xét nghiệm và độ tái lập CV ≤ 3%. Tài liệu hiệu năng theo từng bộ xét nghiệm được cung cấp theo yêu cầu; đối với bệnh thuộc diện phải báo cáo, cần xác nhận tại phòng thí nghiệm tham chiếu được công nhận theo quy định địa phương.",
       },
       {
-        q: "Tôi có cần đào tạo đặc biệt để sử dụng thiết bị không?",
-        a: "Không. CarryOn được thiết kế cho mọi người — chỉ cần nạp mẫu vào chip xét nghiệm, đưa chip vào thiết bị và nhận kết quả tự động trong 40–60 phút (gồm tách chiết tự động và khuếch đại ~40 phút). Không cần đào tạo phòng thí nghiệm.",
+        q: "Tôi có cần đào tạo phòng lab chuyên sâu để sử dụng thiết bị không?",
+        a: "CarryOn tự động hóa tách chiết, tinh sạch axit nucleic và khuếch đại PCR trong chip kín, cho kết quả trong 40–60 phút (khuếch đại ~40 phút). Nhân viên thú y hoặc kỹ thuật trại thường làm quen quy trình sau khoảng 30 phút hướng dẫn mà không cần phòng thí nghiệm PCR riêng.",
       },
       {
         q: "Chip xét nghiệm nên được bảo quản như thế nào?",

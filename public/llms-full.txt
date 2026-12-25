@@ -49,10 +49,10 @@ The CarryOn is a fully automated, closed-system nucleic acid amplification analy
 ### Key Advantages
 
 1. **Truly Portable**: Handheld, battery-powered (3.5 hour runtime). Use anywhere — clinics, farms, shelters, border checkpoints, field stations.
-2. **PCR-Level Accuracy**: Real-time fluorescence PCR, the gold standard in molecular diagnostics. Sensitivity: 50 copies/test. Reproducibility: CV <= 3%.
-3. **Zero Learning Curve**: Fully automated closed system. Sample in, result out. No training, no lab environment required.
+2. **Real-Time Fluorescence PCR**: Closed microfluidic chip with 5-color fluorescence detection. Published analytical LoD: 50 copies/test. Reproducibility: CV <= 3%. Panel performance documentation available upon inquiry.
+3. **Streamlined Workflow**: Fully automated closed system. Sample in, result out (~30 min staff onboarding, no dedicated PCR laboratory required).
 4. **No Cold Chain**: All test chips store at room temperature (15-30C). No refrigeration needed.
-5. **Fast Results**: Complete results in under 60 minutes (typically 40 minutes).
+5. **Fast Results**: Sample-to-result in 40-60 minutes (~40 minutes PCR amplification).
 
 ### Full Technical Specifications
 
@@ -62,7 +62,7 @@ The CarryOn is a fully automated, closed-system nucleic acid amplification analy
 | Dimensions | 297 x 159 x 126 mm |
 | Weight | 2.0 kg |
 | Detection Channels | 5-color fluorescence |
-| Time to Result | < 60 minutes |
+| Time to Result | 40-60 min (sample-to-result; ~40 min PCR amplification) |
 | Power Supply | Rechargeable lithium battery (~3.5 hours runtime) |
 | Sample Types | Swabs, swab preservative fluid, blood, saliva |
 | Consumables | Pre-loaded microfluidic chips |
@@ -80,7 +80,7 @@ The CarryOn is a fully automated, closed-system nucleic acid amplification analy
 1. **Load Sample**: Add the sample (swab, blood, etc.) to the microfluidic chip
 2. **Insert Chip**: Place the chip into the CarryOn device
 3. **Auto Process**: Automated extraction, purification, and PCR amplification
-4. **Read Result**: Get PCR-accurate results in 40 minutes on the touchscreen
+4. **Read Result**: Get real-time PCR results in 40-60 minutes (~40 min amplification) on the touchscreen
 
 ---
 
@@ -182,10 +182,10 @@ All test chips are single-use, closed-system microfluidic chips. Room temperatur
 
 | Feature | CarryOn | Lab PCR | Rapid Antigen |
 |---------|---------|---------|---------------|
-| Time to Result | 40 min | 24-72 hrs | 10-15 min |
-| Accuracy | PCR-level (>99%) | PCR-level | Lower |
+| Time to Result | 40-60 min (~40 min amplification) | 24-72 hrs | 10-15 min |
+| Accuracy | Real-time PCR (50 copies/test LoD) | Real-time PCR | Lower |
 | Equipment Cost | $$ | $$$$ | $ |
-| Training Required | None | Extensive | Minimal |
+| Training Required | ~30 min onboarding | Extensive | Minimal |
 | Lab Environment | Not needed | Required | Not needed |
 | Reagent Storage | Room temp | Cold chain | Room temp |
 | Portability | Handheld | Fixed lab | Handheld |
@@ -195,23 +195,23 @@ All test chips are single-use, closed-system microfluidic chips. Room temperatur
 ## Three Core Application Scenarios
 
 ### 1. Companion Animal Diagnostics
-Rapid PCR testing for Parvo, FIP, Distemper, CDV, and more. Results in 40 minutes at the point of care. Ideal for veterinary clinics, animal shelters, and breeding facilities.
+Rapid PCR testing for Parvo, FIP, Distemper, CDV, and more. Sample-to-result in 40-60 minutes (~40 min amplification) at the point of care. Ideal for veterinary clinics, animal shelters, and breeding facilities.
 
 ### 2. Pathogen Detection
 Field-deployable detection for influenza, African swine fever, respiratory pathogens, and STIs. Suitable for clinical settings, border control, epidemic prevention, and farm surveillance.
 
 ### 3. Meat Species Identification
-On-site DNA testing to identify beef, pork, lamb, horse, donkey, chicken, and duck meat species. Detect adulteration in 40 minutes. Essential for food safety enforcement, Halal/Kosher compliance, and customs inspection.
+On-site DNA testing to identify beef, pork, lamb, horse, donkey, chicken, and duck meat species. Sample-to-result in 40-60 minutes (~40 min amplification). Essential for food safety enforcement, Halal/Kosher compliance, and customs inspection.
 
 ---
 
 ## Frequently Asked Questions
 
 ### Q: How accurate is the CarryOn PCR system?
-A: CarryOn uses real-time fluorescence PCR, the gold standard in molecular diagnostics. Clinical validation shows sensitivity and specificity comparable to laboratory-grade PCR systems (>99%).
+A: CarryOn uses real-time fluorescence PCR in a closed microfluidic chip with a published analytical limit of detection of 50 copies/test and reproducibility of CV <= 3%. Analytical documentation for specific panels is available on inquiry; notifiable animal disease findings require confirmation by accredited reference laboratories per local regulations.
 
 ### Q: Do I need special training to use it?
-A: No. CarryOn is designed for anyone -- just load the sample into the chip, insert it into the device, and wait 40 minutes for results. No laboratory training required.
+A: CarryOn automates extraction, purification, and amplification inside a sealed chip, delivering sample-to-result output in 40-60 minutes (~40 min PCR amplification). Staff typically complete routine workflow onboarding in about 30 minutes without a dedicated PCR laboratory.
 
 ### Q: How should the test chips be stored?
 A: All CarryOn test chips can be stored at room temperature (15-30C). No refrigeration or cold chain logistics needed, making them ideal for field use and remote clinics. Shelf life: 12 months.

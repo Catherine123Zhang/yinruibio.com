@@ -248,7 +248,7 @@ export default async function TestChipsPage({
               },
               {
                 q: "Are CarryOn test chips single-use?",
-                a: "Yes, all CarryOn test chips are single-use, closed-system devices. Once the test is complete, the chip is disposed of as biohazard waste. The closed-system design prevents cross-contamination between samples and eliminates the need for decontamination between tests.",
+                a: "Yes, all CarryOn test chips are single-use, closed-system devices designed specifically for the CarryOn analyzer (not open-reagent kits for third-party instruments). Once the test is complete, the chip is disposed of as biohazard waste. The closed-system design helps minimize cross-contamination and aerosol carryover between samples compared with open-tube workflows.",
               },
               {
                 q: "Can I order custom test panels for specific diseases?",

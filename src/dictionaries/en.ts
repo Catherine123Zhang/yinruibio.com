@@ -3,7 +3,7 @@ const en = {
     brand: "Yinrui Bio",
     siteName: "Portable Veterinary PCR Analyzer | Yinrui Bio — Point-of-Care qPCR",
     siteDescription:
-      "Handheld real-time PCR analyzer for veterinary clinics & swine farms — sample-to-result in 40–60 minutes (~40 min PCR amplification). 2.0 kg, battery-powered, no lab needed. OEM/ODM & distributor partnerships.",
+      "Handheld real-time PCR analyzer for veterinary clinics & swine farms — sample-to-result in 40–60 minutes (~40 min PCR amplification). 2.0 kg, battery-powered, automated closed microfluidic chips. OEM/ODM & distributor partnerships.",
   },
   nav: {
     home: "Home",
@@ -14,13 +14,14 @@ const en = {
     blog: "Blog",
     faq: "FAQ",
     contact: "Contact",
-    requestDemo: "Request a Demo \u2014 Free for Qualified Buyers",
+    requestDemo: "Request Evaluation",
   },
   hero: {
     title: "PCR-Accurate Diagnostics in Your Hand",
     subtitle:
-      "Sample-to-result in 40–60 min (~40 min amplification). No lab. No training.",
-    cta: "Request a Demo \u2014 Free for Qualified Buyers",
+      "Sample-to-result in 40–60 min (~40 min amplification). ~2.0 kg portable device with automated closed microfluidic chips.",
+    cta: "Request a Distributor Evaluation Pack",
+    ctaClinic: "Request a Clinic Evaluation & Itemized Quote",
     ctaSecondary: "Watch How It Works",
     badge: "Palm-sized Lab",
   },
@@ -46,17 +47,17 @@ const en = {
     items: [
       {
         title: "Truly Portable",
-        description: "Handheld, battery-powered. Use in clinics, shelters, or the field.",
-        stat: "Palm-sized",
+        description: "Handheld, battery-powered (~3.5 h runtime). Use in clinics, farms, shelters, or the field.",
+        stat: "~2.0 kg",
       },
       {
-        title: "PCR-Level Accuracy",
-        description: "Real-time fluorescence PCR — the gold standard in molecular diagnostics.",
-        stat: "99.2%",
+        title: "Real-Time Fluorescence PCR",
+        description: "5-color fluorescence detection in closed microfluidic chips. Published analytical LoD: 50 copies/test (documentation available on request).",
+        stat: "50 copies/test",
       },
       {
-        title: "Zero Learning Curve",
-        description: "Sample in, result out. No training, no lab environment required.",
+        title: "Streamlined Workflow",
+        description: "Automated extraction and amplification inside a sealed chip (~30 min staff onboarding, no dedicated PCR lab required).",
         stat: "40–60 min",
       },
     ],
@@ -91,10 +92,11 @@ const en = {
     labSpace: "3,000m² Lab & GMP",
   },
   cta: {
-    title: "Ready to Bring PCR Testing to Your Clinic?",
+    title: "Evaluate CarryOn PCR for Your Market or Clinic",
     subtitle:
-      "Join veterinary clinics in 30+ countries using CarryOn for rapid, accurate diagnostics.",
-    button: "Request a Free Demo \u2014 Reply in 24 Hours",
+      "Request technical documentation, available test menus, and market-specific commercial terms directly from the manufacturer.",
+    button: "Request a Distributor Evaluation Pack",
+    clinicButton: "Request a Clinic Evaluation & Itemized Quote",
     downloadCatalog: "Download Catalog",
   },
   footer: {
@@ -164,9 +166,9 @@ const en = {
         automation: "Fully Automated (Sample in → Result out)",
         storage: "Room Temperature (No Cold Chain)",
         chip: "Single-use Microfluidic Chip",
-        contamination: "Closed System — Zero Cross-contamination",
-        power: "Battery Powered",
-        portability: "Handheld, < 1 kg",
+        contamination: "Closed Single-Use Chip — Minimizes Cross-Contamination",
+        power: "Battery Powered (~3.5 h)",
+        portability: "Handheld, ~2.0 kg",
       },
     },
   },
@@ -189,7 +191,7 @@ const en = {
         ["Time to Result", "40–60 min", "24-72 hrs", "10-15 min"],
         ["Accuracy", "PCR-level", "PCR-level", "Lower"],
         ["Equipment Cost", "$$", "$$$$", "$"],
-        ["Training Required", "None", "Extensive", "Minimal"],
+        ["Training Required", "~30 min onboarding", "Extensive", "Minimal"],
         ["Lab Environment", "Not needed", "Required", "Not needed"],
         ["Reagent Storage", "Room temp", "Cold chain", "Room temp"],
       ],
@@ -219,11 +221,11 @@ const en = {
     items: [
       {
         q: "How accurate is the CarryOn PCR system?",
-        a: "CarryOn uses real-time fluorescence PCR, the gold standard in molecular diagnostics. Clinical validation shows sensitivity and specificity comparable to laboratory-grade PCR systems (>99%).",
+        a: "CarryOn uses real-time fluorescence PCR in a closed microfluidic chip with a published analytical limit of detection of 50 copies/test and reproducibility of CV ≤ 3%. Analytical performance documentation for individual panels is available upon inquiry; confirmatory testing by accredited reference laboratories may be required for notifiable animal diseases.",
       },
       {
         q: "Do I need special training to use it?",
-        a: "No. CarryOn is designed for anyone — just load the sample into the chip, insert it into the device, and get automated sample-to-result PCR output in 40–60 minutes (~40 min amplification). No laboratory training required.",
+        a: "CarryOn automates nucleic acid extraction, purification, and real-time PCR inside a sealed chip, delivering sample-to-result output in 40–60 minutes (~40 min PCR amplification). Clinic or field staff typically complete workflow onboarding in about 30 minutes without needing a molecular biology laboratory.",
       },
       {
         q: "How should the test chips be stored?",

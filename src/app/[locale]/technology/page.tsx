@@ -134,16 +134,16 @@ export default async function TechnologyPage({
             a: "The CarryOn system achieves a detection sensitivity of 50 copies per test with a reproducibility of CV ≤ 3%. This means it can reliably detect as few as 50 copies of target DNA or RNA in a sample, making it comparable in sensitivity to laboratory-grade PCR instruments that typically detect 10-100 copies.",
           },
           {
-            q: "Has the CarryOn PCR technology been clinically validated?",
-            a: "Yes. The CarryOn platform and its test chips have undergone clinical validation studies demonstrating sensitivity and specificity comparable to laboratory-grade PCR systems. The technology was originally developed through National Key R&D Programs including the 'S&T Winter Olympics' handheld qPCR project.",
+            q: "What performance and validation documentation is available for CarryOn?",
+            a: "CarryOn uses real-time fluorescence PCR with a published analytical limit of detection of 50 copies/test and reproducibility of CV ≤ 3%. Panel-specific technical and analytical performance documentation can be shared upon inquiry. The handheld qPCR architecture originated from China's National Key R&D Program ('S&T Winter Olympics' handheld qPCR project).",
           },
           {
             q: "How does microfluidic PCR compare to traditional lab PCR?",
-            a: "Microfluidic PCR offers comparable accuracy (PCR-level sensitivity and specificity) with significant advantages: results in under 60 minutes vs. 24-72 hours for lab PCR, room temperature reagent storage vs. cold chain requirements, fully automated operation vs. trained technician requirement, and handheld portability vs. benchtop laboratory equipment. The tradeoff is that microfluidic systems typically process one sample per chip, while lab systems can batch multiple samples.",
+            a: "Microfluidic PCR brings real-time fluorescence amplification closer to the point of care: sample-to-result output in 40–60 minutes (~40 min amplification) vs. 24–72 hours for send-out lab PCR, room-temperature reagent storage, automated extraction inside the chip (~30 min staff onboarding), and ~2.0 kg handheld portability. The tradeoff is throughput: closed chips process one sample per run (or up to four in parallel on P4000Q), whereas reference labs batch up to 96 wells.",
           },
           {
             q: "Why does the CarryOn system use a closed chip design?",
-            a: "The closed-system microfluidic chip design serves three critical purposes: (1) It eliminates cross-contamination between samples since all reagents and reactions are sealed inside the chip; (2) It removes the need for manual sample preparation steps, reducing human error; (3) It makes the system safe to operate without a dedicated laboratory environment or biosafety cabinet, as potentially infectious materials remain sealed throughout the process.",
+            a: "The closed-system microfluidic chip design serves three practical purposes: (1) It substantially reduces aerosol carryover and cross-contamination risk between samples compared with open-tube workflows since reagents and amplification stay sealed inside the chip; (2) It automates sample extraction steps, reducing manual handling variability; (3) It allows routine field or clinic operation without constructing a multi-room PCR laboratory.",
           },
           {
             q: "What fluorescence detection channels does the CarryOn use?",

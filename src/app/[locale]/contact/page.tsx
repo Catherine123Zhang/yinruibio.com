@@ -25,14 +25,20 @@ export default function ContactPage() {
   const [loading, setLoading] = useState(false);
   const [contactError, setContactError] = useState("");
 
-  // Read product context from URL
+  // Read product & buyer path context from URL
   // (read after mount: useSearchParams would make the static export ship an empty page)
   const [productContext, setProductContext] = useState("");
+  const [inquiryType, setInquiryType] = useState("");
 
   useEffect(() => {
-    const productParam = new URLSearchParams(window.location.search).get("product");
+    const sp = new URLSearchParams(window.location.search);
+    const productParam = sp.get("product");
+    const typeParam = sp.get("type");
     if (productParam) {
       setProductContext(productParam);
+    }
+    if (typeParam === "distributor" || typeParam === "clinic") {
+      setInquiryType(typeParam);
     }
   }, []);
 
@@ -253,7 +259,12 @@ export default function ContactPage() {
                 <label className="block text-sm font-medium text-[var(--color-primary)] mb-1">
                   {dict.contact.form.organizationType}
                 </label>
-                <select name="organizationType" className={inputClass}>
+                <select
+                  name="organizationType"
+                  value={inquiryType}
+                  onChange={(e) => setInquiryType(e.target.value)}
+                  className={inputClass}
+                >
                   <option value="">--</option>
                   {Object.entries(dict.contact.form.orgTypes).map(([key, label]) => (
                     <option key={key} value={key}>
@@ -300,8 +311,8 @@ export default function ContactPage() {
                   defaultValue={
                     productContext
                       ? (lang === "zh" ? `我对 ${productContext} 感兴趣，请提供更多信息。` : lang === "ja" ? `${productContext} に興味があります。詳細を教えてください。`
-                            : lang === "vi" ? `Tôi quan tâm đến \${productContext}. Vui lòng cung cấp thêm thông tin.`
-                            : lang === "pt" ? `Tenho interesse em \${productContext}. Por favor, forneça mais informações.`
+                            : lang === "vi" ? `Tôi quan tâm đến ${productContext}. Vui lòng cung cấp thêm thông tin.`
+                            : lang === "pt" ? `Tenho interesse em ${productContext}. Por favor, forneça mais informações.`
                             : `I'm interested in ${productContext}. Please provide more information.`)
                       : ""
                   }

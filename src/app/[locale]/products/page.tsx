@@ -71,16 +71,22 @@ export default async function ProductsPage({
                     ? "Direto do fabricante · Kits de avaliação (1 analisador + chips iniciais) e parcerias de distribuição"
                     : "Direct from manufacturer · Evaluation sets (1 analyzer + starter chips) & distributor partnerships"}
           </p>
-          <div className="mt-6 flex flex-col sm:flex-row gap-3 justify-center">
+          <div className="mt-6 flex flex-col sm:flex-row flex-wrap gap-3 justify-center">
             <Link
-              href={`/${locale}/contact/`}
-              className="inline-flex items-center justify-center rounded-lg bg-white px-6 py-3 text-base font-semibold text-[var(--color-primary)] hover:bg-white/90 transition-colors"
+              href={`/${locale}/contact/?type=distributor`}
+              className="inline-flex items-center justify-center rounded-lg bg-white px-6 py-3 text-sm sm:text-base font-semibold text-[var(--color-primary)] hover:bg-white/90 transition-colors"
             >
               {dict.cta.button}
             </Link>
+            <Link
+              href={`/${locale}/contact/?type=clinic`}
+              className="inline-flex items-center justify-center rounded-lg bg-[var(--color-accent)] px-6 py-3 text-sm sm:text-base font-semibold text-white hover:bg-[var(--color-accent-light)] transition-colors"
+            >
+              {dict.cta.clinicButton}
+            </Link>
             <CatalogButton
               label={dict.cta.downloadCatalog}
-              className="inline-flex items-center justify-center rounded-lg border border-white/40 px-6 py-3 text-base font-semibold text-white hover:bg-white/10 transition-colors"
+              className="inline-flex items-center justify-center rounded-lg border border-white/40 px-6 py-3 text-sm sm:text-base font-semibold text-white hover:bg-white/10 transition-colors"
             />
           </div>
         </div>
@@ -204,16 +210,22 @@ export default async function ProductsPage({
         <div className="mx-auto max-w-4xl px-6 text-center text-white">
           <h2 className="text-3xl font-bold">{dict.cta.title}</h2>
           <p className="mt-4 text-lg text-white/80">{dict.cta.subtitle}</p>
-          <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="mt-8 flex flex-col sm:flex-row flex-wrap gap-4 justify-center">
             <Link
-              href={`/${locale}/contact/`}
-              className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-3.5 text-base font-semibold text-[var(--color-accent)] hover:bg-white/90 transition-colors"
+              href={`/${locale}/contact/?type=distributor`}
+              className="inline-flex items-center justify-center rounded-lg bg-white px-7 py-3.5 text-sm sm:text-base font-semibold text-[var(--color-accent)] hover:bg-white/90 transition-colors"
             >
               {dict.cta.button}
             </Link>
+            <Link
+              href={`/${locale}/contact/?type=clinic`}
+              className="inline-flex items-center justify-center rounded-lg border border-white/40 px-7 py-3.5 text-sm sm:text-base font-semibold text-white hover:bg-white/10 transition-colors"
+            >
+              {dict.cta.clinicButton}
+            </Link>
             <CatalogButton
               label={dict.cta.downloadCatalog}
-              className="inline-flex items-center justify-center rounded-lg border border-white/30 px-8 py-3.5 text-base font-semibold text-white hover:bg-white/10 transition-colors"
+              className="inline-flex items-center justify-center rounded-lg border border-white/30 px-7 py-3.5 text-sm sm:text-base font-semibold text-white hover:bg-white/10 transition-colors"
             />
           </div>
         </div>

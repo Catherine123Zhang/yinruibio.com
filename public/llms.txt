@@ -33,7 +33,7 @@
 
 ## Technology
 - [Microfluidic PCR Technology](/en/technology/): Closed-system nucleic acid amplification with microfluidic chip technology
-- How it works: Load sample -> Insert chip -> Auto extraction, purification & PCR -> Read result in 40 min
+- How it works: Load sample -> Insert chip -> Auto extraction, purification & PCR -> Read result in 40–60 min (~40 min amplification)
 - Sensitivity: 50 copies/test, CV <= 3% reproducibility
 
 ## About

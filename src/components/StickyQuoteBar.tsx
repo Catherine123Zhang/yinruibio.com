@@ -39,7 +39,7 @@ export default function StickyQuoteBar() {
         <div className="mx-auto max-w-7xl px-6 py-3 flex items-center justify-between gap-4">
           {/* Text */}
           <span className="text-sm font-medium whitespace-nowrap">
-            Need a demo or quote?
+            Evaluating CarryOn PCR?
           </span>
 
           {/* Actions */}
@@ -69,12 +69,20 @@ export default function StickyQuoteBar() {
               Email
             </a>
 
-            {/* Request Demo */}
+            {/* Distributor Evaluation Pack */}
             <a
-              href="/en/contact/"
+              href="/en/contact/?type=distributor"
               className="inline-flex items-center gap-2 rounded-lg bg-[var(--color-accent)] px-4 py-2 text-sm font-semibold text-white hover:bg-[var(--color-accent-light)] transition-colors"
             >
-              Request Demo — Free
+              Distributor Pack
+            </a>
+
+            {/* Clinic Evaluation & Quote */}
+            <a
+              href="/en/contact/?type=clinic"
+              className="inline-flex items-center gap-2 rounded-lg border border-white/30 px-4 py-2 text-sm font-semibold text-white hover:bg-white/10 transition-colors"
+            >
+              Clinic Quote
             </a>
 
             {/* Dismiss */}

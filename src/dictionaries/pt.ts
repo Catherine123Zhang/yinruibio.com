@@ -15,13 +15,14 @@ const pt: Dictionary = {
     blog: "Blog",
     faq: "FAQ",
     contact: "Contato",
-    requestDemo: "Solicite uma Demonstração — Gratuita para Compradores Qualificados",
+    requestDemo: "Solicitar avaliação",
   },
   hero: {
     title: "Diagnósticos com Precisão de PCR em Suas Mãos",
     subtitle:
-      "Resultados da amostra ao laudo em 40–60 minutos (~40 min de amplificação). Sem laboratório. Sem treinamento.",
-    cta: "Solicite uma Demonstração — Gratuita para Compradores Qualificados",
+      "Resultados da amostra ao laudo em 40–60 minutos (~40 min de amplificação). Dispositivo portátil de ~2,0 kg com chips microfluídicos fechados.",
+    cta: "Solicitar pacote de avaliação para distribuidor",
+    ctaClinic: "Solicitar avaliação e cotação para clínica",
     ctaSecondary: "Veja Como Funciona",
     badge: "Laboratório do Tamanho da Palma da Mão",
   },
@@ -47,17 +48,17 @@ const pt: Dictionary = {
     items: [
       {
         title: "Verdadeiramente Portátil",
-        description: "Portátil, alimentado por bateria. Use em clínicas, abrigos ou no campo.",
-        stat: "Do tamanho da palma da mão",
+        description: "Portátil (~2,0 kg), alimentado por bateria (~3,5 h). Use em clínicas, fazendas, abrigos ou no campo.",
+        stat: "~2,0 kg",
       },
       {
-        title: "Precisão de nível PCR",
-        description: "PCR em tempo real por fluorescência — o padrão ouro em diagnóstico molecular.",
-        stat: "99.2%",
+        title: "PCR em Tempo Real por Fluorescência",
+        description: "Detecção em 5 cores em chip microfluídico fechado. Limite analítico publicado: 50 cópias/teste (documentação sob consulta).",
+        stat: "50 cópias/teste",
       },
       {
-        title: "Sem curva de aprendizado",
-        description: "Amostra entra, resultado sai. Não é necessário treinamento nem ambiente de laboratório.",
+        title: "Fluxo de Trabalho Simplificado",
+        description: "Extração e amplificação automatizadas em chip selado (~30 min de orientação da equipe, sem laboratório de PCR dedicado).",
         stat: "40–60 min",
       },
     ],
@@ -92,10 +93,11 @@ const pt: Dictionary = {
     labSpace: "Laboratório de 3.000 m² e GMP",
   },
   cta: {
-    title: "Pronto para levar testes de PCR à sua clínica?",
+    title: "Avalie a Plataforma CarryOn PCR para sua Clínica ou Distribuição",
     subtitle:
-      "Junte-se a clínicas veterinárias em mais de 30 países que usam o CarryOn para diagnósticos rápidos e precisos.",
-    button: "Solicite uma demonstração gratuita — resposta em 24 horas.",
+      "Solicite documentação técnica, menu de painéis disponíveis e condições comerciais diretamente do fabricante.",
+    button: "Solicitar pacote de avaliação para distribuidor",
+    clinicButton: "Solicitar avaliação e cotação para clínica",
     downloadCatalog: "Baixar Catálogo",
   },
   footer: {
@@ -165,9 +167,9 @@ const pt: Dictionary = {
         automation: "Totalmente automatizado (amostra entra → resultado sai)",
         storage: "Temperatura ambiente (sem cadeia fria)",
         chip: "Chip microfluídico de uso único",
-        contamination: "Sistema fechado — zero contaminação cruzada",
-        power: "Alimentado por bateria",
-        portability: "Portátil, < 1 kg",
+        contamination: "Chip fechado de uso único — reduz o risco de contaminação cruzada",
+        power: "Alimentado por bateria (~3,5 h)",
+        portability: "Portátil, ~2,0 kg",
       },
     },
   },
@@ -190,7 +192,7 @@ const pt: Dictionary = {
         ["Tempo até o Resultado", "40–60 min", "24-72 hrs", "10-15 min"],
         ["Precisão", "Nível de PCR", "Nível de PCR", "Inferior"],
         ["Custo do equipamento", "$$", "$$$$", "$"],
-        ["Treinamento necessário", "Nenhum", "Amplo", "Mínimo"],
+        ["Treinamento necessário", "~30 min de orientação", "Amplo", "Mínimo"],
         ["Ambiente de laboratório", "Não necessário", "Necessário", "Não necessário"],
         ["Armazenamento de reagentes", "Temperatura ambiente", "Cadeia de frio", "Temperatura ambiente"],
       ],
@@ -219,12 +221,12 @@ const pt: Dictionary = {
     title: "Perguntas frequentes",
     items: [
       {
-        q: "Qual é a precisão do sistema de PCR CarryOn?",
-        a: "O CarryOn utiliza PCR em tempo real por fluorescência, o padrão-ouro em diagnósticos moleculares. A validação clínica demonstra sensibilidade e especificidade comparáveis às dos sistemas de PCR de nível laboratorial (>99%).",
+        q: "Qual é o desempenho analítico do sistema de PCR CarryOn?",
+        a: "O CarryOn utiliza PCR em tempo real por fluorescência em chip microfluídico fechado, com limite de detecção analítico publicado de 50 cópias/teste e reprodutibilidade de CV ≤ 3%. A documentação de desempenho por painel é fornecida sob consulta; doenças de notificação obrigatória exigem confirmação em laboratórios de referência credenciados conforme a legislação local.",
       },
       {
-        q: "É necessário treinamento especial para utilizá-lo?",
-        a: "Não. O CarryOn foi projetado para qualquer pessoa — basta carregar a amostra no chip de teste, inserir o chip no dispositivo e obter resultados automatizados em 40–60 minutos (~40 min de amplificação). Não é necessário treinamento laboratorial.",
+        q: "É necessário treinamento laboratorial especializado para utilizá-lo?",
+        a: "O CarryOn automatiza extração, purificação e amplificação por PCR dentro do chip selado, entregando resultados em 40–60 minutos (~40 min de amplificação). A equipe clínica ou de campo normalmente aprende o fluxo de rotina em cerca de 30 minutos de orientação, sem necessidade de laboratório de biologia molecular.",
       },
       {
         q: "Como os chips de teste devem ser armazenados?",

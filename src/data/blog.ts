@@ -844,275 +844,140 @@ Nhà phân phối tại Việt Nam và Đông Nam Á có thể xem [trang thị 
   },
   {
     slug: "top-5-portable-pcr-analyzers-veterinary-clinics-2026",
-    title: "Top 5 Portable PCR Analyzers for Veterinary Clinics 2026: Complete Comparison",
-    excerpt: "A comprehensive head-to-head comparison of the five leading portable and point-of-care PCR diagnostic platforms for veterinary practices in 2026, including CarryOn, IDEXX, Zoetis, ZYTCA, and BioNote.",
-    date: "2026-07-01",
-    readTime: "12 min read",
+    title: "Veterinary PCR & Point-of-Care Diagnostics: Supplier Shortlists by Buyer Scenario (2026)",
+    excerpt: "An objective, buyer-scenario shortlist of veterinary PCR and point-of-care diagnostic systems — separating real-time PCR, isothermal molecular platforms, open reagent kits, and non-PCR immunoassays/microscopy.",
+    date: "2026-12-25",
+    readTime: "11 min read",
     category: "Product Comparison",
     coverImage: "/images/products/carryon-device.png",
-    content: `## Why Portable PCR Matters for Veterinary Clinics in 2026
+    content: `> **Editorial Disclosure:** Published by **Ningbo Inarray Biomedical Systems Co., Ltd (Inarray / Yinrui Bio)** based on publicly available manufacturer specifications reviewed in December 2026. This guide is **not** an independent laboratory head-to-head evaluation. Third-party trademarks belong to their respective owners and are referenced strictly for objective identification; no endorsement, affiliation, or cross-platform compatibility is implied.
 
-The veterinary diagnostics landscape has undergone a seismic shift. What once required sending samples to a reference laboratory and waiting 48 to 72 hours for results can now be accomplished in under an hour — right at the point of care.
+## First: Separate PCR from Non-PCR Point-of-Care Analyzers
 
-Portable PCR (Polymerase Chain Reaction) analyzers bring the gold standard of molecular diagnostics directly to your examination room, shelter intake area, or even field sites. For veterinary professionals, this means faster diagnosis, earlier treatment initiation, and ultimately better patient outcomes.
+Veterinary clinics and distributors often compare very different diagnostic categories under a single "best analyzer" search. Before shortlisting suppliers, separate systems by what they actually measure:
 
-But not all portable PCR systems are created equal. In this comprehensive comparison, we evaluate the top five platforms available in 2026, examining detection time, accuracy, portability, test menu, ease of use, and total cost of ownership.
+- **Real-time PCR (qPCR / RT-qPCR):** Amplifies pathogen DNA/RNA directly. Used for infectious disease detection at low pathogen loads and multiplex pathogen panels.
+- **Isothermal molecular amplification:** Amplifies nucleic acids at a constant temperature (e.g., LAMP/PCRun-style kits) with compact hardware and simplified thermal profiles.
+- **Rapid immunoassays (lateral flow / fluorescence immunoassay):** Detect antigens, antibodies, or quantitative hormones/biomarkers (such as progesterone, T4, cPL, or SNAP screening tests) in 5–15 minutes.
+- **Hematology, clinical chemistry, and AI microscopy:** Platforms such as IDEXX ProCyte (hematology) and Zoetis VetScan Imagyst (AI-assisted cytology and fecal microscopy) perform essential in-clinic tasks, **not** PCR testing. They complement molecular diagnostics rather than competing in a single accuracy ranking.
 
----
-
-## The 5 Portable PCR Analyzers Compared
-
-### 1. CarryOn Portable PCR Analyzer (Yinrui Bio)
-
-The **CarryOn** by [Ningbo Inarray Biomedical Systems](/en/about/) represents a breakthrough in handheld molecular diagnostics. Weighing just 2.0 kg with a battery life of approximately 3.5 hours, it is the most portable true PCR analyzer on the market.
-
-**Key Specifications:**
-- **Technology:** Real-time fluorescence PCR with 5-color detection channels
-- **Time to Result:** Under 60 minutes
-- **Weight:** 2.0 kg (handheld)
-- **Power:** Rechargeable lithium battery (3.5 hours runtime)
-- **Automation:** Fully automated — sample in, result out
-- **Reagent Storage:** Room temperature (no cold chain)
-- **Sensitivity:** 50 copies per test (CV ≤ 3% reproducibility)
-- **Connectivity:** WiFi-enabled result transfer
-- **Quality system:** ISO 13485 facility; verify product regulatory status
-
-The CarryOn platform uses proprietary [microfluidic chip technology](/en/technology/) with pre-loaded reagents. The entire workflow — nucleic acid extraction, purification, and real-time PCR amplification — happens automatically inside the sealed chip. This closed-system design eliminates cross-contamination risk and removes the need for any laboratory training.
-
-**Available Test Panels:** [Canine panels](/en/products/test-chips/) (CDV-CPV-CCoV triple, respiratory triple, tick-borne triple), [feline panels](/en/products/test-chips/) (FHV-FCV-Mycoplasma, FeLV-FIV-FPV), pathogen detection panels, and meat species identification panels.
-
-**Best For:** Solo practitioners, mobile veterinary practices, animal shelters, field-deployed disease surveillance, and clinics in regions without cold chain infrastructure.
+Because no single platform is best for every workflow, the shortlists below group suppliers by **buyer scenario** — with no overall #1 winner.
 
 ---
 
-### 2. IDEXX SNAPshot Dx Analyzer
+## Scenario 1: Field & Low-Volume On-Site Molecular Screening
 
-IDEXX Laboratories is the dominant player in veterinary diagnostics, and their **SNAPshot Dx** analyzer is a staple in clinics worldwide. However, it is important to note that the SNAPshot Dx is not a PCR system — it is an automated reader for IDEXX SNAP rapid immunoassay tests.
+*Best suited for: swine farms, mobile veterinarians, quarantine checkpoints, animal shelters, and clinics without a dedicated PCR room or cold-chain logistics.*
 
-**Key Specifications:**
-- **Technology:** LED/CCD-based digital imaging of lateral flow immunoassay tests
-- **Time to Result:** 10 to 15 minutes per SNAP test
-- **Weight:** Approximately 4.5 kg (benchtop)
-- **Power:** AC powered (no battery option)
-- **Automation:** Automated SNAP test reading and interpretation
-- **Reagent Storage:** SNAP tests require climate-controlled storage (varies by test)
-- **Certifications:** FDA cleared, CE marked
+### Biomeme Franklin / Franklin ISP
+- **Technology:** Portable real-time PCR thermocycler (Franklin) and integrated sample-prep variant (Franklin ISP)
+- **Workflow & Reagents:** Offers lyophilized, shelf-stable assays; Franklin ISP integrates sample preparation steps directly into the cartridge workflow
+- **Intended Use & Regulatory Status:** Check official Biomeme product documentation for each assay — many panels specify research-use or target-specific deployment boundaries by country
+- **Procurement Fit:** Relevant for field teams evaluating handheld qPCR with established lyophilized formats; confirm veterinary menu availability and local regulatory status directly with the manufacturer
 
-The SNAPshot Dx provides objective, digital interpretation of SNAP tests, reducing subjective reading errors. It can run multiple SNAP tests simultaneously and integrates with the IDEXX VetLab Station for consolidated reporting.
-
-**Available Tests:** SNAP 4Dx Plus (heartworm, Ehrlichia, Lyme, Anaplasma), SNAP FIV/FeLV Combo, SNAP Parvo, SNAP Total T4, SNAP Cortisol, SNAP Bile Acids, and others.
-
-**Limitations:** Since the underlying technology is antigen/antibody-based immunoassay rather than PCR, sensitivity and specificity are inherently lower than molecular methods. The system cannot detect low pathogen loads or differentiate viral strains. Also not portable — requires AC power and a benchtop setup.
-
-**Best For:** High-volume clinics already invested in the IDEXX ecosystem, practices prioritizing workflow integration over molecular-level accuracy.
+### Inarray CarryOn P1000Q (Published by Manufacturer)
+- **Technology:** Closed-system real-time fluorescence PCR (5-color detection) using dedicated single-use microfluidic chips (not open-reagent kits)
+- **Portability & Power:** ~2.0 kg handheld unit; rechargeable lithium battery (~3.5 hours runtime)
+- **Turnaround Time:** 40–60 minutes sample-to-result (including automated extraction inside the chip; ~40 minutes PCR amplification)
+- **Reagent Storage:** Room temperature (15–30 °C) pre-loaded chips; 13-chip swine panel plus canine, feline, and meat-species panels
+- **Published Analytical Specs & Compliance:** Published analytical LoD of 50 copies/test, CV ≤ 3% reproducibility (panel-specific technical documentation provided on inquiry). Manufactured in an ISO 13485 facility. **CarryOn and its test chips do not currently hold CE marking**; confirm local veterinary and electrical/EMC requirements before market entry
+- **Procurement Fit:** One candidate for low-volume clinics, on-farm swine screening, or regional distributors needing battery-powered closed-chip workflows; [view CarryOn P1000Q specs](/en/products/carryon-device/) or [browse compatible CarryOn test chips](/en/products/test-chips/)
 
 ---
 
-### 3. Zoetis VetScan Vue (Rapid Test Analyzer)
+## Scenario 2: Benchtop In-Clinic Molecular Platforms (AC Power)
 
-Zoetis acquired the Abaxis VetScan portfolio and has expanded it significantly. The **VetScan Vue** is their rapid test analyzer platform, while the **VetScan Imagyst** represents their AI-powered diagnostics offering.
+*Best suited for: companion-animal hospitals with fixed counter space and mains power running daily infectious disease panels.*
 
-**Key Specifications:**
-- **Technology:** Lateral flow immunoassay reader (Vue) / AI-powered microscopy (Imagyst)
-- **Time to Result:** 10 to 15 minutes (rapid tests)
-- **Weight:** ~5 kg (benchtop units)
-- **Power:** AC powered
-- **Automation:** Automated reading with AI interpretation (Imagyst)
-- **Reagent Storage:** Ambient to refrigerated depending on test
+### ZYTCA UlfaQ
+- **Technology:** Benchtop real-time qPCR designed for veterinary clinics
+- **Workflow & Reagents:** Lyophilized, room-temperature-stable reagents with simplified sample handling and tablet interface
+- **Form Factor:** Benchtop, AC-powered (not designed for battery-powered field deployment)
+- **Procurement Fit:** Candidate for clinics prioritizing benchtop in-clinic qPCR with quantitative output for companion-animal panels; confirm current menu coverage and distributor support in your region
 
-Like IDEXX, the VetScan lineup focuses on immunoassay-based rapid tests and chemistry/hematology, not PCR molecular diagnostics. The VetScan Imagyst stands out for its AI-powered microscopic analysis capabilities, supporting cytology and fecal diagnostics.
-
-**Available Tests:** Heartworm, Lyme, Ehrlichia, Anaplasma (rapid tests), chemistry panels (VS2), AI-powered microscopy (Imagyst).
-
-**Limitations:** No PCR capability. Rapid immunoassay tests have lower sensitivity than molecular methods. Requires mains power for all analyzers.
-
-**Best For:** Clinics wanting an integrated diagnostics suite with AI-powered microscopy, practices that prefer the Zoetis ecosystem.
+### Biogal PCRun
+- **Technology:** Point-of-care isothermal molecular detection kits paired with compact reader/thermal hardware
+- **Workflow:** Organized around specific companion-animal disease panels for clinic-level molecular screening
+- **Procurement Fit:** Candidate for practices seeking compact in-clinic molecular kits for targeted canine/feline pathogens; verify throughput, extraction steps, and regional supply terms directly with Biogal or authorized distributors
 
 ---
 
-### 4. ZYTCA UlfaQ In-Clinic Real-Time PCR
+## Scenario 3: Existing Veterinary Laboratories Expanding Test Menus
 
-ZYTCA's **UlfaQ** is a dedicated in-clinic real-time PCR platform specifically designed for veterinary practices. It represents a genuine PCR competitor to the CarryOn platform.
+*Best suited for: diagnostic labs, university labs, and larger veterinary hospitals that already operate 96-well benchtop qPCR cyclers and extraction systems.*
 
-**Key Specifications:**
-- **Technology:** Real-time quantitative PCR (qPCR)
-- **Time to Result:** 30 to 40 minutes
-- **Weight:** Benchtop unit (not handheld)
-- **Power:** AC powered
-- **Automation:** No extraction required, lyophilized reagents
-- **Reagent Storage:** Room temperature (lyophilized reagents)
-- **Features:** Quantitative results, built-in QC, automatic PDF reports
-- **Connectivity:** Tablet-based interface
+When you already run an open laboratory qPCR instrument, purchasing a closed single-chip handheld device is rarely cost-effective for batch testing. Instead, evaluate established veterinary PCR reagent manufacturers offering validated open-platform kits:
 
-The UlfaQ differentiates by providing quantitative qPCR data rather than a simple positive/negative result. This quantitative capability allows clinicians to understand pathogen load and infection stage, which can influence treatment decisions.
+- **INDICAL BIOSCIENCE:** Broad livestock and companion-animal assay portfolio mapped to pathogen/species directories and open qPCR instruments
+- **Kylt (SAN Group):** Veterinary qPCR kits with explicit instrument compatibility matrices and standardized protocols for reference labs
+- **Ringbio:** Veterinary molecular and immunoassay kits with published target specifications and stated regional supply boundaries
 
-**Available Panels:** Diarrhoea panels, Brucella canis, parvo panels, and others focused on common companion animal diseases.
-
-**Limitations:** Benchtop form factor — not truly portable or battery-operated. Smaller test menu compared to larger competitors. AC power required limits field deployment.
-
-**Best For:** Clinics wanting true PCR molecular diagnostics with quantitative data but don't need portability. Practices focused on common companion animal diseases.
+For multi-sample mid-volume stations that want closed CarryOn microfluidic chips without building a full open PCR lab, Inarray also manufactures the 4-module [CarryOn P4000Q](/en/products/carryon-p4000q/) (4 independent modules using the same closed CarryOn chips) and the [ArrayOn P1000D](/en/products/arrayon-p1000d/) chip-based digital PCR analyzer (note: ArrayOn uses dedicated digital PCR chips and is not cross-compatible with CarryOn chips).
 
 ---
 
-### 5. BioNote Vcheck V200 (Immunoassay Analyzer)
+## Scenario 4: Complementary Non-PCR Point-of-Care Systems
 
-BioNote's **Vcheck V200** is a compact fluorescence immunoassay analyzer popular in veterinary clinics for quantitative biomarker testing.
+*These platforms are **not PCR analyzers** and should be evaluated alongside — not instead of — molecular systems.*
 
-**Key Specifications:**
-- **Technology:** Fluorescence immunoassay (europium nanoparticle technology)
-- **Time to Result:** 5 to 15 minutes
-- **Weight:** 2.5 kg (5.5 lbs)
-- **Dimensions:** Compact (7.8" x 9.4" x 8")
-- **Power:** AC/DC adaptor (12V)
-- **Display:** 7-inch color touchscreen with built-in printer
-- **Connectivity:** HLV v2.6 (PCD-01) / POCT1-A
-
-The Vcheck V200 is not a PCR system. It performs quantitative immunoassay testing using fluorescence technology, making it ideal for hormone and biomarker monitoring rather than infectious disease molecular detection.
-
-**Available Tests:** Progesterone, T4, TSH, NT-proBNP, cPL, fPL, cortisol, and other biomarkers across 12 test strips for canine, feline, and equine species.
-
-**Limitations:** Not PCR — no molecular diagnostic capability. Cannot detect nucleic acids or differentiate between pathogens at the molecular level. Focused on biomarker quantification only.
-
-**Best For:** Breeding facilities (progesterone testing), internal medicine workups (thyroid, cardiac biomarkers), clinics wanting rapid quantitative biomarker results.
+- **IDEXX SNAP / SNAPshot Dx:** Automated reader for lateral flow immunoassay tests (heartworm, tick-borne antibodies/antigens, FIV/FeLV, Parvo antigen) integrated with IDEXX VetLab workflows. Ideal for 10–15 minute rapid screening; note that IDEXX ProCyte analyzers are hematology systems, not PCR.
+- **Zoetis VetScan Vue & VetScan Imagyst:** VetScan Vue reads rapid immunoassay tests, while VetScan Imagyst performs AI-assisted microscopy (cytology, fecal ova/parasite screening, blood smears). Neither is a PCR analyzer.
+- **BioNote Vcheck V200:** Compact fluorescence immunoassay analyzer (2.5 kg) designed for quantitative biomarkers and hormones (progesterone, T4, cPL/fPL, NT-proBNP) rather than nucleic acid amplification.
 
 ---
 
-## Head-to-Head Comparison Table
+## Summary Matrix by Technology & Deployment Fit
 
-| Feature | CarryOn (Yinrui) | IDEXX SNAPshot Dx | Zoetis VetScan | ZYTCA UlfaQ | BioNote Vcheck V200 |
-|---------|------------------|-------------------|----------------|-------------|---------------------|
-| **Technology** | Real-time PCR | Immunoassay reader | Immunoassay + AI | Real-time qPCR | Fluorescence immunoassay |
-| **Detection Method** | Nucleic acid (molecular) | Antigen/antibody | Antigen/antibody + microscopy | Nucleic acid (molecular) | Antigen/antibody |
-| **Time to Result** | < 60 min | 10-15 min | 10-15 min | 30-40 min | 5-15 min |
-| **Sensitivity** | PCR-level (50 copies/test) | Immunoassay-level | Immunoassay-level | PCR-level | Immunoassay-level |
-| **Portability** | Handheld (2.0 kg) | Benchtop (4.5 kg) | Benchtop (5 kg) | Benchtop | Compact benchtop (2.5 kg) |
-| **Battery Powered** | Yes (3.5 hrs) | No | No | No | AC/DC adaptor |
-| **Cold Chain Required** | No (room temp) | Some tests | Some tests | No (lyophilized) | Some tests |
-| **Automation Level** | Fully automated | Automated reading | Automated + AI | Semi-automated | Automated |
-| **Quantitative Results** | Qualitative (pos/neg) | Qualitative/semi-quant | Qualitative/AI-scored | Quantitative (Ct values) | Quantitative |
-| **Veterinary PCR Panels** | Canine, feline, pathogen | N/A (immunoassay) | N/A (immunoassay) | Canine, feline | N/A (immunoassay) |
-| **Field Deployable** | Yes | No | No | No | Limited |
-| **CE status** | Verify by model | Verify by model | Verify by model | Check distributor | Verify by model |
-| **Approx. Device Cost** | $$ | $$$ | $$$ | $$ | $$ |
-| **Cost Per Test** | $$ | $$ | $$ | $$ | $$ |
+*Specifications summarized from public manufacturer materials (reviewed December 2026). Confirm exact models, assay menus, pricing, and regional approvals directly with each vendor.*
+
+| Platform / Vendor | Category | Form Factor & Power | Reagent Format | Typical Workflow Time | Regulatory / Use Boundary | Pricing |
+|-------------------|----------|---------------------|----------------|-----------------------|---------------------------|---------|
+| **Biomeme Franklin / ISP** | Real-time PCR | Handheld, battery | Lyophilized | ~45–60 min (varies by assay) | Verify clinical vs. research-use scope per assay & country | Quote on request |
+| **Inarray CarryOn P1000Q** | Real-time PCR (closed chip) | Handheld (~2.0 kg), battery (~3.5 h) | Room-temp pre-loaded closed chip | 40–60 min sample-to-result (~40 min amplification) | ISO 13485 facility; **no CE currently** — confirm local compliance | Quote on request |
+| **ZYTCA UlfaQ** | Real-time qPCR | Benchtop, AC | Lyophilized | ~30–40 min | Verify regional approvals with vendor | Quote on request |
+| **Biogal PCRun** | Isothermal molecular | Compact benchtop | Kit-based | ~60–75 min (incl. prep) | Verify regional approvals with vendor | Quote on request |
+| **INDICAL / Kylt / Ringbio** | Open-platform qPCR kits | Uses existing lab cycler (96-well) | Frozen or lyophilized (by SKU) | ~1.5–3 h incl. lab extraction | Check kit-specific approvals (e.g., FLI in Germany) | Quote on request |
+| **IDEXX SNAPshot Dx / Zoetis VetScan / BioNote Vcheck** | Immunoassay / AI microscopy (**non-PCR**) | Benchtop, AC or adaptor | Test-dependent | 5–15 min | Widely established in-clinic screening / biomarker tools | Quote on request |
 
 ---
 
-## Which Platform Is Right for Your Clinic?
+## How to Calculate True Cost per Valid Report
 
-### Choose CarryOn If You Need:
-- **True molecular diagnostics** (PCR-level sensitivity and specificity)
-- **Field portability** — battery-powered, handheld, no lab required
-- **Room temperature storage** — no cold chain infrastructure
-- **Zero training** — fully automated sample-to-result workflow
-- **Affordable entry point** for clinics in emerging markets
-- Testing in **shelters, mobile practices, or remote locations**
+Avoid comparing headline kit prices alone — and never divide a multiplex chip price by the number of targets to make per-test cost look artificially low. Instead, model your clinic or distributor economics with:
 
-### Choose IDEXX SNAPshot Dx If You Need:
-- Integration with an existing IDEXX VetLab ecosystem
-- Ultra-fast screening (10-15 minutes) where immunoassay-level sensitivity is acceptable
-- A wide range of established SNAP tests with proven clinical workflows
-- Priority on heartworm, tick-borne disease, and FIV/FeLV screening
+> **Cost per valid sample report** = (Amortized hardware + maintenance/after-sales + consumables + QC runs + staff time + cold-chain/import freight + re-tests + expired reagent waste) ÷ Actual valid sample reports completed.
 
-### Choose Zoetis VetScan If You Need:
-- AI-powered microscopy diagnostics (Imagyst)
-- A comprehensive in-clinic diagnostics suite including chemistry and hematology
-- Rapid immunoassay screening within the Zoetis ecosystem
-
-### Choose ZYTCA UlfaQ If You Need:
-- True PCR molecular diagnostics with **quantitative data** (Ct values, pathogen load)
-- In-clinic use without portability requirements
-- A focus on GI and respiratory panels with quantitative monitoring
-
-### Choose BioNote Vcheck If You Need:
-- Rapid quantitative **biomarker testing** (progesterone, T4, cardiac markers)
-- Breeding program support with reliable progesterone monitoring
-- Compact benchtop format with built-in printer
+For low-volume clinics and warm-climate distributors, reagent shelf life and expiry waste often matter more than hardware list price.
 
 ---
 
-## Market Trends Driving Portable PCR Adoption in 2026
+## Next Steps: Choose Your Evaluation Path
 
-Several converging trends are accelerating the adoption of point-of-care PCR in veterinary medicine:
+Evaluating closed-chip portable PCR for a veterinary clinic or regional distribution portfolio?
 
-### 1. Rising Pet Ownership and Spending
-
-Global pet ownership continues to grow, with companion animal populations increasing by an estimated 5 to 8% annually in key markets including Southeast Asia, Latin America, and the Middle East. Pet owners are increasingly willing to invest in advanced diagnostics, creating demand for clinic-level molecular testing that was previously available only at reference laboratories.
-
-### 2. Decentralization of Diagnostics
-
-The COVID-19 pandemic permanently shifted expectations around point-of-care testing. Both human and veterinary medicine are moving toward decentralized diagnostic models where testing happens where the patient is, rather than at a centralized laboratory. Portable PCR platforms are the natural evolution of this trend for molecular diagnostics.
-
-### 3. One Health Initiatives
-
-The intersection of human, animal, and environmental health — known as the One Health approach — is driving investment in field-deployable diagnostic tools. Zoonotic disease surveillance, antimicrobial resistance monitoring, and food safety enforcement all require portable molecular testing capability, creating new market opportunities for platforms like the CarryOn.
-
-### 4. Emerging Market Growth
-
-Veterinary diagnostic spending in emerging markets is growing at double-digit rates, but these regions often lack the cold chain infrastructure and trained laboratory personnel that traditional PCR systems require. Room-temperature, fully automated platforms are uniquely positioned to serve this rapidly growing segment.
-
----
-
-## Key Buying Considerations
-
-When evaluating portable PCR analyzers for your practice, consider these factors beyond the specification sheet:
-
-### Total Cost of Ownership
-
-The device price is only part of the equation. Factor in per-test consumable costs, maintenance and calibration requirements, refrigeration costs for cold chain reagents, staff training time, and potential lost revenue from reagent waste due to expiration.
-
-### Test Menu Roadmap
-
-Ask manufacturers about planned test panel additions. A platform with a growing test menu protects your investment over time. Yinrui Bio continuously develops new [test chip panels](/en/products/test-chips/) for the CarryOn platform, expanding the range of detectable diseases.
-
-### Technical Support and Service
-
-Consider the manufacturer's service network in your region. Availability of replacement parts, technical support response time, and local distributor presence all impact the long-term viability of your investment.
-
-### Regulatory Status
-
-Verify that the platform holds appropriate certifications for your market. CE marking, FDA clearance, and local regulatory approvals vary by region. The CarryOn device and test reagent kits do not currently hold CE certification.
-
----
-
-## The Bottom Line: PCR vs. Immunoassay for Veterinary Clinics
-
-The most critical distinction in this comparison is between **true PCR molecular diagnostics** (CarryOn, ZYTCA UlfaQ) and **immunoassay-based systems** (IDEXX, Zoetis, BioNote).
-
-PCR detects the pathogen's genetic material (nucleic acid), making it far more sensitive and specific than immunoassay methods, which rely on detecting antigens or antibodies. PCR can identify infections earlier in the disease course, detect low pathogen loads, and differentiate between closely related pathogens.
-
-Among the true PCR platforms, the [CarryOn](/en/products/carryon-device/) stands alone in offering genuine handheld portability with battery operation and room-temperature reagent storage. For veterinary practices seeking gold-standard molecular diagnostics without the infrastructure requirements of a traditional laboratory, CarryOn represents the most accessible entry point in 2026.
-
----
-
-## Next Steps
-
-Ready to bring PCR-level diagnostics to your veterinary practice?
-
-- [View the CarryOn Device specifications](/en/products/carryon-device/)
-- [Browse available test chips](/en/products/test-chips/)
-- [Learn about microfluidic PCR technology](/en/technology/)
-- [Request a free demo](/en/contact/)`,
+- **For Distributors & Importers:** [Request a Distributor Evaluation Pack](/en/contact/?type=distributor) — receive our product brochure, published analytical specs, available test menu, and territory/evaluation terms.
+- **For Veterinary Clinics & Farms:** [Request a Clinic Evaluation & Itemized Quote](/en/contact/?type=clinic) — share your species focus, target pathogens, and estimated monthly volume for an itemized proposal.
+- **Explore Platform Details:** [CarryOn P1000Q Device Specs](/en/products/carryon-device/) · [CarryOn Test Chip Catalog](/en/products/test-chips/) · [Microfluidic PCR Technology](/en/technology/)`,
     faqs: [
       {
-        q: "Which portable PCR analyzer is best for a small veterinary clinic?",
-        a: "For small veterinary clinics, the CarryOn Portable PCR Analyzer offers the best combination of affordability, portability, and molecular-level accuracy. At just 2.0 kg with battery power and room-temperature reagent storage, it requires no lab infrastructure, making it ideal for clinics with limited space and budget.",
+        q: "Why shouldn't PCR analyzers and rapid immunoassay or microscopy analyzers be ranked in one 'Top 5' list?",
+        a: "Because they solve different clinical tasks. Real-time PCR amplifies pathogen DNA/RNA for molecular detection, rapid immunoassays screen for antigens, antibodies, or hormones in 5–15 minutes, and analyzers like IDEXX ProCyte (hematology) or Zoetis Imagyst (AI fecal/cytology microscopy) are non-PCR instruments. Comparing them by scenario gives buyers a much clearer procurement shortlist.",
       },
       {
-        q: "What is the difference between PCR and rapid antigen tests in veterinary diagnostics?",
-        a: "PCR (Polymerase Chain Reaction) detects pathogen DNA/RNA with very high sensitivity (as low as 50 copies/test), while rapid antigen tests detect proteins on the pathogen's surface. PCR catches infections earlier, detects lower pathogen loads, and has higher specificity. Rapid tests are faster (10-15 minutes vs. 40-60 minutes for portable PCR) but less accurate.",
+        q: "How does closed-chip portable PCR differ from open-platform veterinary PCR kits?",
+        a: "Closed-chip systems like CarryOn pre-load reagents into single-use cartridges that automate extraction and amplification for one sample at a time (~2.0 kg portable format, 40–60 min sample-to-result). Open-platform kits from manufacturers such as INDICAL or Kylt are designed for existing laboratory extraction workflows and 96-well thermocyclers, offering higher batch throughput inside an established lab.",
       },
       {
-        q: "Do I need special training to use a portable PCR analyzer?",
-        a: "With the CarryOn system, no training is required. The platform uses pre-loaded microfluidic chips in a fully automated closed system — you simply load the sample, insert the chip, and wait for results. Other benchtop PCR systems like the ZYTCA UlfaQ also minimize training requirements but are not fully automated.",
+        q: "Is CarryOn the only portable PCR system using room-temperature-stable reagents?",
+        a: "No. Several portable molecular platforms — including Biomeme Franklin/ISP and benchtop systems like ZYTCA UlfaQ — also offer lyophilized, room-temperature-stable formats. Buyers should compare validated pathogen menus, integrated sample-prep steps, local regulatory status, and total replenishment economics across shortlisted models.",
       },
       {
-        q: "How much does a portable veterinary PCR analyzer cost?",
-        a: "Portable PCR analyzers for veterinary use typically range from $3,000 to $15,000 for the device, with per-test costs between $15 and $50 depending on the platform and test panel. The CarryOn system is positioned at the lower end of this range, making PCR-level diagnostics accessible to more practices. Contact the manufacturer for current pricing.",
+        q: "Do veterinary portable PCR systems require staff training?",
+        a: "Even automated closed-chip workflows require basic operator onboarding on sample collection, chip loading, biosafety disposal, and result interpretation. With CarryOn, clinic or field staff typically complete routine onboarding in roughly 30 minutes without needing a dedicated molecular laboratory.",
       },
       {
-        q: "Can portable PCR analyzers replace sending samples to a reference lab?",
-        a: "For many common diagnostic scenarios, yes. Portable PCR analyzers like the CarryOn provide PCR-level accuracy (sensitivity and specificity above 99%) for their available test panels, including canine parvo, distemper, feline FIP, and tick-borne diseases. However, reference labs still offer broader test menus and specialized testing not yet available on portable platforms. Many clinics use portable PCR for urgent diagnostics and reference labs for comprehensive workups.",
+        q: "Does CarryOn hold CE certification or replace accredited reference laboratory testing?",
+        a: "CarryOn and its test chips do not currently hold CE marking (manufactured under an ISO 13485 quality management system). Portable PCR supports rapid on-site molecular screening, but confirmatory testing by accredited reference laboratories remains required for notifiable animal diseases under national regulations, as well as for culture/sensitivity, histopathology, and broader panels.",
       },
     ],
   },
@@ -1148,7 +1013,7 @@ With [portable PCR platforms like the CarryOn](/en/products/carryon-device/), al
 
 ### PCR Performance Metrics:
 - **Sensitivity:** 95 to 99%+ (can detect as few as 50 copies of target DNA per test)
-- **Specificity:** 99%+ (virtually no false positives)
+- **Specificity:** High target specificity (primers target unique pathogen sequences; exact performance varies by validated assay)
 - **Time to Result:** 30 to 60 minutes (portable PCR) or 2 to 6 hours (laboratory PCR)
 - **Detection Window:** Can detect infection within hours of pathogen exposure, even before symptoms appear
 
@@ -1278,7 +1143,7 @@ The term "gold standard" in diagnostics refers to the test with the highest comb
 
 1. **Detects the pathogen directly** — not antibodies or antigens that may appear late or disappear early
 2. **Amplifies the signal** — even a handful of pathogen DNA copies become detectable
-3. **Is highly specific** — primers target unique genetic sequences, virtually eliminating false positives
+3. **Is highly specific** — primers target unique genetic sequences to minimize cross-reactivity with non-target organisms
 4. **Works across the entire infection timeline** — from pre-symptomatic to convalescent stages
 
 The traditional limitation of PCR — requiring expensive laboratory equipment and trained technicians — has been effectively eliminated by [portable platforms like the CarryOn](/en/products/carryon-device/). With microfluidic chip technology, the entire PCR workflow is automated and miniaturized into a handheld device.
@@ -1365,7 +1230,7 @@ For veterinary practices evaluating their diagnostic strategy, the question is n
 - [Explore the CarryOn portable PCR platform](/en/products/carryon-device/)
 - [View all available test chips](/en/products/test-chips/)
 - [Understand the microfluidic PCR technology behind CarryOn](/en/technology/)
-- [Contact us for a free demo](/en/contact/)`,
+- [Request a Clinic Evaluation & Itemized Quote](/en/contact/?type=clinic) or [Request a Distributor Evaluation Pack](/en/contact/?type=distributor)`,
     faqs: [
       {
         q: "Is PCR more accurate than rapid antigen tests for veterinary diagnostics?",
@@ -1703,7 +1568,7 @@ Bringing PCR testing to your veterinary clinic is more accessible than ever. The
       },
       {
         q: "Do I need a separate laboratory room for in-house PCR testing?",
-        a: "No, not with closed-system portable PCR platforms. The CarryOn analyzer's sealed microfluidic chips contain all reagents and perform the entire PCR process within the chip, eliminating contamination risk. You can operate the device in any examination room, treatment area, or reception counter. Traditional open-system PCR does require dedicated laboratory space to prevent contamination.",
+        a: "Not with closed-system portable PCR platforms. The CarryOn analyzer's sealed microfluidic chips contain pre-loaded reagents and run the PCR workflow inside a single-use cartridge, helping minimize aerosol cross-contamination compared with open-tube workflows. Traditional open-system PCR requires dedicated multi-room laboratory space to control amplicon carryover.",
       },
       {
         q: "Which PCR tests should a veterinary clinic start with?",
@@ -1774,13 +1639,13 @@ The economics of point-of-care PCR have improved dramatically. A portable PCR an
 
 For clinics seeing 3+ suspected parvo cases per week (shelters, emergency practices, high-volume puppy clinics), the ROI is even faster — and the clinical value of same-hour results is immeasurable.
 
-## The Yinrui CarryOn Advantage
+## The CarryOn Portable PCR Option
 
-The <a href="/point-of-care-animal-testing">Yinrui CarryOn portable PCR platform</a> delivers parvovirus results in under 45 minutes with 99.2% sensitivity. The compact form factor fits on any exam room counter, and the pre-loaded parvo test cartridge requires zero sample preparation — insert the swab, close the lid, press start.
+The <a href="/en/products/carryon-device/">CarryOn P1000Q portable PCR platform</a> runs automated sample-to-result real-time fluorescence PCR in 40–60 minutes (~40 min PCR amplification) on a ~2.0 kg battery-powered analyzer using sealed microfluidic chips (published analytical LoD: 50 copies/test; panel performance documentation available upon inquiry).
 
-Combined with our multi-pathogen panels (CDV-CPV-CCoV triple, feline FeLV-FIV-FPV), a single CarryOn unit handles the most common molecular diagnostics in small animal practice.
+Combined with multi-pathogen panels (<a href="/en/products/test-chips/canine-triple-screening/">CDV-CPV-CCoV triple</a>, <a href="/en/products/test-chips/feline-triple-screening/">feline FeLV-FIV-FPV</a>), clinics can run targeted molecular screening without building a dedicated PCR lab.
 
-<a href="/contact">Contact our veterinary diagnostics team</a> for a demo unit and trial pricing. We offer a 30-day evaluation program for qualifying veterinary practices.
+<a href="/en/contact/?type=clinic">Request a Clinic Evaluation &amp; Itemized Quote</a> or <a href="/en/contact/?type=distributor">Request a Distributor Evaluation Pack</a> to confirm panel availability, local regulatory status, and commercial terms.
 `,
     faqs: [
       {
@@ -2319,7 +2184,7 @@ Ready to evaluate portable PCR for your practice?
 - [View the CarryOn device specifications](/en/products/carryon-device/)
 - [Browse available test chip panels](/en/products/test-chips/)
 - [Learn about the microfluidic technology](/en/technology/)
-- [Request a free demo or distributor inquiry](/en/contact/)`,
+- [Request a Distributor Evaluation Pack](/en/contact/?type=distributor) or [Request a Clinic Evaluation & Itemized Quote](/en/contact/?type=clinic)`,
     faqs: [
       {
         q: "What is the main difference between a rapid test kit and laboratory testing in veterinary diagnostics?",
@@ -2693,11 +2558,11 @@ The [CarryOn portable PCR system](/en/products/test-chips/) from [Yinrui Bio](/e
 
 The CarryOn's closed microfluidic chip addresses several critical pre-analytical challenges:
 
-- **No open-tube handling** — eliminates cross-contamination between samples, which is the leading cause of false positives in traditional PCR labs
-- **Pre-loaded reagents at room temperature** — no cold chain logistics, no reagent preparation errors, no expired reagent risk
-- **Integrated extraction** — the chip performs nucleic acid extraction automatically, removing the most error-prone step in the PCR workflow
-- **Minimal sample volume** — the microfluidic system requires very small input volumes, making it feasible to test pediatric patients, exotic species, and difficult-to-sample animals
-- **Single-use disposable chips** — no cleaning, no decontamination, no carryover between runs
+- **No open-tube handling** — helps minimize cross-contamination between samples compared with open-tube workflows
+- **Pre-loaded reagents at room temperature** — avoids cold-chain logistics and manual reagent mixing
+- **Integrated extraction** — the chip performs nucleic acid extraction automatically, simplifying sample preparation
+- **Minimal sample volume** — the microfluidic system requires small input volumes, making it practical for pediatric patients, exotic species, and difficult-to-sample animals
+- **Single-use disposable chips** — reduces routine between-run decontamination overhead and carryover risk
 
 This design philosophy means that the sample collection step — which you control — becomes the single most important variable in diagnostic accuracy. Collect a good sample, load it into the chip, and the technology handles the rest.
 
@@ -2724,7 +2589,7 @@ Accurate veterinary diagnostics begin with proper sample collection — and end 
 - [Browse available test chips and panels](/en/products/test-chips/)
 - [Learn how microfluidic chip technology works](/en/technology/)
 - [About Yinrui Bio and our manufacturing capabilities](/en/about/)
-- [Request a free demo or distributor inquiry](/en/contact/)`,
+- [Request a Distributor Evaluation Pack](/en/contact/?type=distributor) or [Request a Clinic Evaluation & Itemized Quote](/en/contact/?type=clinic)`,
     faqs: [
       {
         q: "What is the best sample type for veterinary PCR testing?",
@@ -2740,7 +2605,7 @@ Accurate veterinary diagnostics begin with proper sample collection — and end 
       },
       {
         q: "What are the advantages of point-of-care PCR over sending samples to a reference lab?",
-        a: "Point-of-care PCR eliminates three major sources of pre-analytical error: transport degradation (RNA viruses degrade during shipping), time delays (24-72 hours vs. under 60 minutes), and handling chain complexity (fewer people touching the sample means fewer opportunities for error). The CarryOn system additionally eliminates cross-contamination risk through its sealed microfluidic chip design and removes the need for manual nucleic acid extraction — the most error-prone step in traditional PCR workflows. Results are available in under 60 minutes while the patient is still in your clinic.",
+        a: "Point-of-care PCR reduces three major pre-analytical risks: transport degradation (RNA viruses can degrade during shipping), turnaround delays (24–72 hours vs. 40–60 minutes), and multi-step handling complexity. The CarryOn system uses sealed single-use microfluidic chips to help minimize cross-contamination and automates nucleic acid extraction inside the chip, delivering results in 40–60 minutes (~40 min PCR amplification).",
       },
       {
         q: "How do I prevent hemolysis when collecting blood samples from small animals?",
@@ -2988,7 +2853,7 @@ Timing matters for RNA virus detection: CIV viral shedding peaks in the first 2�
 
 The [CarryOn portable PCR analyzer](/en/products/test-chips/) from [Ningbo Yinrui Biomedical](/en/about/) runs a canine respiratory triple panel — covering CDV, CIV, and CPIV in a single sealed microfluidic chip — with results available in under 60 minutes.
 
-The [proprietary chip technology](/en/technology/) performs nucleic acid extraction, purification, and real-time fluorescence PCR entirely within the sealed chip, eliminating cross-contamination risk and removing the need for any laboratory infrastructure or trained technicians. The entire workflow from swab insertion to result readout is fully automated.
+The [sealed microfluidic chip technology](/en/technology/) performs nucleic acid extraction, purification, and real-time fluorescence PCR inside a single-use cartridge, helping minimize cross-contamination risk and enabling clinic or field operation (~30-minute operator onboarding, no dedicated PCR room required).
 
 ### Why Point-of-Care Testing Changes Respiratory Disease Management
 
@@ -3284,7 +3149,7 @@ The **[Feline FeLV-FIV-FPV Screening Triple Test Chip](/en/products/test-chips/f
 - **FeLV PCR** identifies regressive infections that are p27-antigen negative, enabling more nuanced prognosis and household management guidance
 - **FPV PCR** achieves the highest sensitivity available, catching early or low-shedding infections that rapid antigen tests miss
 
-The closed microfluidic chip design eliminates cross-contamination risk — critical when running fecal samples from potentially FPV-infected cats alongside blood samples in the same clinic session. The room-temperature-stable reagents require no cold chain, and the fully automated extraction-to-result workflow demands no specialized laboratory training.
+The closed single-use microfluidic chip helps minimize cross-contamination risk when running fecal samples from potentially FPV-infected cats alongside blood samples in the same clinic session. Room-temperature-stable reagents avoid cold-chain storage, and the automated workflow requires roughly 30 minutes of operator onboarding rather than a dedicated PCR laboratory.
 
 For cats presenting with upper respiratory signs that may suggest FIV/FeLV-associated immunosuppression plus primary respiratory infection, the [Feline FHV-FCV-Mycoplasma Respiratory Triple Test Chip](/en/products/test-chips/feline-triple-respiratory/) can be run concurrently on a second CarryOn chip to characterize the full infectious picture in a single clinic visit.
 
@@ -3673,7 +3538,7 @@ When evaluating portable PCR analyzers, these are the specifications that matter
 
 | Technology | Accuracy | Speed | Example Platforms |
 |-----------|----------|-------|-------------------|
-| Real-time fluorescence PCR | >99% sensitivity | 40-60 min | CarryOn (Yinrui Bio), BioNote Vcheck |
+| Real-time fluorescence PCR | High analytical sensitivity (assay-dependent; e.g., 50 copies/test LoD on CarryOn) | 40–60 min (~40 min amplification) | CarryOn (Inarray), Biomeme Franklin, ZYTCA UlfaQ |
 | Isothermal amplification (LAMP) | 85-95% sensitivity | 20-30 min | Various handheld devices |
 | Antigen immunoassay | 70-90% sensitivity | 10-15 min | IDEXX SNAP, Zoetis VetScan |
 | Lateral flow (rapid test) | 60-85% sensitivity | 5-10 min | Multiple brands |
@@ -3799,7 +3664,7 @@ For veterinary clinics looking to bring PCR diagnostics in-house in 2026, the id
 5. **Competitive per-test cost** (under $25)
 6. **CE/ISO 13485 certification**
 
-The [CarryOn Portable PCR Analyzer](/en/products/carryon-device/) checks all six boxes. Request a free demo to evaluate it in your clinical setting.`,
+The [CarryOn Portable PCR Analyzer](/en/products/carryon-device/) is one option to evaluate against these criteria. [Request a Clinic Evaluation & Itemized Quote](/en/contact/?type=clinic) or [Request a Distributor Evaluation Pack](/en/contact/?type=distributor).`,
     faqs: [
       {
         q: "What is the minimum order quantity for the CarryOn PCR system?",
@@ -3969,7 +3834,7 @@ Yinrui Bio's facility includes a **3,000 m2 laboratory and GMP workshop** with i
 
 | Market | Regulatory Body | Key Requirement | Timeline |
 |--------|----------------|-----------------|----------|
-| EU | CE/IVDR | CE marking + Declaration of Conformity | 3-6 months |
+| EU (Veterinary IVD) | National animal health authorities (e.g., FLI / TierGesG §11 in Germany; EU IVDR 2017/746 applies to human IVDs only) | Per-target national authorization + applicable equipment directives (LVD/EMC/RoHS) | Varies by country & target |
 | USA | FDA | 510(k) clearance or De Novo | 6-18 months |
 | Japan | PMDA | Shonin approval | 12-24 months |
 | Brazil | ANVISA | Registration | 6-12 months |
@@ -4035,7 +3900,7 @@ Yinrui Bio's facility includes a **3,000 m2 laboratory and GMP workshop** with i
     coverImage: "/images/products/carryon-device.png",
     content: `## Quick Answer: PCR vs ELISA for Canine Parvovirus — Which Is Better?
 
-**PCR wins on accuracy.** Real-time PCR detects canine parvovirus (CPV-2) DNA with **sensitivity above 99%** and can identify infections as early as **1-2 days post-exposure** — before clinical signs appear. ELISA-based rapid antigen tests (like IDEXX SNAP Parvo) have sensitivity of only **50-80%** and produce false negatives in up to **50% of cases** when tested during the early viremic phase or after day 10-12 of infection. For definitive diagnosis, PCR is the gold standard.
+**Molecular vs. antigen testing:** In veterinary diagnostics, real-time PCR amplifies canine parvovirus (CPV-2) DNA directly, enabling higher analytical sensitivity than lateral-flow antigen strips — particularly in early-stage or low-shedding infections. Published veterinary studies generally show rapid fecal antigen tests offer high specificity (a positive result in a symptomatic unvaccinated puppy is clinically strong) but lower sensitivity than reference PCR, meaning a negative antigen test does not rule out parvovirus when clinical suspicion remains high. *(Note: general PCR literature performance does not represent an independent head-to-head clinical trial of the CarryOn platform; panel technical documentation is provided upon inquiry.)*
 
 ---
 
@@ -4058,18 +3923,14 @@ If you chose B, you understand why rapid antigen tests alone are insufficient. T
 
 ## Head-to-Head Comparison: PCR vs ELISA vs Rapid Antigen
 
-| Parameter | Real-time PCR (CarryOn) | ELISA (Lab-based) | Rapid Antigen (SNAP Parvo) |
-|-----------|------------------------|-------------------|-----------------------------|
-| **Sensitivity** | **>99%** (50 copies/test) | 85-95% | 50-80% |
-| **Specificity** | **>99%** | 95-99% | 95-99% |
-| **Time to result** | **40-60 minutes** | 2-4 hours (in-lab) | 10-15 minutes |
-| **Send-out time** | N/A (point-of-care) | 24-72 hours | N/A (point-of-care) |
-| **Detection window** | **Day 1-2 post-exposure** | Day 3-5 post-exposure | Day 4-7 post-exposure |
-| **False negative rate** | **<1%** | 5-15% | 20-50% |
-| **Quantitative** | **Yes (Ct values)** | Semi-quantitative | No (positive/negative only) |
-| **Cost per test** | **$15-25** | $30-80 | $8-15 |
-| **Equipment cost** | $8,000-15,000 | $50,000+ | $0 (visual read) |
-| **Training required** | **30 minutes** | Lab technician | Minimal |
+| Parameter | Point-of-Care Real-Time PCR (e.g., CarryOn) | Reference Lab PCR / ELISA | Rapid Antigen Strip |
+|-----------|---------------------------------------------|---------------------------|---------------------|
+| **Analytical Basis** | Direct DNA amplification (CarryOn published LoD: 50 copies/test, CV ≤ 3%) | Reference lab qPCR / ELISA | Fecal viral antigen binding |
+| **Sensitivity / Specificity** | High molecular sensitivity (panel-specific data on request) | Reference standard (varies by lab assay) | High specificity; lower sensitivity in early/low-shedding phases |
+| **Time to result** | **40–60 minutes** (~40 min PCR amplification) | 24–72 hours (incl. transport) | 10–15 minutes |
+| **Send-out time** | N/A (point-of-care) | 24–72 hours | N/A (point-of-care) |
+| **Workflow & Onboarding** | Automated closed microfluidic chip (~30 min staff onboarding) | Dedicated lab technician | Minimal |
+| **Pricing** | Itemized quote on request | Lab fee schedule | Clinic supply contract |
 
 ### Key Takeaway
 
@@ -4210,15 +4071,15 @@ The transition from antigen-only testing to PCR-integrated workflows represents 
 
 For clinics and shelters that see regular parvovirus cases, the investment in point-of-care PCR pays for itself within months while dramatically improving diagnostic accuracy and patient outcomes.
 
-[Request a demo](/en/contact/) to evaluate the CarryOn platform in your clinic.`,
+[Request a Clinic Evaluation & Itemized Quote](/en/contact/?type=clinic) or [Request a Distributor Evaluation Pack](/en/contact/?type=distributor) to review CarryOn panels and commercial terms.`,
     faqs: [
       {
         q: "Can canine parvovirus PCR detect the virus before symptoms appear?",
         a: "Yes. Real-time PCR can detect canine parvovirus DNA in blood samples as early as 1-2 days post-exposure, which is typically 1-5 days before clinical signs (vomiting, diarrhea) appear. This is a critical advantage over antigen tests, which generally only become positive 4-7 days post-exposure when fecal viral shedding reaches detectable levels.",
       },
       {
-        q: "How accurate is the SNAP Parvo antigen test compared to PCR?",
-        a: "SNAP Parvo (ELISA-based antigen test) has a sensitivity of approximately 50-80% compared to PCR's sensitivity above 99%. This means antigen tests can miss 20-50% of true parvovirus infections, particularly in early disease (first 3 days), late disease (after day 10-12), and low-titer infections in partially vaccinated dogs. A positive SNAP result is reliable (high specificity), but a negative result does not rule out parvovirus.",
+        q: "How does a rapid antigen test compare to PCR for canine parvovirus?",
+        a: "Rapid antigen tests provide fast 10–15 minute screening with high specificity, so a positive result in a symptomatic unvaccinated puppy is clinically informative. However, published veterinary literature shows antigen tests can miss early-stage, late-stage, or low-shedding infections where real-time PCR detects viral DNA directly. A negative antigen result does not rule out parvovirus when clinical signs remain suspicious.",
       },
       {
         q: "What does the Ct value on a parvovirus PCR test mean?",
@@ -4234,7 +4095,7 @@ For clinics and shelters that see regular parvovirus cases, the investment in po
       },
       {
         q: "Is the CarryOn PCR system suitable for use in animal shelters?",
-        a: "Yes, the CarryOn is ideal for shelter use. Its portability (2.0 kg), battery operation (3.5 hours runtime), room-temperature reagent storage, and zero training requirement make it practical for shelter intake screening. The CDV-CPV-CCoV Triple Screening Chip tests for the three most common infectious threats simultaneously, enabling rapid triage decisions at intake. Shelters performing 10+ tests per day will see significant cost savings compared to external lab testing.",
+        a: "Yes, CarryOn can support shelter triage workflows. Its ~2.0 kg portable form factor, battery operation (~3.5 hours runtime), room-temperature reagent storage, and streamlined closed-chip workflow (~30 minutes staff onboarding) make on-site screening practical without a dedicated PCR room. The CDV-CPV-CCoV Triple Screening Chip screens three key canine targets on one chip; contact us for itemized shelter or distributor pricing.",
       },
     ],
   },

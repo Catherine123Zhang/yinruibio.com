@@ -70,7 +70,7 @@ export default async function CarryOnDevicePage({
       ? [
           {
             q: "Giá máy PCR cầm tay / giá máy real-time PCR CarryOn bao nhiêu?",
-            a: "Giá máy PCR cầm tay CarryOn P1000Q phụ thuộc vào cấu hình gói đánh giá hay số lượng đại lý phân phối, danh mục chip xét nghiệm đi kèm (bệnh lợn/heo, chó mèo, định danh thịt) và điều kiện giao hàng (FOB Ninh Ba hoặc giao nhanh). Vui lòng liên hệ bộ phận kinh doanh qua biểu mẫu báo giá hoặc WhatsApp để nhận báo giá máy real-time PCR và chính sách thiết bị demo cập nhật nhất.",
+            a: "Giá máy PCR cầm tay CarryOn P1000Q phụ thuộc vào cấu hình bộ đánh giá hay số lượng đại lý phân phối, danh mục chip xét nghiệm đi kèm (bệnh lợn/heo, chó mèo, định danh thịt) và điều kiện giao hàng (FOB Ninh Ba hoặc giao nhanh). Vui lòng liên hệ bộ phận kinh doanh qua biểu mẫu báo giá hoặc WhatsApp để nhận báo giá máy real-time PCR và điều kiện bộ đánh giá cập nhật nhất.",
           },
           {
             q: "Máy real-time PCR cầm tay CarryOn hoạt động như thế nào?",
@@ -112,15 +112,15 @@ export default async function CarryOnDevicePage({
           },
           {
             q: "Does the CarryOn require regular maintenance?",
-            a: "The CarryOn requires minimal maintenance. The closed-system, single-use microfluidic chips eliminate contamination risk and the need for decontamination protocols. Simply charge the battery, keep the exterior clean, and store the device at room temperature. There are no consumable parts to replace on the device itself.",
+            a: "The CarryOn requires minimal routine maintenance. The closed-system, single-use microfluidic chips help minimize cross-contamination and aerosol carryover between samples compared with open-tube workflows, reducing routine decontamination steps between runs. Keep the exterior clean, charge the battery, and store the device at room temperature.",
           },
           {
             q: "How long does the battery last on the CarryOn device?",
             a: "The CarryOn's rechargeable lithium battery provides approximately 3.5 hours of continuous runtime, which is enough to run 3-4 complete tests on a single charge. The device can also operate while plugged in for unlimited testing sessions.",
           },
           {
-            q: "Do I need laboratory training to operate the CarryOn?",
-            a: "No laboratory training is required. The CarryOn is designed as a sample-in, result-out system. The entire PCR process — extraction, purification, amplification, and detection — happens automatically inside the sealed microfluidic chip. Any staff member can be trained to operate it in approximately 30 minutes.",
+            q: "Do I need specialized PCR laboratory training to operate the CarryOn?",
+            a: "No dedicated molecular biology background is required. The CarryOn automates extraction, purification, amplification, and fluorescence detection inside the sealed microfluidic chip. Clinic or field staff typically complete workflow onboarding in approximately 30 minutes.",
           },
           {
             q: "What certifications does the CarryOn device hold?",
@@ -276,7 +276,7 @@ export default async function CarryOnDevicePage({
                   </div>
                   <div className="flex justify-between">
                     <span className="text-[var(--color-text-light)]">{lang === "zh" ? "样品" : lang === "ja" ? "サンプル" : lang === "vi" ? "Mẫu" : lang === "pt" ? "Amostra" : "Sample"}</span>
-                    <span className="font-medium text-[var(--color-primary)]">{lang === "zh" ? "可提供演示机" : lang === "ja" ? "デモ機提供可" : lang === "vi" ? "Có sẵn thiết bị demo" : lang === "pt" ? "Unidade de demonstração disponível" : "Demo unit available"}</span>
+                    <span className="font-medium text-[var(--color-primary)]">{lang === "zh" ? "支持评估机（条件面议）" : lang === "ja" ? "評価機手配可（条件相談）" : lang === "vi" ? "Bộ đánh giá (điều kiện theo yêu cầu)" : lang === "pt" ? "Unidade de avaliação (condições sob consulta)" : "Evaluation unit (terms on inquiry)"}</span>
                   </div>
                   <div className="flex justify-between">
                     <span className="text-[var(--color-text-light)]">{lang === "zh" ? "交期" : lang === "ja" ? "納期" : lang === "vi" ? "Thời gian giao hàng" : lang === "pt" ? "Prazo de entrega" : "Lead Time"}</span>
@@ -298,17 +298,23 @@ export default async function CarryOnDevicePage({
               </div>
 
               {/* CTAs — above 35% scroll fold (Clarity avg scroll depth 39.25%) */}
-              <div className="mt-6 flex flex-col sm:flex-row gap-3">
+              <div className="mt-6 flex flex-col sm:flex-row flex-wrap gap-3">
                 <Link
-                  href={`/${locale}/contact/?product=${encodeURIComponent("CarryOn Portable PCR Analyzer")}`}
-                  className="inline-flex items-center justify-center rounded-lg bg-[var(--color-accent)] px-7 py-3.5 text-base font-semibold text-white hover:bg-[var(--color-accent-light)] transition-colors"
+                  href={`/${locale}/contact/?type=distributor&product=${encodeURIComponent("CarryOn Portable PCR Analyzer")}`}
+                  className="inline-flex items-center justify-center rounded-lg bg-[var(--color-accent)] px-6 py-3.5 text-sm sm:text-base font-semibold text-white hover:bg-[var(--color-accent-light)] transition-colors"
                 >
-                  {lang === "zh" ? "获取经销报价 / 样机" : lang === "ja" ? "代理店価格・デモを依頼" : lang === "vi" ? "Nhận báo giá phân phối / Demo" : lang === "pt" ? "Solicitar preço de distribuidor" : "Request Distributor Quote"}
+                  {dict.cta.button}
+                </Link>
+                <Link
+                  href={`/${locale}/contact/?type=clinic&product=${encodeURIComponent("CarryOn Portable PCR Analyzer")}`}
+                  className="inline-flex items-center justify-center rounded-lg bg-[var(--color-primary)] px-6 py-3.5 text-sm sm:text-base font-semibold text-white hover:bg-[var(--color-primary-light)] transition-colors"
+                >
+                  {dict.cta.clinicButton}
                 </Link>
                 <CatalogButton
                   locale={lang}
                   label={lang === "zh" ? "下载产品目录 (PDF)" : lang === "ja" ? "製品カタログ (PDF)" : lang === "vi" ? "Tải Catalogue (PDF)" : lang === "pt" ? "Baixar Catálogo (PDF)" : "Download Catalog (PDF)"}
-                  className="inline-flex items-center justify-center rounded-lg border border-[var(--color-border)] px-7 py-3.5 text-base font-semibold text-[var(--color-primary)] hover:bg-[var(--color-bg)] transition-colors cursor-pointer"
+                  className="inline-flex items-center justify-center rounded-lg border border-[var(--color-border)] px-6 py-3.5 text-sm sm:text-base font-semibold text-[var(--color-primary)] hover:bg-[var(--color-bg)] transition-colors cursor-pointer"
                 />
               </div>
             </div>
@@ -323,10 +329,10 @@ export default async function CarryOnDevicePage({
             {lang === "zh" ? "操作流程" : lang === "ja" ? "操作手順" : lang === "vi" ? "Cách hoạt động" : lang === "pt" ? "Como funciona" : "How It Works"}
           </h2>
           <p className="mt-4 text-center text-[var(--color-text-light)]">
-            {lang === "zh" ? "4步完成检测，无需专业培训" : lang === "ja" ? "4ステップで検査完了、専門トレーニング不要"
-                : lang === "vi" ? "4 bước đơn giản. Không cần đào tạo."
-                : lang === "pt" ? "4 etapas simples. Não é necessário treinamento."
-                : "4 simple steps. No training required."}
+            {lang === "zh" ? "4步标准化流程，约30分钟上手操作" : lang === "ja" ? "4ステップの標準手順、約30分の導入研修で操作可能"
+                : lang === "vi" ? "4 bước chuẩn hóa. Hướng dẫn vận hành trong khoảng 30 phút."
+                : lang === "pt" ? "4 etapas padronizadas. Cerca de 30 minutos de orientação operacional."
+                : "4 guided steps. ~30-minute operator onboarding."}
           </p>
           <div className="mt-12 grid gap-6 md:grid-cols-4">
             {steps.map((step, i) => (
@@ -683,12 +689,18 @@ export default async function CarryOnDevicePage({
         <div className="mx-auto max-w-4xl px-6 text-center text-white">
           <h2 className="text-3xl font-bold">{dict.cta.title}</h2>
           <p className="mt-4 text-lg text-white/80">{dict.cta.subtitle}</p>
-          <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="mt-8 flex flex-col sm:flex-row flex-wrap gap-4 justify-center">
             <Link
-              href={`/${locale}/contact/`}
-              className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-3.5 text-base font-semibold text-[var(--color-accent)] hover:bg-white/90 transition-colors"
+              href={`/${locale}/contact/?type=distributor&product=${encodeURIComponent("CarryOn Portable PCR Analyzer")}`}
+              className="inline-flex items-center justify-center rounded-lg bg-white px-7 py-3.5 text-sm sm:text-base font-semibold text-[var(--color-accent)] hover:bg-white/90 transition-colors"
             >
               {dict.cta.button}
+            </Link>
+            <Link
+              href={`/${locale}/contact/?type=clinic&product=${encodeURIComponent("CarryOn Portable PCR Analyzer")}`}
+              className="inline-flex items-center justify-center rounded-lg border border-white/40 px-7 py-3.5 text-sm sm:text-base font-semibold text-white hover:bg-white/10 transition-colors"
+            >
+              {dict.cta.clinicButton}
             </Link>
           </div>
         </div>

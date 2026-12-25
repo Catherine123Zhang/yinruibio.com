@@ -286,16 +286,22 @@ export default async function MarketDetailPage({
             {market.heroSubtitle[loc]}
           </p>
 
-          <div className="mt-8 flex flex-col sm:flex-row gap-4">
+          <div className="mt-8 flex flex-col sm:flex-row flex-wrap gap-4">
             <a
-              href={`/${locale}/contact/`}
-              className="inline-flex items-center justify-center rounded-lg bg-[var(--color-accent)] px-8 py-3.5 text-base font-semibold text-white shadow-lg hover:bg-[var(--color-accent-light)] transition-colors"
+              href={`/${locale}/contact/?type=distributor`}
+              className="inline-flex items-center justify-center rounded-lg bg-[var(--color-accent)] px-6 py-3.5 text-sm sm:text-base font-semibold text-white shadow-lg hover:bg-[var(--color-accent-light)] transition-colors"
             >
               {dict.cta.button}
             </a>
+            <a
+              href={`/${locale}/contact/?type=clinic`}
+              className="inline-flex items-center justify-center rounded-lg bg-white/10 px-6 py-3.5 text-sm sm:text-base font-semibold text-white backdrop-blur-sm border border-white/25 hover:bg-white/20 transition-colors"
+            >
+              {dict.cta.clinicButton}
+            </a>
             <CatalogButton
               label={dict.cta.downloadCatalog}
-              className="inline-flex items-center justify-center rounded-lg bg-white/10 px-8 py-3.5 text-base font-semibold text-white backdrop-blur-sm border border-white/20 hover:bg-white/20 transition-colors"
+              className="inline-flex items-center justify-center rounded-lg bg-white/10 px-6 py-3.5 text-sm sm:text-base font-semibold text-white backdrop-blur-sm border border-white/20 hover:bg-white/20 transition-colors"
             />
           </div>
         </div>
@@ -494,16 +500,22 @@ export default async function MarketDetailPage({
         <div className="mx-auto max-w-4xl px-6 text-center text-white">
           <h2 className="text-3xl font-bold">{dict.cta.title}</h2>
           <p className="mt-4 text-lg text-white/80">{dict.cta.subtitle}</p>
-          <div className="mt-8 flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="mt-8 flex flex-col sm:flex-row flex-wrap gap-4 justify-center">
             <Link
-              href={`/${locale}/contact/`}
-              className="inline-flex items-center justify-center rounded-lg bg-white px-8 py-3.5 text-base font-semibold text-[var(--color-accent)] hover:bg-white/90 transition-colors"
+              href={`/${locale}/contact/?type=distributor`}
+              className="inline-flex items-center justify-center rounded-lg bg-white px-7 py-3.5 text-sm sm:text-base font-semibold text-[var(--color-accent)] hover:bg-white/90 transition-colors"
             >
               {dict.cta.button}
             </Link>
             <Link
+              href={`/${locale}/contact/?type=clinic`}
+              className="inline-flex items-center justify-center rounded-lg border border-white/40 px-7 py-3.5 text-sm sm:text-base font-semibold text-white hover:bg-white/10 transition-colors"
+            >
+              {dict.cta.clinicButton}
+            </Link>
+            <Link
               href={`/${locale}/products/carryon-device/`}
-              className="inline-flex items-center justify-center rounded-lg border border-white/30 px-8 py-3.5 text-base font-semibold text-white hover:bg-white/10 transition-colors"
+              className="inline-flex items-center justify-center rounded-lg border border-white/30 px-7 py-3.5 text-sm sm:text-base font-semibold text-white hover:bg-white/10 transition-colors"
             >
               {locale === "zh" ? "查看CarryOn设备" : locale === "ja" ? "CarryOnデバイスを見る" : locale === "vi" ? "Xem thiết bị CarryOn" : locale === "pt" ? "Ver dispositivo CarryOn" : "View CarryOn Device"}
             </Link>

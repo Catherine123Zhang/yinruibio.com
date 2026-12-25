@@ -61,7 +61,7 @@ export function productSchema() {
     "@type": "MedicalDevice",
     name: "CarryOn Portable PCR Platform",
     description:
-      "Handheld, battery-powered real-time fluorescence PCR analyzer with microfluidic chip technology. PCR-accurate results in 40 minutes with no lab required.",
+      "Handheld, battery-powered (~2.0 kg) real-time fluorescence PCR analyzer with closed microfluidic chip technology. Sample-to-result in 40–60 minutes (~40 min PCR amplification).",
     brand: {
       "@type": "Brand",
       name: "CarryOn",
@@ -73,7 +73,7 @@ export function productSchema() {
     category: "Veterinary Diagnostic Equipment",
     additionalProperty: [
       { "@type": "PropertyValue", name: "Technology", value: "Real-time Fluorescence PCR" },
-      { "@type": "PropertyValue", name: "Time to Result", value: "40-60 minutes" },
+      { "@type": "PropertyValue", name: "Time to Result", value: "40–60 minutes (~40 min amplification)" },
       { "@type": "PropertyValue", name: "Automation", value: "Fully Automated" },
       { "@type": "PropertyValue", name: "Reagent Storage", value: "Room Temperature" },
       { "@type": "PropertyValue", name: "Weight", value: "2.0 kg" },
